@@ -1,6 +1,6 @@
 {
-  "total": 308,
-  "updated": "2026-11-28 20:16:10",
+  "total": 310,
+  "updated": "2026-11-29 20:18:37",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,237 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-11-29-svb-clean-energy-bitcoin-bk",
+      "title": "Return connectedness across equity, bond, crude oil, clean energy and Bitcoin markets around the Silicon Valley Bank collapse",
+      "search_date": "2026-11-29",
+      "authors": "Nidhi Malhotra; Shakeb Akhtar; Smita Dayal; Sayeeduzzafar Qazi",
+      "year": "2026",
+      "journal": "Discover Sustainability (online first)",
+      "doi": "https://doi.org/10.1007/s43621-026-05513-7",
+      "citations": "0 次（Crossref）／OpenAlex 尚無可解析紀錄（2026-11-29）",
+      "openalex_id": "未收錄",
+      "openalex_url": "",
+      "fulltext_url": "https://link.springer.com/article/10.1007/s43621-026-05513-7",
+      "reading_level": "摘要層級",
+      "abstract": "本文以矽谷銀行（SVB）倒閉事件為背景，使用 2023 年 3 月 6 日至 5 月 12 日的五分鐘報酬，衡量科技 ETF、S&P 500、投資級公司債、潔淨能源股票、WTI 原油與 Bitcoin 的報酬 connectedness，並以 Baruník–Křehlík 分解辨識不同投資期限。出版商提交的摘要顯示，全樣本 TCI 為 14.99%，科技 ETF 是經 bootstrap 支持的主要淨傳遞者，且與潔淨能源及 Bitcoin 的連結最強；多數 spillovers 集中在短期頻帶。SVB 事件期 TCI 為 22.12%，其後為 14.45%，但兩期差異僅在 10% 水準顯著。研究支持銀行壓力期間科技、潔淨能源與 Bitcoin 的分散效果減弱，但 connectedness 不等於因果傳遞。",
+      "tags": [
+        "Diebold–Yilmaz connectedness",
+        "Baruník–Křehlík",
+        "frequency connectedness",
+        "Silicon Valley Bank",
+        "clean energy equities",
+        "Bitcoin"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "潔淨能源",
+        "宏觀總體",
+        "金融市場"
+      ],
+      "keywords": [
+        "SVB collapse",
+        "intraday returns",
+        "technology ETF",
+        "investment-grade bonds",
+        "WTI",
+        "banking stress"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-11-29 以 Crossref 的出版商供稿摘要、DOI 書目與 Springer 正式頁面核驗。Springer 全文頁在本次自動化環境觸發 JavaScript client challenge，因此未把公開授權狀態冒充為已完成全文精讀；Crossref 關係欄位未列更正或撤回，OpenAlex 尚未建立可解析紀錄。",
+        "【研究問題與動機】SVB 倒閉前後，美國交易的股票、債券、原油、潔淨能源與 Bitcoin 之間報酬 spillovers 有多強？衝擊主要集中在哪個頻率期限？科技、潔淨能源與數位資產在銀行壓力期間是否仍具分散效果？",
+        "【研究變數】科技類股 ETF（XLK）、S&P 500、投資級公司債、潔淨能源股票、WTI 原油與 Bitcoin 的五分鐘報酬；摘要未提供各債券與潔淨能源序列的完整指數代碼。",
+        "【資料／市場／樣本】六個美國交易市場，五分鐘資料，期間為 2023-03-06 至 2023-05-12；事件期定義為 2023-03-06 至 2023-03-17。資料來源與實際樣本筆數在摘要中未報告。",
+        "【模型與估計】Diebold–Yilmaz 廣義預測誤差變異分解 connectedness，搭配 Baruník–Křehlík 頻率分解、方向性／淨 spillovers 與 rolling estimates；摘要未報告 lag、forecast horizon、rolling window 與頻帶切點的基準設定。",
+        "【穩健性檢驗】摘要明確表示結果對 lag length、forecast horizon 與 sampling frequency 的替代設定穩健，並以 bootstrap 檢驗科技 ETF 淨傳遞者角色；各替代規格與重抽樣次數未在摘要中報告。",
+        "【主要結果】全樣本 TCI 為 14.99%；科技 ETF 為主要淨傳遞者，最強雙邊連結在潔淨能源與 Bitcoin。多數 spillovers 位於短期頻帶，各頻帶內 connectedness 約 15%。事件期 TCI 22.12%，事件後 14.45%，差異僅在 10% 水準顯著；rolling 路徑於 3 月下旬下降、4 月中旬後回升。",
+        "【作者提出的限制】摘要未報告作者限制；在未取得可讀正文前，不推斷作者是否討論事件窗、外部效度、交易時段或指標代表性的限制。",
+        "【其他限制】單一銀行危機與短樣本限制外部效度；摘要不足以核驗指數代碼、同步交易處理、頻帶邊界與 bootstrap 細節。TCI 與淨角色是預測誤差變異的關聯性分解，不能寫成 SVB 或科技 ETF 對其他市場的因果效果。",
+        "【APA 7】Malhotra, N., Akhtar, S., Dayal, S., & Qazi, S. (2026). Return connectedness across equity, bond, crude oil, clean energy and Bitcoin markets around the Silicon Valley Bank collapse. Discover Sustainability. https://doi.org/10.1007/s43621-026-05513-7",
+        "【與美智研究的關聯】3/5。重疊 BK 頻率分解、潔淨能源、Bitcoin、危機事件與期限異質性；可借鏡五分鐘資料、事件窗前後比較、bootstrap 淨角色檢驗與頻率 connectedness 報告。主要差異：未採 QVAR、TVP-VAR-SV 或氣候政策不確定性，且研究焦點是 SVB 銀行壓力。可追蹤引用：Baruník–Křehlík frequency decomposition 與 Diebold–Yilmaz connectedness。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】僅摘要核驗",
+          "evidence": "Crossref 含出版商供稿摘要與完整 DOI 書目；Springer 正文在本次環境觸發 JavaScript challenge。",
+          "confidence": "high",
+          "source": "Crossref／Springer",
+          "connections": []
+        },
+        {
+          "claim": "【系統】六個美國交易市場的五分鐘報酬",
+          "evidence": "XLK、S&P 500、投資級公司債、潔淨能源股票、WTI 與 Bitcoin，2023-03-06 至 2023-05-12。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方法】DY connectedness 加 BK 頻率分解",
+          "evidence": "摘要明示兩套框架，用於總量、方向與期限別 spillovers。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【全樣本】TCI 為 14.99%",
+          "evidence": "六市場報酬 connectedness 的摘要報告值。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【淨角色】科技 ETF 是主要傳遞者",
+          "evidence": "bootstrap 檢驗支持該淨角色，最強連結在潔淨能源與 Bitcoin。",
+          "confidence": "medium",
+          "source": "摘要；bootstrap 細節未取得",
+          "connections": []
+        },
+        {
+          "claim": "【期限】spillovers 主要集中短期頻帶",
+          "evidence": "摘要報告短期頻帶承擔多數報酬變異與 spillovers。",
+          "confidence": "medium",
+          "source": "摘要；頻帶切點未報告",
+          "connections": []
+        },
+        {
+          "claim": "【事件比較】SVB 事件期 connectedness 較高",
+          "evidence": "事件期 22.12%，其後 14.45%，但差異僅在 10% 水準顯著。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【分散效果】銀行壓力期跨市場分散較弱",
+          "evidence": "科技、潔淨能源與 Bitcoin 的 connectedness 在事件期升高；屬關聯性判讀。",
+          "confidence": "medium",
+          "source": "摘要與比較判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】事件窗與頻率維度可同時報告",
+          "evidence": "五分鐘資料把 SVB 事件前後與短期／較長期限 spillovers 放在同一設計中。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-11-29-bitcoin-financial-assets-qvar",
+      "title": "The Connectedness between Bitcoin, Stock Market, Gold, Oil, Bond and Exchange Rate: Evidence from Quantile VAR Approach and Portfolio Strategies",
+      "search_date": "2026-11-29",
+      "authors": "Zekai Şenol; Bahri Fatih Tekin",
+      "year": "2026",
+      "journal": "Central European Business Review, 15(1), 29–60",
+      "doi": "https://doi.org/10.18267/j.cebr.405",
+      "citations": "1 次（Crossref）／OpenAlex 尚無可解析紀錄（2026-11-29）",
+      "openalex_id": "未收錄",
+      "openalex_url": "",
+      "fulltext_url": "https://cebr.vse.cz/pdfs/cbr/2026/01/02.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2015 年 1 月 2 日至 2024 年 3 月 1 日的日資料，將 Bitcoin、黃金、Brent 原油、美國兩年期公債殖利率、美元指數與 MSCI 世界指數納入 QVAR-GFEVD connectedness，並比較 0.05、0.50 與 0.95 分位下的靜態與動態 spillovers，再評估多種投資組合與避險比率。TCI 在下尾、中位與上尾分別為 74.64%、26.56% 與 73.31%，顯示極端狀態下跨市場共享衝擊大幅上升。Bitcoin 在下尾與中位為淨接收者、上尾為淨傳遞者；MSCI 世界指數是最穩定的重要衝擊來源。投資組合結果顯示 Bitcoin 配置權重偏低、以美元指數或黃金避險 Bitcoin 的成本較高，作者據此判定 Bitcoin 的整體避險能力有限。",
+      "tags": [
+        "QVAR",
+        "quantile connectedness",
+        "GFEVD",
+        "Bitcoin",
+        "portfolio strategies",
+        "hedging effectiveness"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "MSCI World",
+        "gold",
+        "Brent oil",
+        "US 2-year yield",
+        "Dollar Index",
+        "tail connectedness"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-11-29 以期刊 CC BY-NC-ND 公開 PDF、正式書目頁與 Crossref 核驗。Crossref 關係欄位未列更正或撤回；OpenAlex 尚無可解析紀錄。",
+        "【研究問題與動機】Bitcoin 與股票、黃金、原油、債券及匯率市場的 connectedness 是否隨熊市、常態與牛市改變？Bitcoin 在不同狀態是衝擊傳遞者或接收者？哪些投資組合與避險配置能降低風險？",
+        "【研究變數】Bitcoin、金價（盎司）、Brent 原油、美國兩年期公債殖利率、美元指數（DXY）與 MSCI 世界指數；以日價格或殖利率計算百分比報酬。",
+        "【資料／市場／樣本】全球／美國基準資產日資料，2015-01-02 至 2024-03-01，來源為 Refinitiv Eikon；實際樣本筆數未報告。期間涵蓋美中貿易衝突、COVID-19、俄烏戰爭與以哈衝突。",
+        "【模型與估計】Ando et al. 型 QVAR-GFEVD connectedness，分位 τ=0.05、0.50、0.95，估計 TCI、TO、FROM、NET 與動態 spillovers；投資組合涵蓋 MVP、MCP、MCoP、risk-parity、Kroner–Ng 權重、Kroner–Sultan hedge ratios 與 Ederington hedge effectiveness。正文未清楚集中報告 lag、H 與 rolling window 的基準數值。",
+        "【穩健性檢驗】報告 ERS 單根檢定、Jarque–Bera、Box–Pierce Q／Q²、Kendall 相關與三個分位的靜態／動態結果；未見獨立的替代 lag、forecast horizon、rolling window 或替代資產代理之穩健性章節。",
+        "【主要結果】TCI 在 τ=0.05、0.50、0.95 分別為 74.64%、26.56%、73.31%。Bitcoin 的 NET 分別為 −1.41、−0.37、+1.05；MSCI 世界指數 NET 為 +3.07、+3.28、+3.29，是跨狀態較穩定的傳遞者。COVID-19 與俄烏戰爭期間 Bitcoin 曾轉為傳遞者；黃金正常狀態傳遞、尾部接收，原油則相反。",
+        "【作者提出的限制】正文結論未另列限制段落；作者主要把政策與實務含意放在 Bitcoin 的風險、監理與投資組合配置，沒有明確討論估計不確定性、代理選擇或外部效度。",
+        "【其他限制】樣本量、QVAR lag／H／rolling window 與參數選擇未集中清楚報告，且缺少替代規格穩健性。文中把 TCI=26.56 的敘述寫成 26.56% 為自有衝擊、其餘來自模型外因素，與 TCI 的標準定義不一致；正確解讀應是約 26.56% 的預測誤差變異來自跨變量 shocks。 connectedness 與事件同期變動亦不能視為因果。",
+        "【APA 7】Şenol, Z., & Tekin, B. F. (2026). The connectedness between Bitcoin, stock market, gold, oil, bond and exchange rate: Evidence from quantile VAR approach and portfolio strategies. Central European Business Review, 15(1), 29–60. https://doi.org/10.18267/j.cebr.405",
+        "【與美智研究的關聯】3/5。直接重疊 QVAR、GFEVD、尾部分位、危機事件與動態淨角色；可借鏡同時報告 τ=0.05／0.50／0.95 矩陣及危機期角色轉換。主要差異：沒有氣候風險、綠色資產、TVP-VAR-SV 或 BK 頻率分解，且研究重點是 Bitcoin 避險與一般金融資產。可追蹤引用：Ando et al. quantile connectedness 與 MCoP／hedging 方法。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法全文精讀",
+          "evidence": "期刊公開 32 頁 PDF 與正式書目頁可核驗，授權為 CC BY-NC-ND 4.0。",
+          "confidence": "high",
+          "source": "Central European Business Review／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【系統】Bitcoin 與五類傳統金融資產",
+          "evidence": "BTC、黃金、Brent、兩年期美債殖利率、DXY、MSCI World，日資料 2015-01-02 至 2024-03-01。",
+          "confidence": "high",
+          "source": "全文資料段",
+          "connections": []
+        },
+        {
+          "claim": "【方法】QVAR-GFEVD 與投資組合策略",
+          "evidence": "τ=0.05／0.50／0.95 的 connectedness，加上 MVP、MCP、MCoP、risk parity 與 hedge ratios。",
+          "confidence": "high",
+          "source": "全文方法段",
+          "connections": []
+        },
+        {
+          "claim": "【尾部放大】極端狀態 connectedness 約為中位三倍",
+          "evidence": "TCI 為 74.64%、26.56%、73.31%。",
+          "confidence": "high",
+          "source": "Tables 4–6",
+          "connections": []
+        },
+        {
+          "claim": "【Bitcoin 角色】下尾／中位接收，上尾傳遞",
+          "evidence": "NET 分別為 −1.41、−0.37、+1.05。",
+          "confidence": "high",
+          "source": "Tables 4–6",
+          "connections": []
+        },
+        {
+          "claim": "【股票角色】MSCI World 是穩定淨傳遞者",
+          "evidence": "三個分位的 NET 皆為正，約 +3.07 至 +3.29。",
+          "confidence": "high",
+          "source": "Tables 4–6",
+          "connections": []
+        },
+        {
+          "claim": "【危機異質性】Bitcoin 淨角色隨事件轉換",
+          "evidence": "動態圖與結論報告其在 COVID-19、俄烏戰爭期間呈傳遞者特徵。",
+          "confidence": "medium",
+          "source": "動態結果／結論",
+          "connections": []
+        },
+        {
+          "claim": "【避險】Bitcoin 的整體避險能力有限",
+          "evidence": "風險降低型投資組合中的 BTC 權重偏低，避險 BTC 所需 DXY、股票或黃金部位較高。",
+          "confidence": "medium",
+          "source": "投資組合與 hedge ratio 結果",
+          "connections": []
+        },
+        {
+          "claim": "【品質警示】正文對中位 TCI 的文字解讀錯置",
+          "evidence": "TCI 26.56 應指跨變量 shocks 的份額，而非自有衝擊或模型外因素。",
+          "confidence": "high",
+          "source": "Table 5 與方法定義交叉核對",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-11-28-cpu-renewable-developed-economies",
       "title": "Climate Policy Uncertainty and Renewable Energy Market Stability in Developed Economies: A Quantile Connectedness Approach",
