@@ -1,6 +1,6 @@
 {
-  "total": 310,
-  "updated": "2026-11-29 20:18:37",
+  "total": 312,
+  "updated": "2026-11-30 20:10:48",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,239 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-11-30-carbon-futures-energy-transition-network",
+      "title": "Carbon Futures in the Global Energy-Transition Investment Network: Quantile–Frequency Return Connectedness and Bilateral Heterogeneity",
+      "search_date": "2026-11-30",
+      "authors": "Xueping Tan; Qiulian Li; Menghao Zhu; Jiayi Wang; Niuniu Song",
+      "year": "2026",
+      "journal": "Sustainability, 18(23), Article 12190",
+      "doi": "https://doi.org/10.3390/su182312190",
+      "citations": "0 次（Crossref）／OpenAlex 尚無可解析紀錄（2026-11-30）",
+      "openalex_id": "未收錄",
+      "openalex_url": "",
+      "fulltext_url": "https://www.mdpi.com/2071-1050/18/23/12190",
+      "reading_level": "全文精讀",
+      "abstract": "本文建立涵蓋碳期貨、化石能源、資源／礦業股票與永續金融資產的 11 市場全球能源轉型投資網路，以 2014–2024 年 2,359 筆同步日報酬估計 QVAR-GFEVD、Baruník–Křehlík 絕對頻率 connectedness、300 日 rolling bilateral NPDC，並以 98 個月觀測檢驗六類外部不確定性與 connectedness 的條件關聯。全頻 TCI 在 τ=0.05、0.50、0.95 分別為 85.01、40.86、84.76；下尾的 2–5 日與 >5 日成分近乎各半，上尾則以短期為主。全球碳指數雖是系統淨接收者，對煤炭在兩個尾端卻經常呈正向雙邊淨傳遞。作者明確指出結果非因果，且煤炭連續期貨換月跳點、極端分位校準、重疊視窗與 HAC bandwidth 均限制推論。",
+      "tags": [
+        "QVAR",
+        "Baruník–Křehlík",
+        "frequency connectedness",
+        "carbon futures",
+        "energy transition",
+        "bilateral NPDC"
+      ],
+      "topics": [
+        "碳市場/碳交易",
+        "潔淨能源",
+        "能源市場",
+        "綠債/ESG",
+        "氣候風險/政策",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "global energy-transition investment network",
+        "GCI",
+        "rare-earth equities",
+        "green bonds",
+        "external uncertainty",
+        "HAC inference"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-11-30 以 MDPI CC BY 公開全文、補充材料目錄、Crossref 精確 DOI metadata 與 OpenAlex DOI filter 核驗。Crossref 未列更正或撤回關係；OpenAlex 尚未建立可解析紀錄，因此不把缺失誤記為零引用。",
+        "【研究問題與動機】碳期貨、化石能源、資源／礦業股票與永續金融資產的報酬 connectedness 如何隨條件分位、投資期限與時間改變？碳基準的系統淨角色是否會掩蓋特定市場的雙邊傳遞？六類外部不確定性與 connectedness 是否仍有聯合關聯？",
+        "【研究變數】11 個日報酬基準：Rotterdam coal、Henry Hub natural gas、Brent oil 連續期貨；全球稀土／戰略金屬、金礦與基本金屬生產者股票；綠色經濟、潔淨能源、綠債與 ESG 股票指數；S&P Global Carbon Credit Index。月迴歸加入 EPU、CPU、GPR、VIX、weather-disaster exposure 與 infectious-disease EMV。",
+        "【資料／市場／樣本】全球跨資產市場；價格層級 2014-09-30 至 2024-06-07，日對數報酬 2014-10-01 至 2024-06-07，共 2,359 個共同交易日且無缺值；月迴歸共 98 個觀測。GCI 近 48.96% 樣本位於 2019-07-25 正式推出前的回溯建構期；原始資料受供應商限制，作者聲明可在條件允許下向通訊作者索取。",
+        "【模型與估計】QVAR(1)-GFEVD，τ=0.05／0.50／0.95、H=100、300 日 rolling window；Baruník–Křehlík 絕對頻率分解切為 2–5 日與 >5 日，計算 TCI、TO、FROM、NET 與 NPDC。R 4.6.1／ConnectednessApproach 1.0.4，scenario=ABS、corrected=FALSE。月迴歸為 AR(2)+六個落後一期不確定性指標，OLS 搭配 Newey–West HAC(12) 與 Benjamini–Hochberg 多重檢定。",
+        "【穩健性檢驗】補充材料檢查平穩性、QVAR 結構穩定與 spectral／quantile calibration、替代模型與 FEVD、rolling-window 長度、winsorization、GCI 正式推出後子樣本、煤炭極端換月觀測剔除、事件邊界、HAC(6／12／18)、迴歸落後期與影響值；亦區分 COVID 與俄烏戰爭三段描述性子樣本。",
+        "【主要結果】全頻 TCI 在 τ=0.05／0.50／0.95 為 85.01／40.86／84.76。下尾短／長期成分為 42.77／42.25，上尾為 53.62／31.14。GCI 全系統 NET 為 −2.03／−9.73／−2.76，但對 COAL 的尾端全頻 NPDC 平均為 +1.665／+1.344，正值視窗占 92.7%／89.1%。HAC(12) 下部分 joint tests 通過 BH 調整，但 HAC(6) 全數不顯著，且無單一不確定性係數通過多重檢定。",
+        "【作者提出的限制】GCI 組成隨時間改變且含大量回溯資料；連續煤炭期貨有未調整換月跳點；QVAR、GFEVD、視窗與頻帶選擇影響估計，極端分位有 spectral instability 與 calibration 問題；重疊視窗與第二階段迴歸未完整傳遞第一階段不確定性；月樣本短、代理指標有測量誤差；connectedness 與事件分段皆不能識別因果。",
+        "【其他限制與品質警示】HAC bandwidth 對聯合顯著性高度敏感，HAC(6) 無一通過而 HAC(18) 有七式通過，故不宜挑選基準規格宣稱不確定性具有穩健效果。GCI 的跨制度複合指數與生產者股票不能直接外推到單一 ETS、實體金屬或公司；尚未做交易成本、樣本外預測與投資組合回測。",
+        "【APA 7】Tan, X., Li, Q., Zhu, M., Wang, J., & Song, N. (2026). Carbon futures in the global energy-transition investment network: Quantile–frequency return connectedness and bilateral heterogeneity. Sustainability, 18(23), Article 12190. https://doi.org/10.3390/su182312190",
+        "【與美智研究的關聯】5/5。直接重疊 QVAR、BK 頻率分解、CPU／GPR、不確定性、碳市場、潔淨能源、綠債與尾部 spillovers。可借鏡：ABS 頻率加總、系統 NET 與雙邊 NPDC 分離、BH 多重檢定、HAC bandwidth 敏感度與第一階段不確定性警示。主要差異：未採 TVP-VAR-SV，CPU 只在第二階段而非網絡節點，且核心碳變數是全球複合期貨指數。可追蹤引用：Ando et al.（2022）、Baruník–Křehlík（2018）與 Qiao et al.（2024）。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法全文精讀",
+          "evidence": "MDPI CC BY 全文、補充材料目錄與 Crossref DOI metadata 可公開核驗；OpenAlex 尚未收錄。",
+          "confidence": "high",
+          "source": "MDPI／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【系統】11 個碳—能源轉型投資基準",
+          "evidence": "涵蓋化石期貨、礦業股票、綠色金融與全球碳期貨；2,359 個共同交易日。",
+          "confidence": "high",
+          "source": "全文方法與資料段",
+          "connections": []
+        },
+        {
+          "claim": "【方法】QVAR-GFEVD 加 ABS 頻率分解",
+          "evidence": "τ=0.05／0.50／0.95、H=100、W=300；頻帶為 2–5 日與 >5 日。",
+          "confidence": "high",
+          "source": "全文方法段",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】TCI 遠高於中位",
+          "evidence": "全頻 TCI 為 85.01／40.86／84.76；兩尾總量相近但頻率組成不同。",
+          "confidence": "high",
+          "source": "Table 3",
+          "connections": []
+        },
+        {
+          "claim": "【碳市場角色】系統淨接收不排除雙邊傳遞",
+          "evidence": "GCI 整體 NET 為負，但對煤炭在兩尾平均 NPDC 為正且大多數 rolling windows 為正。",
+          "confidence": "medium",
+          "source": "Table 3 與 rolling NPDC；受換月跳點影響",
+          "connections": []
+        },
+        {
+          "claim": "【期限】下尾長期成分較重要",
+          "evidence": "下尾 42.77／42.25 幾乎各半，上尾則短期 53.62 明顯高於長期 31.14。",
+          "confidence": "high",
+          "source": "全文結果段",
+          "connections": []
+        },
+        {
+          "claim": "【不確定性】聯合關聯取決於 HAC bandwidth",
+          "evidence": "HAC(12) 有三式通過調整，HAC(6) 無一通過，HAC(18) 則有七式通過。",
+          "confidence": "high",
+          "source": "Supplementary Table S8／結果段",
+          "connections": []
+        },
+        {
+          "claim": "【識別邊界】connectedness 不是結構性因果",
+          "evidence": "GFEVD 未識別結構衝擊，落後指標與 overlapping windows 也不建立嚴格時間排序。",
+          "confidence": "high",
+          "source": "全文方法與限制段",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】分開報告系統與雙邊角色",
+          "evidence": "同一碳基準可在全網路淨接收、卻對特定能源市場淨傳遞；適合美智研究的 NET／NPDC 對照。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-11-30-quantile-spillover-inference-decomposition",
+      "title": "(Quantile) Spillover Indexes: Simulation-Based Evidence, Confidence Intervals and a Decomposition",
+      "search_date": "2026-11-30",
+      "authors": "Giovanni Bonaccolto; Massimiliano Caporin; Syed Jawad Hussain Shahzad",
+      "year": "2026",
+      "journal": "Journal of Financial Econometrics, 24(1), Article nbaf021",
+      "doi": "https://doi.org/10.1093/jjfinec/nbaf021",
+      "citations": "8 次（Crossref）／OpenAlex 尚無可解析紀錄（2026-11-30）",
+      "openalex_id": "未收錄",
+      "openalex_url": "",
+      "fulltext_url": "https://academic.oup.com/jfec/article/24/1/nbaf021/8363192",
+      "reading_level": "全文精讀",
+      "abstract": "本文以模擬、推論程序與 S&P 100 金融公司實證重新檢驗 VAR／QVAR spillover index。核心結果是：若保留不顯著或本來為零的係數，spillover 會系統性上偏，且小樣本、極端分位與低殘差相關下偏誤尤其明顯；regularization 或 general-to-specific 篩選可降低偏誤。作者進一步提出 quantile spillover 的 wild-bootstrap 信賴區間，並把總指數分成殘差當期相關、模型動態與交互項。2016–2025 年 S&P 100 金融公司實現變異數顯示，殘差相關通常貢獻 75% 以上；壓力期 τ=0.90 的未篩選與篩選指數差距 1.85 且顯著。這篇方法論直接提醒尾部 QVAR 研究須同時報告係數篩選、信賴區間與當期／動態來源。",
+      "tags": [
+        "QVAR",
+        "quantile spillover index",
+        "simulation",
+        "wild bootstrap",
+        "confidence interval",
+        "spillover decomposition"
+      ],
+      "topics": [
+        "方法論",
+        "金融市場"
+      ],
+      "keywords": [
+        "upward bias",
+        "regularization",
+        "general-to-specific",
+        "residual correlation",
+        "dynamic interdependence",
+        "realized variance"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-11-30 以 Oxford Academic 正式文章全文內容、Crossref 精確 DOI metadata 與 SSRN 作者版本書目交叉核驗。Crossref 關係欄位未列更正或撤回；OpenAlex 直接 DOI 與 filter 查詢均為零結果，故不虛構 OpenAlex ID 或引用數。",
+        "【研究問題與動機】VAR／QVAR spillover index 是否因保留無關係數而上偏？如何為 quantile spillover 建立可操作的信賴區間？觀察到的 connectedness 究竟來自落後動態，還是殘差的當期相關？",
+        "【研究變數】模擬部分生成不同樣本量、殘差相關與稀疏係數結構的 VAR／QVAR；實證部分使用 S&P 100 金融公司實現變異數，並以 S&P 100 波動門檻區分 stable 與 stressed regimes。正式全文片段未完整列出所有公司名稱。",
+        "【資料／市場／樣本】美國 S&P 100 金融公司；2016-01-04 至 2025-04-30，共 T=2,345 日；另做全樣本、stable 與 stressed 子樣本。模擬主要以 1,000 次 replication 比較真值、未篩選與篩選後 spillover。",
+        "【模型與估計】VAR 與 QVAR-GFEVD spillover；QVAR 實證分位 τ=0.10／0.50／0.90、H=10。以係數顯著性／general-to-specific 與 regularization 去除無關參數；用符合 QVAR 殘差特性的 wild bootstrap 建立 95% CI，並以 moving-block bootstrap 檢查。總 spillover 分解為 residual-correlation component、mean-dynamic component 與 interaction component。",
+        "【穩健性檢驗】多種樣本量、零係數密度與低／高殘差相關 DGP；VAR 與 QVAR 平行比較；wild bootstrap 與 overlapping moving-block bootstrap coverage；全樣本、stable／stressed regimes；篩選與未篩選指數是否落在信賴區間內。作者亦檢查 T 增大後偏誤是否依一致性收斂。",
+        "【主要結果】保留不顯著係數會使 spillover 上偏，偏誤在小樣本、極端分位及許多真零係數時更大；篩選／正則化可明顯降低但小樣本仍受 type-I error 影響。實證全樣本篩選後 QVAR spillover 自 τ=0.10 的 87.96 升至 τ=0.90 的 89.31；壓力期 τ=0.90 的未篩選—篩選差 1.85 且顯著。殘差相關成分多超過 75%，最高達 90.55%，動態成分通常低於 6%。",
+        "【作者提出的限制】小樣本仍可能因 type-I error 留下偏誤；未來需發展 Bayesian 信賴區間，並更深入檢驗市場壓力下大衝擊如何改變殘差相關及其對 spillover 的貢獻。bootstrap 的設計與 block length 也需要配合資料依賴結構。",
+        "【其他限制】實證只用美國大型金融公司的實現變異數，不能直接外推到碳、能源或跨國報酬網路；高 spillover 主要由 contemporaneous residual correlation 驅動時，不應解讀為強烈的動態或因果傳遞。係數篩選本身引入模型選擇不確定性，信賴區間是否完整涵蓋此步驟仍需審慎。",
+        "【APA 7】Bonaccolto, G., Caporin, M., & Shahzad, S. J. H. (2026). (Quantile) spillover indexes: Simulation-based evidence, confidence intervals and a decomposition. Journal of Financial Econometrics, 24(1), Article nbaf021. https://doi.org/10.1093/jjfinec/nbaf021",
+        "【與美智研究的關聯】5/5。雖非氣候應用，卻直接檢驗 QVAR spillover 的有限樣本上偏、信賴區間與當期／動態來源，是美智 CPU × 綠色資產研究的關鍵方法警示。可借鏡：係數篩選／regularization、bootstrap CI、樣本量敏感度、residual-correlation decomposition 與壓力期分段。主要差異：未含 BK 頻率分解、TVP-VAR-SV 或氣候變數。可追蹤引用：Ando et al.（2022）QVAR、Choi and Shin（2020）bootstrap spillover inference。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式全文精讀",
+          "evidence": "Oxford Academic 正式全文內容與 Crossref DOI metadata 可核驗；OpenAlex 尚未收錄。",
+          "confidence": "high",
+          "source": "Oxford Academic／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【方法風險】未篩選 QVAR 係數會造成上偏",
+          "evidence": "模擬顯示無關係數把 forecast-error variance shares 與 spillover index 推高。",
+          "confidence": "high",
+          "source": "模擬實驗",
+          "connections": []
+        },
+        {
+          "claim": "【有限樣本】極端分位尤其脆弱",
+          "evidence": "小樣本、低殘差相關與多真零係數下偏誤更大；一致性只在 T 增大後逐步消除。",
+          "confidence": "high",
+          "source": "模擬結果",
+          "connections": []
+        },
+        {
+          "claim": "【推論】可用 wild bootstrap 建立 95% CI",
+          "evidence": "作者提出 QVAR-compatible residual wild bootstrap，並以 moving-block bootstrap 比較 coverage。",
+          "confidence": "high",
+          "source": "全文第 3 節與補充模擬",
+          "connections": []
+        },
+        {
+          "claim": "【實證】壓力期上尾的篩選差異顯著",
+          "evidence": "stressed regime、τ=0.90 下未篩選與篩選指數差 1.85，為最大且顯著差異。",
+          "confidence": "high",
+          "source": "S&P 100 金融公司實證",
+          "connections": []
+        },
+        {
+          "claim": "【分解】spillover 多由殘差當期相關驅動",
+          "evidence": "correlation component 通常超過 75%，最高 90.55%；dynamic component 多低於 6%。",
+          "confidence": "high",
+          "source": "decomposition table",
+          "connections": []
+        },
+        {
+          "claim": "【解讀】高 connectedness 不等於強動態傳遞",
+          "evidence": "當大部分指數來自 contemporaneous residual correlation，不能把總指數全解讀為 lagged propagation。",
+          "confidence": "high",
+          "source": "方法分解與比較判讀",
+          "connections": []
+        },
+        {
+          "claim": "【實作】正則化或 general-to-specific 可降偏",
+          "evidence": "兩類程序都能移除無關係數並使估計靠近真值，但小樣本仍有 type-I error。",
+          "confidence": "high",
+          "source": "模擬與實證",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】美智研究應同時報告 CI 與來源分解",
+          "evidence": "僅報 TCI／NET 可能混合有限樣本偏誤、殘差相關與真正動態；CI 與 decomposition 可提高可稽核性。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-11-29-svb-clean-energy-bitcoin-bk",
       "title": "Return connectedness across equity, bond, crude oil, clean energy and Bitcoin markets around the Silicon Valley Bank collapse",
