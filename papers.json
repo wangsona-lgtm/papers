@@ -1,6 +1,6 @@
 {
-  "total": 312,
-  "updated": "2026-11-30 20:10:48",
+  "total": 316,
+  "updated": "2026-12-01 20:10:28",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,469 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-01-climate-risk-financial-institutions-lasso-qvar-bk",
+      "title": "Study of risk spillover effects on financial institutions under climate risk shocks",
+      "search_date": "2026-12-01",
+      "authors": "Xiao-Li Gong; Wei Wei; Xiong Xiong",
+      "year": "2026",
+      "journal": "Research in International Business and Finance, 92, Article 103649",
+      "doi": "https://doi.org/10.1016/j.ribaf.2026.103649",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-01）",
+      "openalex_id": "W7219813098",
+      "openalex_url": "https://openalex.org/W7219813098",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S027553192600379X",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2007–2023 年中國 30 家 A 股上市金融機構為對象，透過網路蒐集與文本分析建立同時涵蓋實體與轉型面向的氣候風險指標，再以 LASSO-QVAR-BK 建構分位數與期限別風險 spillover 網路。出版商摘要與可見片段指出，氣候風險較高時金融機構間風險連結加深，且傳遞呈現市場狀態與頻率異質性；面板機制檢驗把資產負債表與市場預期列為主要關聯管道，後續機器學習模型則整合氣候、網路拓樸與金融變數預警 spillovers。由於正文直接存取受限，本文僅作摘要層級分析，且不把 connectedness 或面板關聯寫成因果。",
+      "tags": [
+        "LASSO-QVAR",
+        "Baruník–Křehlík",
+        "quantile-frequency spillovers",
+        "climate physical risk",
+        "climate transition risk",
+        "financial institutions"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "AI/科技",
+        "金融市場"
+      ],
+      "keywords": [
+        "adaptive climate dual-risk index",
+        "A-share financial institutions",
+        "complex network",
+        "balance-sheet channel",
+        "market expectations",
+        "machine-learning early warning"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-12-01 以 ScienceDirect 出版商摘要與可見章節片段、Crossref 精確 DOI metadata、OpenAlex DOI 紀錄核驗。直接開啟出版商正文回傳 403，故未宣稱全文精讀。Crossref 未列更正或撤回關係；OpenAlex W7219813098 顯示 is_retracted=false、0 次引用、closed access。",
+        "【研究問題與動機】實體與轉型氣候風險如何與中國金融機構之間的短、長期尾部風險 spillovers 及網路拓樸共同變動？哪些金融機構在不同分位與期限較可能成為風險輸入或輸出節點？氣候與網路資訊能否改善 spillover 預警？",
+        "【研究變數】以文本分析建立的氣候雙重風險指標；30 家 A 股上市金融機構的市場風險序列；LASSO-QVAR-BK 所得動態風險輸入、輸出與網路拓樸指標；面板機制變數涵蓋資產負債表與市場預期；預警模型另加入金融變數。摘要未列出全部機構、原始價格欄位與每項代理變數定義。",
+        "【資料／市場／樣本】中國 A 股金融機構，30 家上市機構，期間 2007–2023。可見片段稱使用 microdata，但未報告價格／報酬頻率、文本語料來源清單、同步交易處理或實際觀測筆數。",
+        "【模型與估計】文本分析與網路蒐集建構氣候風險指標；LASSO 正則化 QVAR 搭配 Baruník–Křehlík 頻率分解形成分位數—期限 spillover 網路；再以複雜網路指標、面板迴歸與機器學習預警模型分析。lag、forecast horizon、分位點、頻帶切點及演算法超參數在可取得文字中未報告。",
+        "【穩健性檢驗】出版商摘要只表示預警模型驗證所選指標的有效性，未提供樣本外切割、交叉驗證、替代氣候指標、網路規格、模型比較或預測指標數值；因此本筆不推斷其穩健性設計。",
+        "【主要結果】摘要指出氣候風險升高伴隨金融機構內部連結與風險 contagion 增強，spillovers 具有分位數與頻率異質性；面板機制結果把資產負債表與市場預期列為主要關聯管道；納入氣候風險、網路拓樸與金融變數的機器學習模型可進行 spillover 預警，但摘要未提供 TCI、方向性數值或預測準確率。",
+        "【作者提出的限制】可取得的摘要與片段未列作者限制；在未取得完整正文前，不推斷作者是否討論文本指標誤差、金融機構存活偏誤、LASSO 選模不確定性或預警模型外部效度。",
+        "【其他限制】只有 30 家中國上市金融機構，外推至非上市銀行、保險、證券機構或其他國家需審慎。文字指標、正則化選模與網路估計的不確定性可能向後傳遞；摘要未證明面板所稱機制具有結構性因果識別，也未交代模型是否真正樣本外驗證。",
+        "【APA 7】Gong, X.-L., Wei, W., & Xiong, X. (2026). Study of risk spillover effects on financial institutions under climate risk shocks. Research in International Business and Finance, 92, Article 103649. https://doi.org/10.1016/j.ribaf.2026.103649",
+        "【與美智研究的關聯】5/5。直接重疊氣候實體／轉型風險、QVAR、LASSO 高維網路、BK 頻率分解與短長期 spillovers；可借鏡：把氣候指標納入尾部網路、正則化多機構系統、以網路拓樸支援預警。主要差異：研究對象是中國金融機構而非綠色資產，未採 TVP-VAR-SV，且可見文字未提供 CPU 作為獨立節點。可追蹤引用：Baruník–Křehlík frequency decomposition、LASSO-QVAR 與氣候雙重風險指標建構。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要與出版商可見片段",
+          "evidence": "ScienceDirect 摘要可核驗方法與主要方向；正文直接存取回傳 403，未取得可讀全文。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【系統】30 家中國 A 股金融機構",
+          "evidence": "可見結論片段明示 2007–2023 年與 30 家上市金融機構。",
+          "confidence": "high",
+          "source": "出版商可見結論片段",
+          "connections": []
+        },
+        {
+          "claim": "【氣候指標】同時處理實體與轉型風險",
+          "evidence": "研究以網路蒐集與文本分析建立 adaptive climate dual-risk index。",
+          "confidence": "medium",
+          "source": "摘要與 highlights；完整字典未取得",
+          "connections": []
+        },
+        {
+          "claim": "【方法】LASSO-QVAR-BK",
+          "evidence": "正則化 QVAR 結合頻率分解，用於分位數與期限別 spillover 網路。",
+          "confidence": "high",
+          "source": "摘要與 highlights",
+          "connections": []
+        },
+        {
+          "claim": "【結果】氣候風險伴隨金融連結加深",
+          "evidence": "摘要報告 climate risks exacerbate inter-financial linkages；未提供可核驗效果量。",
+          "confidence": "medium",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】spillover 具有頻率異質性",
+          "evidence": "摘要明示 contagion 呈現 temporal and frequency heterogeneity。",
+          "confidence": "medium",
+          "source": "摘要；頻帶與數值未報告",
+          "connections": []
+        },
+        {
+          "claim": "【機制】資產負債表與市場預期是關聯管道",
+          "evidence": "作者的面板機制測試指向兩條管道，但摘要不足以確認因果識別。",
+          "confidence": "medium",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【預警】氣候與網路特徵被納入機器學習",
+          "evidence": "摘要稱模型可高精度預測 spillovers，但未公開指標值與樣本外切割。",
+          "confidence": "low",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】氣候尾部網路可結合正則化與頻率分解",
+          "evidence": "對美智研究最直接的貢獻是 LASSO-QVAR-BK 的高維氣候風險網路設計。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-01-brics-sustainability-uncertainty-qqvar",
+      "title": "What drives risk transmission across BRICS? The role of sustainability uncertainty and conventional risks: Evidence from a Quantile-on-Quantile VAR",
+      "search_date": "2026-12-01",
+      "authors": "Wafa HadjMohamed; Salma Tarchella",
+      "year": "2026",
+      "journal": "Development and Sustainability in Economics and Finance, 12, Article 100167",
+      "doi": "https://doi.org/10.1016/j.dsef.2026.100167",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-01）",
+      "openalex_id": "W7220702212",
+      "openalex_url": "https://openalex.org/W7220702212",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S2950524026000545",
+      "reading_level": "摘要層級",
+      "abstract": "本文把 BRICS 股市波動與永續不確定性（ESG、轉型與實體風險）、總體不確定性及全球金融因子放進同一 risk-transmission 系統，使用 2006 年 3 月至 2024 年 2 月月資料，先以 EGARCH(1,1) 取得股市波動，再以 TVP-VAR 與 Quantile-on-Quantile VAR 描述時間變動與尾部非線性 connectedness。摘要顯示，納入全球風險因子後系統連結上升，BRICS 市場在擴充網路中皆呈淨接收者；總體不確定性是較主要 spillover 來源，永續不確定性本身雖多為淨吸收者，仍與更同步的市場反應及極端分位 connectedness 上升相伴。結果屬關聯性網路證據，不應寫成 ESG 或氣候不確定性的因果效果。",
+      "tags": [
+        "Q-QVAR",
+        "TVP-VAR",
+        "EGARCH",
+        "sustainability uncertainty",
+        "BRICS",
+        "tail connectedness"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "宏觀總體",
+        "地緣政治/國防",
+        "金融市場"
+      ],
+      "keywords": [
+        "ESG uncertainty",
+        "transition risk",
+        "physical risk",
+        "economic policy uncertainty",
+        "global financial risk",
+        "emerging markets"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-12-01 以 ScienceDirect 出版商摘要與可見方法／資料片段、Crossref 精確 DOI metadata、OpenAlex DOI 紀錄核驗。直接開啟正文回傳 403，故未宣稱全文精讀。Crossref 未列更正或撤回關係；OpenAlex W7220702212 顯示 is_retracted=false、0 次引用、closed access。",
+        "【研究問題與動機】永續相關不確定性、總體不確定性與全球金融風險如何共同改變 BRICS 股市波動網路？這些來源在正常與極端市場條件下是風險傳遞者或接收者？把永續風險納入後，既有的分散效果是否弱化？",
+        "【研究變數】BRICS 股市指數月收盤價及 EGARCH 波動；ESGU、轉型風險（TRI）與實體風險（PRI）；EPU、UCT（可見文字未展開完整名稱）；VIX、美元與油價。各指標資料庫、轉換與標準化方式在可取得文字中未完整報告。",
+        "【資料／市場／樣本】BRICS 股市與全球外部風險指標，月資料，期間 2006-03 至 2024-02。可見片段未報告缺值處理、各國指數代碼與最終有效樣本筆數。",
+        "【模型與估計】先用 EGARCH(1,1) 估計各 BRICS 股市條件波動，再以無固定 rolling window 的 TVP-VAR connectedness 描述時間變動，並以 Quantile-on-Quantile VAR 衡量不同條件分位組合的非線性 spillovers。lag、forecast horizon、Q-Q quantile grid 與先驗設定未在可見文字中報告。",
+        "【穩健性檢驗】可取得摘要與片段未列替代波動模型、替代不確定性指標、樣本分割、估計窗口或敏感度檢驗；因此不把危機期圖形比較冒充正式穩健性分析。",
+        "【主要結果】納入全球風險因子後總體 interconnectedness 明顯提高，擴充系統中的 BRICS 市場皆成為淨接收者；總體不確定性被報告為主要 spillover 來源。ESG、轉型與實體風險等永續不確定性雖多呈淨吸收者，仍與市場回應同步化及極端分位 connectedness 增強相伴，分散空間因而縮小。摘要未提供 TCI 或方向性 spillover 數值。",
+        "【作者提出的限制】可取得摘要未列作者限制；未取得正文前，不推斷作者是否討論 BRICS 聚合、月頻率、波動生成值、外部風險共線性或 Q-QVAR 維度增加的限制。",
+        "【其他限制】兩階段 EGARCH 波動估計的不確定性可能未完全傳遞至 connectedness；月資料弱化高頻危機反應，BRICS 結構差異也可能被聚合網路掩蓋。外部因子同時進入系統時，淨角色與同步化仍是模型相依的關聯結果，不能視為結構性因果。",
+        "【APA 7】HadjMohamed, W., & Tarchella, S. (2026). What drives risk transmission across BRICS? The role of sustainability uncertainty and conventional risks: Evidence from a quantile-on-quantile VAR. Development and Sustainability in Economics and Finance, 12, Article 100167. https://doi.org/10.1016/j.dsef.2026.100167",
+        "【與美智研究的關聯】4/5。重疊氣候／永續不確定性、TVP-VAR、尾部 connectedness 與分位數間非線性；可借鏡：把實體、轉型、ESG 與總體風險並列，並比較 Q-Q 分位配對下的淨角色。主要差異：沒有 BK 頻率分解或 TVP-VAR-SV，研究對象是 BRICS 股市波動而非綠色資產，CPU 也非核心獨立節點。可追蹤引用：Quantile-on-Quantile VAR、TVP-VAR connectedness 與 ESG／transition／physical-risk 指標。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要與出版商可見片段",
+          "evidence": "ScienceDirect 提供摘要、方法與資料片段；正文直接開啟回傳 403。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【系統】BRICS 股市與三組外部風險",
+          "evidence": "永續、總體與全球金融因子被整合於同一 connectedness 系統。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資料】2006-03 至 2024-02 月資料",
+          "evidence": "出版商資料片段明示期間與頻率。",
+          "confidence": "high",
+          "source": "資料片段",
+          "connections": []
+        },
+        {
+          "claim": "【方法】EGARCH、TVP-VAR 與 Q-QVAR",
+          "evidence": "先估條件波動，再分別刻畫時間變動與分位數配對 spillovers。",
+          "confidence": "high",
+          "source": "方法片段",
+          "connections": []
+        },
+        {
+          "claim": "【網路】加入全球因子後 BRICS 皆為淨接收者",
+          "evidence": "摘要明示擴充網路由異質結構轉為各市場皆接收衝擊。",
+          "confidence": "medium",
+          "source": "摘要；方向性數值未報告",
+          "connections": []
+        },
+        {
+          "claim": "【來源】總體不確定性是主要 spillover 來源",
+          "evidence": "摘要直接報告 macroeconomic uncertainty dominates。",
+          "confidence": "medium",
+          "source": "摘要；未取得估計量",
+          "connections": []
+        },
+        {
+          "claim": "【永續風險】淨吸收不等於降低系統連結",
+          "evidence": "永續不確定性多為淨接收者，但伴隨更同步的反應與較高 connectedness。",
+          "confidence": "medium",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】極端分位 connectedness 較強",
+          "evidence": "摘要指出尾端市場狀態下 contagion 增強、分散機會下降。",
+          "confidence": "medium",
+          "source": "摘要；quantile grid 未取得",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】同時比較永續與傳統不確定性",
+          "evidence": "可作為美智研究中 CPU 與其他實體／轉型／總體風險的競合基準。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-01-sme-esg-fintech-energy-innovation",
+      "title": "Tail-driven asymmetries in sustainable finance: SMEs, ESG, and energy innovation under market stress",
+      "search_date": "2026-12-01",
+      "authors": "Amine Lahiani; Salma Mefteh-Wali; Nada Mselmi",
+      "year": "2026",
+      "journal": "Technological Forecasting and Social Change, 233, Article 124855",
+      "doi": "https://doi.org/10.1016/j.techfore.2026.124855",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-01）",
+      "openalex_id": "W7204176784",
+      "openalex_url": "https://openalex.org/W7204176784",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S004016252600332X",
+      "reading_level": "摘要層級",
+      "abstract": "本文使用 2018 年 11 月 12 日至 2025 年 5 月 22 日每日資料，以 QVAR connectedness 比較歐洲中小型企業、全球永續領袖、ESG、FinTech 與新能源創新五類指數在正常與極端市場狀態下的非線性 spillovers。摘要顯示，ESG 與 SME 指數在各市場狀態多為淨傳遞者，永續與 FinTech 指數多為淨接收者；新能源創新指數在波動市場通常傳遞衝擊，在正常狀態則可能轉為接收者。淨 spillover 結構同時隨時間與分位數改變，說明永續資產角色不宜以固定避險標籤概括。由於正文直接存取受限，本筆只做摘要層級判讀。",
+      "tags": [
+        "QVAR",
+        "quantile connectedness",
+        "sustainable finance",
+        "FinTech",
+        "energy innovation",
+        "SME equities"
+      ],
+      "topics": [
+        "潔淨能源",
+        "綠債/ESG",
+        "AI/科技",
+        "金融市場"
+      ],
+      "keywords": [
+        "MSCI Europe Small Cap",
+        "global sustainability leaders",
+        "ESG index",
+        "FinTech index",
+        "WilderHill New Energy",
+        "market stress"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-12-01 以 ScienceDirect 出版商摘要與可見資料片段、Crossref 精確 DOI metadata、OpenAlex DOI 紀錄及 RePEc 書目核驗。直接開啟正文回傳 403，故未宣稱全文精讀。Crossref 未列更正或撤回關係；OpenAlex W7204176784 顯示 is_retracted=false、0 次引用、closed access。",
+        "【研究問題與動機】SME、ESG、FinTech、永續領袖與新能源創新市場之間的 spillovers 是否隨分位數、時間與市場壓力改變？哪些市場在尾端是系統性傳遞者或接收者，這些角色能否支援更具狀態依賴的政策與配置？",
+        "【研究變數】五個每日指數報酬：MSCI Europe Small Cap（SME）、Nasdaq Future Global Sustainability Leaders（SUST）、FTSE IX Global ESG Equal Weighted Price（ESG）、FinTech 指數（FIN）與 WilderHill New Energy Global Innovation（INNOV）。可見文字未報告 FIN 的完整供應商代碼與報酬轉換細節。",
+        "【資料／市場／樣本】歐洲 SME 與全球永續、ESG、FinTech、新能源創新市場；每日資料，期間 2018-11-12 至 2025-05-22。資料供應商、共同交易日樣本數、時區與缺值同步方式在可取得文字中未報告。",
+        "【模型與估計】Quantile Vector Autoregression connectedness，用於比較正常、低尾與高尾市場狀態的總量、方向性與淨 spillovers，並追蹤其時間變動。摘要未報告 lag、forecast horizon、rolling window、分位點與是否採 corrected GFEVD。",
+        "【穩健性檢驗】可取得摘要未列替代指數、分位點、視窗、forecast horizon、事件子樣本或投資組合回測，因此本筆不推斷穩健性結論。",
+        "【主要結果】ESG 與 SME 指數在各市場狀態皆被報告為淨傳遞者，SUST 與 FIN 多為淨接收者；INNOV 在波動市場通常傳遞衝擊，在正常市場可轉為接收者。淨 spillovers 隨時間與分位數改變，且地緣政治緊張被作者用來解釋部分波動期變化；摘要未提供 TCI 或 NET 數值。",
+        "【作者提出的限制】可取得摘要未列作者限制；在未取得全文前，不推斷作者是否討論五指數代表性、歐洲 SME 與全球指數範圍不對稱、危機事件重疊或政策建議外部效度。",
+        "【其他限制】五個聚合指數可能掩蓋公司與產業異質性，且 SME 指數地理範圍與其餘全球指數不完全一致。QVAR-GFEVD 的方向性是預測誤差變異關聯，不能把 ESG 或 SME 的淨傳遞角色寫成因果衝擊；摘要也不足以評估交易可行性。",
+        "【APA 7】Lahiani, A., Mefteh-Wali, S., & Mselmi, N. (2026). Tail-driven asymmetries in sustainable finance: SMEs, ESG, and energy innovation under market stress. Technological Forecasting and Social Change, 233, Article 124855. https://doi.org/10.1016/j.techfore.2026.124855",
+        "【與美智研究的關聯】4/5。重疊 QVAR、ESG、FinTech、新能源與尾端淨角色；可借鏡：把 SME 融資生態、數位金融與能源創新納入同一永續網路，並檢查新能源指數的角色轉換。主要差異：沒有氣候政策不確定性、BK 頻率分解或 TVP-VAR-SV，且研究只用五個市場指數。可追蹤引用：QVAR connectedness、FinTech—green finance 連結與 WilderHill 新能源指數。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要與出版商可見片段",
+          "evidence": "ScienceDirect 摘要與資料片段可核驗五指數與樣本期；正文直接開啟回傳 403。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex／RePEc",
+          "connections": []
+        },
+        {
+          "claim": "【系統】五類永續與創新市場",
+          "evidence": "SME、SUST、ESG、FinTech 與新能源創新指數。",
+          "confidence": "high",
+          "source": "資料片段",
+          "connections": []
+        },
+        {
+          "claim": "【資料】2018-11-12 至 2025-05-22 每日資料",
+          "evidence": "出版商可見資料片段明示期間與頻率。",
+          "confidence": "high",
+          "source": "資料片段",
+          "connections": []
+        },
+        {
+          "claim": "【方法】QVAR connectedness",
+          "evidence": "用於比較不同市場狀態下的方向性與淨 spillovers。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【傳遞者】ESG 與 SME 跨狀態為淨傳遞者",
+          "evidence": "摘要直接報告兩指數在所有市場狀態的淨角色。",
+          "confidence": "medium",
+          "source": "摘要；NET 數值未取得",
+          "connections": []
+        },
+        {
+          "claim": "【接收者】永續與 FinTech 多為淨接收者",
+          "evidence": "摘要指出 SUST 與 FIN 吸收衝擊。",
+          "confidence": "medium",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【角色轉換】新能源創新依市場狀態改變",
+          "evidence": "INNOV 在波動狀態通常傳遞、正常狀態可能接收。",
+          "confidence": "medium",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【動態】淨 spillovers 同時具時間與分位數異質性",
+          "evidence": "摘要明示 net dynamic shock transfer mechanism 隨時間與分位數變動。",
+          "confidence": "high",
+          "source": "摘要",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】數位金融與能源創新應放入同一永續網路",
+          "evidence": "可補足美智研究中綠色資產之外的 FinTech 與 SME 融資生態比較。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-01-gold-backed-crypto-g7-tail-risk",
+      "title": "Tail-risk connectedness and portfolio implications among gold-backed cryptocurrencies and G7 stock markets",
+      "search_date": "2026-12-01",
+      "authors": "Bassem Ghorbali; Mohamed Malek Belhoula; Walid Mensi; Khamis Hamed Al-Yahyaee",
+      "year": "2026",
+      "journal": "Social Sciences & Humanities Open, 14, Article 103853",
+      "doi": "https://doi.org/10.1016/j.ssaho.2026.103853",
+      "citations": "0 次（Crossref）／OpenAlex 尚無可解析紀錄（2026-12-01）",
+      "openalex_id": "未收錄",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S259029112601421X",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2020 年 2 月 10 日至 2024 年 9 月 12 日每日資料，先用 Asymmetric Slope CAViaR 估計 G7 股市與 PAXG、XAUT、DGX 三種金本位加密資產的 5% 下尾與 95% 上尾風險，再以 TVP-VAR-GFEVD 分析動態、方向性與雙邊 tail-risk connectedness，並比較危機子樣本、外部不確定性關聯與三種投資組合。出版商可見表格顯示，下尾／上尾 TCI 為 60.89%／63.07%，但 bootstrap 區間大幅重疊，不能據此判定顯著尾部不對稱。歐洲 G7 股市多為傳遞者，金本位加密資產整體較弱連結且多為接收者；DGX 的淨角色會隨 forecast horizon 改變，避險價值也依投資組合目標而異。",
+      "tags": [
+        "CAViaR",
+        "TVP-VAR",
+        "tail-risk connectedness",
+        "gold-backed cryptocurrencies",
+        "G7 stock markets",
+        "portfolio optimization"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "地緣政治/國防",
+        "金融市場"
+      ],
+      "keywords": [
+        "PAX Gold",
+        "Tether Gold",
+        "Digix Gold",
+        "downside and upside tails",
+        "minimum connectedness portfolio",
+        "geopolitical risk"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-12-01 以 ScienceDirect 出版商摘要、搜尋索引可見方法／表格／結論片段與 Crossref 精確 DOI metadata 核驗。直接開啟正文回傳 403，故未宣稱完整精讀。Crossref 未列更正或撤回關係且引用 0 次；OpenAlex 精確 DOI 尚無可解析紀錄。",
+        "【研究問題與動機】金本位加密資產是否改變 G7 股市的下尾與上尾風險傳遞？COVID-19 與俄烏戰爭期間的 connectedness 是否不同？GPR、VIX 與美國 EPU 如何與 TCI 共同變動，而這些網路資訊能否轉化為投資組合效益？",
+        "【研究變數】G7 股價指數與三種金本位加密資產 PAXG、XAUT、DGX 的每日報酬；CAViaR 5%／95% 條件尾部風險；外部因子為 GPR、VIX 與美國 EPU；投資組合比較 MVP、MCP 與 MCoP。",
+        "【資料／市場／樣本】G7 股市及全球交易的金本位加密資產，日資料，期間 2020-02-10 至 2024-09-12。可見文字未報告資料供應商、共同交易日筆數與週末／假日同步方式。",
+        "【模型與估計】Asymmetric Slope CAViaR 分別估計 5% 下尾與 95% 上尾風險，再以 TVP-VAR-GFEVD 計算 TCI、方向性、NET 與 pairwise connectedness；以 OLS/Newey–West 分析 GPR、VIX、USEPU 與 TCI 的關聯，並建構 minimum variance、minimum correlation、minimum connectedness 投資組合。",
+        "【穩健性檢驗】TCI 以 moving-block bootstrap 1,000 次、block length 20 建立 95% 區間；forecast horizon 由 10 延長至 20 時檢查淨角色；投資組合比較日／週／月再平衡並扣除每單位 turnover 10 bps 交易成本。方向性、NET 與 pairwise 只呈基準點估計，未提供相同層級的推論。",
+        "【主要結果】下尾／上尾全樣本 TCI 為 60.89%［56.76, 79.47］／63.07%［52.86, 77.56］，區間重疊，2.18 個百分點差異不能視為顯著。德國、法國與義大利多為尾部風險淨傳遞者，金本位加密資產多為較弱連結的接收者；DGX 在 H=20 可轉為傳遞者。GPR 係數為負、VIX 與 USEPU 為正，但僅屬關聯。MVP 的 Sharpe 最佳，MCoP 著重降低網路曝險而非均值—變異效率。",
+        "【作者提出的限制】危機密集且歷史短的樣本限制正常時期外推；bootstrap 推論只完整覆蓋總體與動態 TCI，方向性角色仍是描述性點估計；time-domain TVP-VAR 無法區分短、長期傳遞，作者建議後續加入 frequency-domain connectedness。",
+        "【其他限制】金本位加密資產流動性、交易時間與價格來源可能與 G7 股市不同；DGX 的淨角色對 forecast horizon 敏感，安全資產標籤不穩定。外部不確定性迴歸與 crisis subsamples 不構成因果識別；投資組合結果亦依目標函數、再平衡與成本假設而變。",
+        "【APA 7】Ghorbali, B., Belhoula, M. M., Mensi, W., & Al-Yahyaee, K. H. (2026). Tail-risk connectedness and portfolio implications among gold-backed cryptocurrencies and G7 stock markets. Social Sciences & Humanities Open, 14, Article 103853. https://doi.org/10.1016/j.ssaho.2026.103853",
+        "【與美智研究的關聯】4/5。重疊極端分位、TVP connectedness、GPR、投資組合與 tail-risk inference；可借鏡：CAViaR 先估尾部狀態、block-bootstrap TCI 區間、明確承認尾間差異不顯著、檢查 forecast horizon 與交易成本。主要差異：沒有 QVAR、BK 頻率分解或氣候政策不確定性，資產是金本位 crypto 與 G7 股市。可追蹤引用：Asymmetric Slope CAViaR、Antonakakis et al. TVP-VAR connectedness 與 Broadstock et al. MCoP。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要與出版商可見表格片段",
+          "evidence": "ScienceDirect 搜尋索引顯示摘要、方法、Table 5–8 與限制片段；正文直接開啟回傳 403。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【系統】G7 股市加三種金本位加密資產",
+          "evidence": "PAXG、XAUT、DGX 與 G7 指數，2020-02-10 至 2024-09-12 日資料。",
+          "confidence": "high",
+          "source": "出版商可見方法片段",
+          "connections": []
+        },
+        {
+          "claim": "【方法】CAViaR 5%／95% 加 TVP-VAR",
+          "evidence": "先估條件尾部風險，再衡量時間變動 connectedness。",
+          "confidence": "high",
+          "source": "方法片段",
+          "connections": []
+        },
+        {
+          "claim": "【總量】下尾與上尾 TCI 約六成",
+          "evidence": "60.89% 與 63.07%，moving-block bootstrap 95% 區間下界皆高於 50%。",
+          "confidence": "high",
+          "source": "Table 5",
+          "connections": []
+        },
+        {
+          "claim": "【不對稱】尾間點估差異未獲顯著支持",
+          "evidence": "兩個 bootstrap 區間大幅重疊，2.18 個百分點差異只能描述。",
+          "confidence": "high",
+          "source": "Table 5 與結果片段",
+          "connections": []
+        },
+        {
+          "claim": "【方向】歐洲 G7 市場是主要傳遞者",
+          "evidence": "德國、法國、義大利多為淨傳遞者；方向性未提供 bootstrap 推論。",
+          "confidence": "medium",
+          "source": "結果與限制片段",
+          "connections": []
+        },
+        {
+          "claim": "【Crypto】DGX 角色對 forecast horizon 敏感",
+          "evidence": "基準多為接收者，但 H=20 時轉為傳遞者。",
+          "confidence": "medium",
+          "source": "結論片段",
+          "connections": []
+        },
+        {
+          "claim": "【投資組合】降低 connectedness 不等於最高 Sharpe",
+          "evidence": "MVP 均值—變異績效最佳，MCoP 的目標是降低網路傳遞曝險。",
+          "confidence": "high",
+          "source": "Table 7–8 與投資組合片段",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】應對尾部 connectedness 報告估計不確定性",
+          "evidence": "block bootstrap 與區間重疊判讀可避免把小幅尾間差異過度詮釋。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-11-30-carbon-futures-energy-transition-network",
       "title": "Carbon Futures in the Global Energy-Transition Investment Network: Quantile–Frequency Return Connectedness and Bilateral Heterogeneity",
