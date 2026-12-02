@@ -1,6 +1,6 @@
 {
-  "total": 316,
-  "updated": "2026-12-01 20:10:28",
+  "total": 318,
+  "updated": "2026-12-02 20:07:36",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,236 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-02-cpu-financial-stability-low-carbon-transition",
+      "title": "How Does Climate Policy Uncertainty Affect Financial Stability During the Low-Carbon Transition?",
+      "search_date": "2026-12-02",
+      "authors": "Jiaojiao Gao; Renxiang Wang",
+      "year": "2026",
+      "journal": "Sustainability, 18(18), Article 9550",
+      "doi": "https://doi.org/10.3390/su18189550",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-02）",
+      "openalex_id": "W7214017283",
+      "openalex_url": "https://openalex.org/W7214017283",
+      "fulltext_url": "https://www.mdpi.com/2071-1050/18/18/9550/pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以中國 2008 年 1 月至 2023 年 6 月月資料建構整合月度 GDP 與六類金融因素的動態金融情勢指數，並以 TVP-SV-VAR、NARDL、MF-LASSO-VAR-GFEVD 與 smooth local projections 分別識別 CPU 的時變、非對稱及金融—實體經濟尾部風險傳遞。CPU 衝擊的整體金融影響具有明顯時變性，2017 年後負向影響減弱，短期對 CPU 上升更敏感；平均尾部 TCI 為 29.89%，金融市場到實體經濟的平均方向性貢獻 30.12%，遠高於反向 2.67%。CPU 對總 connectedness 僅短暫且偏弱，主要效果是第 5–12 月金融風險向實體經濟累積，以及第 6 月後的實體經濟回饋。本文提供 TVP-VAR-SV 與尾部網路結合的直接設計，但仍屬條件與遞迴識別結果，不應泛化為所有綠色資產市場的因果結論。",
+      "tags": [
+        "TVP-SV-VAR",
+        "MF-LASSO-VAR",
+        "GFEVD",
+        "NARDL",
+        "smooth local projections",
+        "climate policy uncertainty"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "宏觀總體",
+        "金融市場"
+      ],
+      "keywords": [
+        "financial conditions index",
+        "financial-real economy feedback",
+        "Expected Shortfall",
+        "low-carbon transition",
+        "China CPU",
+        "directional tail-risk"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-12-02 以 MDPI 合法開放全文、Crossref 精確 DOI metadata 與 OpenAlex DOI 紀錄核驗。Crossref relation 欄位為空；OpenAlex W7214017283 顯示 is_retracted=false、is_paratext=false、gold OA、0 次引用。",
+        "【研究問題與動機】CPU 衝擊如何隨時間與期限改變中國整體金融情勢？CPU 上升與下降是否非對稱？總體 connectedness 之外，金融市場與實體經濟之間的尾部風險傳遞方向、起點與回饋視窗為何？",
+        "【研究變數】中國新聞文本 CPU；以月度 GDP、利率、信用、貨幣、房地產、股票與外部金融條件建構的 FCI；股票、債券、貨幣與外匯市場的 Expected Shortfall；工業增加值下行尾部風險；TCI、金融→實體、實體→金融方向性 connectedness；產業估值與省級金融穩定延伸變數。",
+        "【資料／市場／樣本】中國月資料 2008-01 至 2023-06，CPU 由 13 家中國權威媒體文本建構；資料來自中國經濟網、Wind 與 RESSET。金融四市場以週資料估 ES，再映射為每月四個週位置；產業延伸使用 26 個申萬一級產業、4836 個產業月觀測。",
+        "【模型與估計】TVP-HFAVAR 建構 FCI；TVP-SV-VAR（CPU、月度 GDP／宏觀條件、FCI；lag=2；MCMC 11000 次、burn-in 1000）估時變衝擊；NARDL 分解 CPU 正負變動；17 維 MF-LASSO-VAR 以 36 月滾動窗、p=2、10-fold CV 選 penalty、H=12 GFEVD，再聚合為五節點；SLP 估 12 月累積回應。",
+        "【穩健性檢驗】檢查 Bayesian posterior 收斂與 inefficiency factor；更換遞迴排序、把月資料改為季頻代理、以匯率維度替換外部金融條件形成 FCI2；另做 NARDL、產業／區域異質性、green finance pilot 調節與多種空間權重矩陣。主要方向大致維持。",
+        "【主要結果】平均尾部 TCI 29.89%，2010-05 局部峰值 48.61%；金融→實體平均 30.12%，實體→金融 2.67%，前者 2020-03 達 58.74%。CPU 對 TCI 的回應集中在第 4–8 月且第 9 月後消退；金融→實體在第 5 月累積回應 2.979（10% 顯著）並持續至第 12 月；實體→金融自第 6 月 5% 顯著，第 8 月峰值 0.866。",
+        "【作者提出的限制】FCI 衡量一般金融穩定而非綠色金融績效，實體節點是一般工業增加值而非綠色產出；全國月資料無法辨識地區、產業碳強度與金融機構差異；樣本止於 2023-06；網路只涵蓋四金融市場與工業產出。附錄亦指出 TVP-SV-VAR 受排序、prior 與高維參數影響，MF-LASSO-VAR 對窗長、penalty 與節點選擇敏感。",
+        "【其他限制】TVP-SV-VAR 使用遞迴識別，NARDL、空間迴歸與異質性結果仍可能受遺漏變數與政策內生性影響；以每月四個週位置近似混頻結構並把 17 維結果聚合為五節點，可能遮蔽市場內部異質性。Wind／RESSET 部分資料受授權限制，外部重現需額外取得資料。",
+        "【APA 7】Gao, J., & Wang, R. (2026). How does climate policy uncertainty affect financial stability during the low-carbon transition? Sustainability, 18(18), Article 9550. https://doi.org/10.3390/su18189550",
+        "【與美智研究的關聯】5/5。直接重疊 CPU、TVP-VAR-SV、尾部風險 GFEVD、動態方向性 spillovers 與氣候轉型；可借鏡其『總 connectedness 短暫、方向性傳遞持久』的分層問題設計，以及把 TVP-SV-VAR 與正則化尾部網路並行。主要差異：不是 QVAR／BK 頻率分解，也不是綠色資產報酬網路，而是中國宏觀金融—實體經濟。可追蹤引用：TVP-SV-VAR、MF-LASSO-VAR、SLP 與 CPU 指標。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法開放全文",
+          "evidence": "MDPI HTML／PDF 可核驗模型、資料、附錄、數值與限制；Crossref／OpenAlex 完成書目與撤回核驗。",
+          "confidence": "high",
+          "source": "MDPI／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【動態】CPU 對金融情勢的影響具有時變與階段依賴",
+          "evidence": "TVP-SV-VAR 顯示早期偏負、2017 年後減弱並在部分時點轉正；詮釋依賴遞迴識別。",
+          "confidence": "medium",
+          "source": "全文 Section 4.1",
+          "connections": []
+        },
+        {
+          "claim": "【方向性】金融市場是主要尾部風險輸出端",
+          "evidence": "平均金融→實體 30.12%，高於實體→金融 2.67%，2020-03 前者達 58.74%。",
+          "confidence": "high",
+          "source": "全文 Section 4.4",
+          "connections": []
+        },
+        {
+          "claim": "【結構】CPU 對總 TCI 的效果短暫，對方向性回饋更持久",
+          "evidence": "總 TCI 回應第 4–8 月偏弱；金融→實體第 5–12 月增強，實體→金融第 6 月後顯著。",
+          "confidence": "high",
+          "source": "全文 Section 4.5",
+          "connections": []
+        },
+        {
+          "claim": "【非對稱】CPU 上升的短期影響較強",
+          "evidence": "NARDL 顯示短期非對稱顯著、長期正負累積係數接近且長期非對稱不顯著。",
+          "confidence": "medium",
+          "source": "全文 Table 3",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-SV-VAR 與正則化尾部網路回答不同問題",
+          "evidence": "前者辨識整體狀態的時變衝擊，MF-LASSO-VAR-GFEVD 辨識金融—實體方向性尾部風險。",
+          "confidence": "high",
+          "source": "全文研究設計與 Appendix A1",
+          "connections": []
+        },
+        {
+          "claim": "【異質性】高碳產業與慢轉型地區關聯較強",
+          "evidence": "產業與區域延伸結果的 CPU 係數在高碳／慢轉型組較負，但仍是觀察性條件關聯。",
+          "confidence": "medium",
+          "source": "全文 Section 4.6",
+          "connections": []
+        },
+        {
+          "claim": "【重現性】部分基礎資料受授權限制",
+          "evidence": "作者說明 Wind／RESSET 資料不能公開分享；CPU 等公開資料可由原來源取得。",
+          "confidence": "high",
+          "source": "全文 Data Availability Statement",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】先分總體強度與方向性傳遞，再判斷 CPU 角色",
+          "evidence": "本文顯示平均 connectedness 反應不大時，方向與時間窗仍可能揭露具政策意義的尾部回饋。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-02-risk-aversion-bitcoin-qvar-spillovers",
+      "title": "Risk aversion, safe-haven assets, and Bitcoin's evolving role in global financial markets: Insights from quantile spillover analysis",
+      "search_date": "2026-12-02",
+      "authors": "Seung Ho Choi; Hayoung Choi; Sun-Yong Choi",
+      "year": "2026",
+      "journal": "AIMS Mathematics, 11(1), 2481–2526",
+      "doi": "https://doi.org/10.3934/math.2026101",
+      "citations": "2 次（Crossref）／1 次（OpenAlex，2026-12-02）",
+      "openalex_id": "W7125787943",
+      "openalex_url": "https://openalex.org/W7125787943",
+      "fulltext_url": "https://www.aimspress.com/aimspress-data/math/2026/1/PDF/math-11-01-101.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2014-07-01 至 2024-07-14 的 2451 筆日資料，將風險趨避指數、Bitcoin、貴金屬、原油、主要匯率、REIT、美國公債、股息股與區域 ETF 納入 200 日滾動 QVAR-GFEVD spillover 系統。作者在 τ=0.10、0.50、0.90 比較熊市、常態與牛市，並檢查 H=5／10／15 與 RAI／VIX 替代代理。TCI 在分布兩端高於中位數，2020 年初明顯上升；Bitcoin 在中位與上尾更常是淨傳遞者，但下尾傳遞力明顯減弱，黃金與美國公債則多為風險吸收端。結果支持 Bitcoin 的角色高度依賴市場狀態，而非穩定的下檔避險資產；connectedness 仍是預測誤差分解的關聯結構，不構成因果傳遞證據。",
+      "tags": [
+        "rolling QVAR",
+        "GFEVD",
+        "quantile spillovers",
+        "Bitcoin",
+        "risk aversion",
+        "safe-haven assets"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "行為金融",
+        "金融市場"
+      ],
+      "keywords": [
+        "RAI",
+        "VIX robustness",
+        "gold",
+        "U.S. Treasuries",
+        "bull and bear regimes",
+        "rolling-window connectedness"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-12-02 以 AIMS 合法開放 PDF／HTML、Crossref 精確 DOI metadata 與 OpenAlex DOI 紀錄核驗。Crossref relation 欄位為空；OpenAlex W7125787943 顯示 is_retracted=false、is_paratext=false、gold OA、1 次引用；Crossref 計 2 次。",
+        "【研究問題與動機】投資人風險趨避衝擊如何在不同市場狀態下跨資產傳遞？Bitcoin 在熊市、常態與牛市中是風險傳遞者、接收者或避險資產？黃金、美國公債等傳統 safe havens 的角色是否比 Bitcoin 穩定？",
+        "【研究變數】19 變量：RAI、Bitcoin、黃金、白銀、原油、EUR、GBP、JPY、CNY、REIT、10 年期美債殖利率、KO／JNJ／T 股息股，以及韓國、日本、美國、中國、歐洲區域 ETF；以 TO、FROM、NET 與 TCI 描述 QVAR-GFEVD connectedness。",
+        "【資料／市場／樣本】日資料 2014-07-01 至 2024-07-14，N=2451；市場價格由 Yahoo Finance／yfinance 取得並轉為美元計價簡單報酬，RAI 來自 Nancy Xu 的 RABEX 資料頁。涵蓋全球股票、匯率、商品、Bitcoin、REIT 與美國公債。",
+        "【模型與估計】QVAR(p=1，BIC) 轉為 QVMA 後計算 generalized FEVD；基準 H=10、200 交易日 rolling window，主報告 τ=0.10／0.50／0.90，並繪製 0.01–0.99 全分位 TCI 與 time–quantile NET heatmaps。分位數是每個滾動窗內的條件分布位置，不是固定報酬門檻。",
+        "【穩健性檢驗】將 forecast horizon 改為 H=5 與 15；TCI 比率除最極端下尾外接近 1。以 VIX 取代 RAI 後，在三個分位與三個 horizon 的淨 spillover 排序與方向大致一致；同時檢查 ADF、PP、JB 與 2020 疫情事件下的動態反應。",
+        "【主要結果】TCI 呈 U 形，τ=0.10 與 0.90 高於 0.50，且 2020 年初明顯躍升。Bitcoin 在常態市場是重要淨傳遞者，牛市與 REIT 等高 beta 資產的傳遞角色加強；熊市時 Bitcoin 的淨傳遞力明顯下降。黃金、白銀與 10 年美債多為淨接收者，尤其在高風險時期吸收跨市場衝擊。",
+        "【作者提出的限制】樣本與資產組合有限，其他資產或更長期間可能改變結論；RAI 只是風險趨避代理，VIX、CDS 或 sentiment 可提供互補資訊；rolling QVAR 捕捉動態但沒有像 TVP-VAR 一樣直接建模參數演化，作者建議後續採 TVP-VAR。",
+        "【其他限制】RAI 與多類資產的資料來源、交易時區與非同步交易可能影響日 connectedness；200 日窗在極端分位的有效觀測較少，文中未提供 bootstrap 信賴區間。事件對照是描述性，不能把 COVID-19 或政策事件視為已識別的因果衝擊。",
+        "【APA 7】Choi, S. H., Choi, H., & Choi, S.-Y. (2026). Risk aversion, safe-haven assets, and Bitcoin's evolving role in global financial markets: Insights from quantile spillover analysis. AIMS Mathematics, 11(1), 2481–2526. https://doi.org/10.3934/math.2026101",
+        "【與美智研究的關聯】3/5。方法上直接重疊 rolling QVAR、GFEVD、尾部角色轉換與 connectedness，但主題是風險趨避、Bitcoin 與 safe havens，未納入 CPU、綠色資產、BK 頻率分解或 TVP-VAR-SV。可借鏡：RAI／VIX 替代代理、全分位 heatmap、horizon sensitivity，以及把 Bitcoin 的避險角色寫成狀態依賴而非固定屬性。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法開放全文",
+          "evidence": "AIMS PDF／HTML 可核驗樣本、QVAR 設計、完整結果、圖表與穩健性；Crossref／OpenAlex 完成書目核驗。",
+          "confidence": "high",
+          "source": "AIMS／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【狀態依賴】整體 connectedness 在分布兩端較高",
+          "evidence": "0.01–0.99 的 TCI 呈 U 形，且 τ=0.10／0.90 的動態 TCI 普遍高於 τ=0.50。",
+          "confidence": "high",
+          "source": "全文 Figure 6–8",
+          "connections": []
+        },
+        {
+          "claim": "【Bitcoin】在中位與上尾較偏淨傳遞者",
+          "evidence": "NET heatmaps 與作者結論顯示 Bitcoin 在正常與牛市傳遞角色較強，下尾則明顯減弱。",
+          "confidence": "medium",
+          "source": "全文 Section 6.1–6.2",
+          "connections": []
+        },
+        {
+          "claim": "【避險資產】黃金與美債較常吸收衝擊",
+          "evidence": "兩者在高風險與多數時段呈負 NET；此為網路角色而非價格必然上漲。",
+          "confidence": "medium",
+          "source": "全文 NET heatmaps 與 discussion",
+          "connections": []
+        },
+        {
+          "claim": "【事件】2020 年初 TCI 明顯上升",
+          "evidence": "滾動 TCI 在 COVID-19 初期出現尖峰；研究未做事件因果識別。",
+          "confidence": "high",
+          "source": "全文 Figure 8",
+          "connections": []
+        },
+        {
+          "claim": "【horizon】結果大致不受 H=5／10／15 影響",
+          "evidence": "TCI 比率跨多數分位接近 1，最低分位有小幅偏離。",
+          "confidence": "high",
+          "source": "全文 Section 6.3",
+          "connections": []
+        },
+        {
+          "claim": "【代理變數】RAI 與 VIX 給出相近排序",
+          "evidence": "以 VIX 替代 RAI 後，三分位與三 horizon 的主要淨 spillover 型態一致。",
+          "confidence": "medium",
+          "source": "全文 Figure 9–11",
+          "connections": []
+        },
+        {
+          "claim": "【解釋邊界】NET 不是結構性因果傳遞",
+          "evidence": "QVAR-GFEVD 量測條件預測誤差分解；事件與傳遞角色均為模型內關聯。",
+          "confidence": "high",
+          "source": "方法判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】safe-haven 角色應按分位與時間寫成條件式",
+          "evidence": "Bitcoin、商品與匯率的 NET 會隨市場狀態轉換，固定標籤容易誤導。",
+          "confidence": "high",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-01-climate-risk-financial-institutions-lasso-qvar-bk",
       "title": "Study of risk spillover effects on financial institutions under climate risk shocks",
