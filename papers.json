@@ -1,6 +1,6 @@
 {
-  "total": 318,
-  "updated": "2026-12-02 20:07:36",
+  "total": 320,
+  "updated": "2026-12-03 20:05:15",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,237 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-03-cpu-china-regional-carbon-spillovers",
+      "title": "Climate Policy Uncertainty and Risk Spillovers: Evidence from China’s Carbon Markets",
+      "search_date": "2026-12-03",
+      "authors": "Jinjin Tian; Li Chen; Yong Ma; Ruixin Zhong",
+      "year": "2026",
+      "journal": "International Review of Economics & Finance, 112, Article 105917",
+      "doi": "https://doi.org/10.1016/j.iref.2026.105917",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-03）",
+      "openalex_id": "W7218392908",
+      "openalex_url": "https://openalex.org/W7218392908",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026010312",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2018 年 1 月至 2024 年 5 月中國八個區域碳市場為對象，結合省級氣候政策不確定性（CPU）指數、TVP-VAR connectedness、GARCH-MIDAS 與網路分析，檢視跨區域風險傳遞及 CPU 的短長期作用。摘要顯示 spillovers 具高度不對稱與時變性：深圳、重慶與福建多為淨傳遞者，北京、湖北與天津主要吸收外部衝擊；CPU 會放大碳價的長期波動，短期則可能透過壓抑市場預期暫時降低總風險 spillovers，且此效果隨市場整合加深而減弱。由於本次無法合法讀取完整內文，變數建構、頻率、樣本量、參數設定與數值結果均不超出摘要所載範圍。",
+      "tags": [
+        "TVP-VAR",
+        "GARCH-MIDAS",
+        "connectedness",
+        "network analysis",
+        "climate policy uncertainty",
+        "carbon markets"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "金融市場"
+      ],
+      "keywords": [
+        "provincial CPU",
+        "regional carbon markets",
+        "long-term volatility",
+        "net risk transmitters",
+        "market integration",
+        "China dual-carbon strategy"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；2026-12-03 以 ScienceDirect 出版者摘要、Crossref 精確 DOI metadata 與 OpenAlex DOI 紀錄核驗。Crossref relation 欄位為空；OpenAlex W7218392908 顯示 is_retracted=false、is_paratext=false、gold OA、0 次引用。出版社全文端點在本次環境回傳 403，因此未冒充全文精讀。",
+        "【研究問題與動機】CPU 如何改變中國區域碳市場的波動與跨區風險傳遞結構？各區域市場在網路中是穩定的風險傳遞者或接收者嗎？CPU 對短期總 spillovers 與長期碳價波動是否呈現不同方向？",
+        "【研究變數】摘要明示省級 CPU 指數、八個區域碳市場風險／碳價波動、總體與淨 connectedness、GARCH-MIDAS 長短期波動成分及網路角色；各 CPU 指數的文本來源、碳價報酬定義與網路指標細節未報告。",
+        "【資料／市場／樣本】中國八個區域碳市場，樣本期間 2018-01 至 2024-05；摘要明示省級 CPU 指數。資料來源、資料頻率、實際樣本量、缺值處理與八市場的完整名稱未報告。",
+        "【模型與估計】TVP-VAR-based connectedness 描述時變方向性 spillovers，GARCH-MIDAS 分離短期與長期波動並連結 CPU，另以網路分析比較區域節點角色；lag、forecast horizon、prior、MIDAS lag 與估計軟體未在摘要報告。",
+        "【穩健性檢驗】摘要未報告替代 CPU 指標、不同窗長／forecast horizon、替代波動模型、bootstrap 信賴區間、結構中斷或內生性處理；不得據題名或慣例補寫。",
+        "【主要結果】深圳、重慶、福建持續為淨風險傳遞者，北京、湖北、天津主要為接收者。CPU 顯著放大長期碳價波動，短期卻暫時壓低總風險 spillovers；隨市場整合加深，該短期抑制效果減弱。CPU 對區域淨 spillovers 的影響具有經濟結構與政策敏感度異質性。",
+        "【作者提出的限制】摘要未提供作者的限制段落；僅能確認資料可向作者索取。完整限制、識別假設與可重現材料狀態須待合法全文可讀後再核驗。",
+        "【其他限制】connectedness 與 GARCH-MIDAS 係數是條件關聯，不能直接解讀為 CPU 的因果效果；省級 CPU 與碳市場所在地的對應方式、全國碳市場上線後的制度變化及流動性差異可能影響區域比較。僅摘要可讀也使數值、統計顯著性與模型校準無法獨立檢查。",
+        "【APA 7】Tian, J., Chen, L., Ma, Y., & Zhong, R. (2026). Climate policy uncertainty and risk spillovers: Evidence from China’s carbon markets. International Review of Economics & Finance, 112, Article 105917. https://doi.org/10.1016/j.iref.2026.105917",
+        "【與美智研究的關聯】5/5。主題直接重疊 CPU、碳市場與動態方向性 spillovers，方法可作 TVP-VAR／GARCH-MIDAS 對照；可借鏡短期總 spillovers 與長期波動方向相反的研究設計，以及區域淨角色異質性。主要差異：不是 QVAR、TVP-VAR-SV 或 BK 頻率分解，也未涵蓋綠債／潔淨能源等跨資產網路。可追蹤引用：省級 CPU 建構、區域碳市場 TVP-VAR connectedness、CPU-GARCH-MIDAS。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】僅摘要可核驗",
+          "evidence": "出版社摘要、Crossref 與 OpenAlex 可核驗書目、樣本範圍、方法框架與摘要結果；完整模型與表格不可得。",
+          "confidence": "high",
+          "source": "ScienceDirect 摘要／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【網路角色】區域碳市場存在穩定的不對稱傳遞角色",
+          "evidence": "摘要報告深圳、重慶、福建為淨傳遞者，北京、湖北、天津主要接收外部衝擊。",
+          "confidence": "medium",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限異質性】CPU 的短期與長期作用方向不同",
+          "evidence": "摘要報告 CPU 放大長期碳價波動，但短期暫時壓低總 spillovers。",
+          "confidence": "medium",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【整合效果】市場整合削弱短期抑制作用",
+          "evidence": "摘要指出 CPU 對短期總 spillovers 的抑制效果會隨市場整合深化而減弱。",
+          "confidence": "medium",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【區域異質性】CPU 對淨 spillovers 的影響不是全國一致",
+          "evidence": "摘要將差異連結到區域經濟結構與政策敏感度，但未提供估計值。",
+          "confidence": "medium",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方法互補】TVP-VAR 與 GARCH-MIDAS 分別處理網路與期限",
+          "evidence": "研究以 TVP-VAR 描述動態 spillovers，再用 GARCH-MIDAS 檢視 CPU 對短長期波動的關聯。",
+          "confidence": "medium",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】結果不構成已識別的政策因果效果",
+          "evidence": "摘要使用 associated／impact 語言但未交代外生識別、工具變數或自然實驗。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【資料限制】可重現性資訊不足",
+          "evidence": "出版社只說資料可向作者索取；摘要未列頻率、樣本量或完整資料來源。",
+          "confidence": "high",
+          "source": "出版社摘要與 Data availability",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】CPU 研究應分開總體 spillover、淨角色與長期波動",
+          "evidence": "本摘要顯示三種結果可能不同方向，適合作為美智研究分層報告架構。",
+          "confidence": "medium",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-03-oil-fed-climate-index-quantile-frequency",
+      "title": "Dynamics of Oil Price Shocks and Federal Interest Rates: A Quantile Based Analysis During Crisis Period",
+      "search_date": "2026-12-03",
+      "authors": "Geeta Rani Duppati; Syed Mabruk Billah; Samia Nasreen; Aviral Kumar Tiwari; Faruk Balli",
+      "year": "2026",
+      "journal": "Applied Economics, advance online publication, 1–27",
+      "doi": "https://doi.org/10.1080/00036846.2026.2709167",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-03）",
+      "openalex_id": "W7197025566",
+      "openalex_url": "https://openalex.org/W7197025566",
+      "fulltext_url": "https://www.tandfonline.com/doi/full/10.1080/00036846.2026.2709167",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2014-05-01 至 2023-06-22 的週資料，分析油價需求、供給與風險衝擊、聯邦基金利率及 MSCI World Climate Change Index（CLMT）之間的分位數與頻率 connectedness。研究結合 Ready 式油價衝擊分解、QQR、quantile coherency、rolling QVAR-GFEVD 與頻率分解，並以 bootstrap、替代窗長／預測期及 Wu–Xia shadow rate 檢查穩健性。總 connectedness 在下尾、中位與上尾分別為 68.38%、16.57% 與 74.71%，呈明顯 U 形；CLMT 多為淨接收者，危機期間油價需求或風險衝擊及貨幣政策的傳遞角色依分位與期限而改變。文中 forecast horizon 同時出現 H=10 與 H=100 的互相矛盾敘述，網站筆記明確保留此品質警示。",
+      "tags": [
+        "QVAR",
+        "quantile coherency",
+        "frequency connectedness",
+        "GFEVD",
+        "QQR",
+        "bootstrap inference"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "宏觀總體",
+        "金融市場"
+      ],
+      "keywords": [
+        "oil demand shock",
+        "oil supply shock",
+        "oil risk shock",
+        "Federal Funds Rate",
+        "MSCI World Climate Change Index",
+        "crisis regimes"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；2026-12-03 以 Taylor & Francis 合法 CC BY-NC-ND 4.0 全文、Crossref 精確 DOI metadata 與 OpenAlex W7197025566 核驗。Crossref relation 欄位為空；OpenAlex 顯示 is_retracted=false、is_paratext=false、hybrid OA、0 次引用。",
+        "【研究問題與動機】油價需求、供給與風險衝擊如何在不同分位數與投資期限傳遞到美國貨幣政策與氣候轉型資產估值？2014–2016 油價衰退及 COVID-19 是否改變衝擊方向、頻率與主要傳遞者？",
+        "【研究變數】Ready 式油價需求、供給與風險衝擊；Federal Funds Rate（另以政策衝擊與 Wu–Xia shadow rate 替代）；MSCI World Climate Change Index（CLMT，作為轉型風險與綠色資產估值代理）；QVAR 的 TCI、TO、FROM、NET、pairwise connectedness 與 quantile coherency。",
+        "【資料／市場／樣本】週資料 2014-05-01 至 2023-06-22；油價分解使用全球油氣生產者指數、NYMEX 原油期貨與美國股票市場資訊，主要金融資料由 Eikon Datastream 取得。涵蓋完整樣本、2014–2016 oil-price recession 與 COVID-19 子樣本；實際週數未在正文摘要表中明列。",
+        "【模型與估計】Ready（2018）分解油價衝擊；QQR 與 cross-quantile coherency 檢視局部依賴；rolling QVAR(p=1，BIC)、52 週窗、τ=0.10／0.50／0.90、GFEVD 與短長期頻率 connectedness。方法段寫 H=10，但後段圖說與文字另寫 H=100，屬未解決的內部不一致。",
+        "【穩健性檢驗】以 1000 次 resampling bootstrap 建立 connectedness 不確定性；替代 rolling windows 31／52／75 週、forecast horizons 2／5／10；以 Federal Funds Rate shocks 與 Wu–Xia shadow rate 替換政策利率；ADF、PP、KPSS 與 Zivot–Andrews 結構中斷單根檢定。",
+        "【主要結果】全樣本 TCI 在 bearish／median／bullish 為 68.38%／16.57%／74.71%，呈尾部放大。CLMT 多為淨接收者；下尾期間油價需求衝擊是重要傳遞者，上尾則需求與風險衝擊較突出。油價衝擊與 FFR／CLMT 的依賴會隨 OPR、COVID-19、分位與週／月／年頻帶改變，短期傳遞在危機時尤其明顯。",
+        "【作者提出的限制】正文未設獨立限制段；作者指出資料可向通訊作者索取，並以替代利率、窗長與 forecast horizon 處理部分敏感度。研究涵蓋的氣候代理僅一個全球市場指數，樣本止於 2023-06。",
+        "【其他限制】CLMT 是氣候轉型資產價格指數而非 CPU／實體氣候風險，不能把 connectedness 寫成氣候政策因果效果；52 週窗在極端分位的有效資訊有限，週頻聚合可能遮蔽公告日反應。文中 H=10 與 H=100 的衝突會影響數值可重現性；危機子樣本與事件敘事仍是描述性比較。",
+        "【APA 7】Duppati, G. R., Billah, S. M., Nasreen, S., Tiwari, A. K., & Balli, F. (2026). Dynamics of oil price shocks and federal interest rates: A quantile based analysis during crisis period. Applied Economics, 1–27. https://doi.org/10.1080/00036846.2026.2709167",
+        "【與美智研究的關聯】5/5。直接重疊綠色／氣候資產、貨幣政策、油價結構衝擊、QVAR、GFEVD 與頻率 connectedness；可借鏡其結構油價分解、bootstrap connectedness、shadow-rate 替代與跨頻帶比較。主要差異：研究變數是 CLMT 而非 CPU，沒有 TVP-VAR-SV，也不是多個綠色資產的 QVAR-BK 網路。可追蹤引用：Ready 油價分解、Baruník–Kley quantile coherency、QVAR frequency connectedness。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法開放全文",
+          "evidence": "Taylor & Francis 全文可核驗資料、模型、數值、圖表與穩健性；Crossref／OpenAlex 完成書目及撤回核驗。",
+          "confidence": "high",
+          "source": "Taylor & Francis／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【尾部特徵】系統 connectedness 呈明顯 U 形",
+          "evidence": "TCI 在 τ=0.10、0.50、0.90 分別為 68.38%、16.57%、74.71%。",
+          "confidence": "high",
+          "source": "全文結論與 connectedness 表",
+          "connections": []
+        },
+        {
+          "claim": "【氣候資產角色】CLMT 多為系統性衝擊接收者",
+          "evidence": "全樣本與多數危機／分位比較中，CLMT 的淨 connectedness 偏負。",
+          "confidence": "medium",
+          "source": "全文 NET connectedness 結果",
+          "connections": []
+        },
+        {
+          "claim": "【結構衝擊】油價衝擊角色取決於衝擊來源與市場狀態",
+          "evidence": "下尾以需求衝擊較重要，上尾由需求與風險衝擊共同主導，供給衝擊多為接收者。",
+          "confidence": "medium",
+          "source": "全文 QVAR／頻率 connectedness 結果",
+          "connections": []
+        },
+        {
+          "claim": "【危機效應】OPR 與 COVID-19 改變利率與氣候指數依賴",
+          "evidence": "QQR、quantile coherency 與子樣本 connectedness 都顯示方向與強度依危機、分位及頻帶改變。",
+          "confidence": "medium",
+          "source": "全文子樣本分析",
+          "connections": []
+        },
+        {
+          "claim": "【推論強化】bootstrap 與替代規格增加可檢驗性",
+          "evidence": "研究使用 1000 次 bootstrap、替代窗長、forecast horizon、FFR shock 與 shadow rate。",
+          "confidence": "high",
+          "source": "全文方法與 robustness",
+          "connections": []
+        },
+        {
+          "claim": "【品質警示】forecast horizon 報告互相矛盾",
+          "evidence": "方法段指定 H=10，後段部分圖說與文字卻寫 100-step-ahead GFEVD。",
+          "confidence": "high",
+          "source": "全文方法段與圖說交叉核對",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】connectedness 不是政策因果識別",
+          "evidence": "即使油價衝擊經結構分解，CLMT 與 FFR 的網路角色仍來自條件預測誤差分解與事件比較。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】貨幣政策是能源衝擊連到氣候資產的重要中介節點",
+          "evidence": "三節點架構顯示 FFR 的淨角色隨危機與頻帶改變，可納入 CPU／綠色資產研究的機制比較。",
+          "confidence": "medium",
+          "source": "比較判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-02-cpu-financial-stability-low-carbon-transition",
       "title": "How Does Climate Policy Uncertainty Affect Financial Stability During the Low-Carbon Transition?",
