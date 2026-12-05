@@ -1,6 +1,6 @@
 {
-  "total": 320,
-  "updated": "2026-12-03 20:05:15",
+  "total": 324,
+  "updated": "2026-12-05 20:09:25",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,247 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-05-cpu-energy-stocks-qvar-bk-restore",
+      "title": "Quantile time-frequency spillovers among climate policy uncertainty, energy markets, and stock markets",
+      "search_date": "2026-12-05",
+      "authors": "Zhifang He; Wanchuan Qian; Badir Miftah; Mohammad Zoynul Abedin",
+      "year": "2025",
+      "journal": "International Review of Economics & Finance, 103, Article 104428",
+      "doi": "https://doi.org/10.1016/j.iref.2025.104428",
+      "citations": "22 次（Crossref）／OpenAlex 未解析（2026-12-05）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S105905602500591X",
+      "reading_level": "摘要層級",
+      "abstract": "本文以全球氣候政策不確定性（CPU）、煤、原油、天然氣、潔淨能源及中美股市建立 QVAR-DY 與 QVAR-BK 分位數—頻率外溢網絡。公開摘要顯示總連結度主要由短期衝擊主導，在極端市場與 COVID-19 期間尤其強；常態市場中潔淨能源與美國股市為淨傳送者，CPU 則由短期淨接收者轉為中長期淨傳送者。這些結果屬預測性連結度，不等於 CPU 的結構因果效果。",
+      "tags": [
+        "QVAR-DY",
+        "QVAR-BK",
+        "quantile time-frequency connectedness",
+        "climate policy uncertainty",
+        "energy markets",
+        "stock markets"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "能源市場",
+        "金融市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "global climate policy uncertainty",
+        "coal",
+        "crude oil",
+        "natural gas",
+        "clean energy",
+        "China stock market",
+        "US stock market"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 ScienceDirect 公開摘要、Crossref 與 DOI 頁核驗。出版商頁標示 open access，但本次未取得可完整解析全文，因此不把摘要外資訊當作全文結論。",
+        "【研究問題與動機】全球 CPU 如何在不同市場狀態與投資期限中，與化石能源、潔淨能源及中美股市形成風險外溢網絡？",
+        "【研究變數】全球 CPU；煤、原油、天然氣與潔淨能源市場；中國與美國股市。各指數精確名稱與轉換方式在可取得摘要中未報告。",
+        "【資料／市場／樣本】全球 CPU、能源市場及中美股市；資料來源、樣本期間、頻率與樣本量在可取得摘要中未報告。",
+        "【模型與估計】QVAR-DY 分位數連結度與 QVAR-BK（Baruník–Křehlík）頻率分解；分位數、落後期、預測期與滾動窗在摘要中未報告。",
+        "【穩健性檢驗】可取得摘要未報告替代分位、視窗、預測期、變數定義或其他穩健性檢驗。",
+        "【主要結果】總連結度以短期衝擊為主，極端市場及 COVID-19 期間更高；常態市場中潔淨能源與美國股市為淨傳送者；CPU 由短期淨接收者轉為中長期淨傳送者，中國股市對 CPU 的短期外溢尤其突出；極端市場中煤為傳送者、潔淨能源為接收者。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】無法由摘要核對樣本、變數建構、尾端有效樣本與穩健性；QVAR-BK 描述預測性外溢與期限配置，不能單獨識別 CPU 的因果衝擊。",
+        "【APA 7】He, Z., Qian, W., Miftah, B., & Abedin, M. Z. (2025). Quantile time-frequency spillovers among climate policy uncertainty, energy markets, and stock markets. International Review of Economics & Finance, 103, 104428. https://doi.org/10.1016/j.iref.2025.104428",
+        "【與美智研究的關聯】5/5。直接重疊 CPU×能源金融市場、QVAR、DY 與 BK、尾部與頻率異質性；可把 CPU 的短期接收／中長期傳送角色列為待檢驗命題。主要差異是摘要未顯示 TVP-VAR-SV，且未涵蓋綠債與碳價。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {"claim": "【證據層級】摘要層級", "evidence": "ScienceDirect 公開摘要與 Crossref 書目交叉核驗。", "confidence": "high", "source": "出版商摘要／Crossref", "connections": []},
+        {"claim": "【方法】QVAR-DY 與 QVAR-BK", "evidence": "同時辨識分位狀態與短中長期外溢。", "confidence": "high", "source": "出版商摘要", "connections": []},
+        {"claim": "【短期】總連結度主要由短期衝擊主導", "evidence": "極端市場與 COVID-19 期間尤為明顯。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【CPU 角色】由短期接收轉為中長期傳送", "evidence": "角色隨頻率區間反轉。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【跨國差異】中國股市對 CPU 的短期外溢較強", "evidence": "摘要明確比較其他市場。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【極端狀態】煤傳送、潔淨能源接收", "evidence": "極端市場的方向性角色。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【撤稿】未發現更新或撤稿關係", "evidence": "Crossref relation 為空；OpenAlex 尚未解析。", "confidence": "mid", "source": "Crossref", "connections": []},
+        {"claim": "【限制】不能由連結度推論 CPU 因果衝擊", "evidence": "QVAR-GFEVD 屬 reduced-form 預測性外溢。", "confidence": "high", "source": "方法判讀", "connections": []},
+        {"claim": "【研究借鏡】可直接銜接美智 CPU×綠色資產架構", "evidence": "提供 QVAR-BK 與期限角色反轉的比較基準。", "confidence": "high", "source": "跨文獻比較", "connections": []}
+      ]
+    },
+    {
+      "id": "qvar-2026-12-05-g7-esg-uncertainty-restore",
+      "title": "Quantile-dependent connectedness of ESG uncertainty in G7 countries",
+      "search_date": "2026-12-05",
+      "authors": "David Y. Aharon; Shoaib Ali; Muhammad Naveed",
+      "year": "2026",
+      "journal": "Finance Research Letters, 99, Article 109933",
+      "doi": "https://doi.org/10.1016/j.frl.2026.109933",
+      "citations": "1 次（Crossref）／1 次（OpenAlex，2026-12-05）",
+      "openalex_id": "W7147479624",
+      "openalex_url": "https://openalex.org/W7147479624",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1544612326004629",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2002 年 11 月至 2025 年 6 月的 G7 月度 ESG 不確定性指數建立 QVAR 連結網絡。公開摘要顯示跨國 ESG 不確定性傳導在尾端更強且具非對稱性，美國在中位與極端分位持續為淨衝擊傳送者；relative tail dependence 顯示上尾傳導高於下尾。這些是條件連結與預測誤差分解結果，不應解讀為 ESG 不確定性的結構因果效果。",
+      "tags": [
+        "QVAR",
+        "ESG uncertainty",
+        "G7",
+        "relative tail dependence",
+        "tail asymmetry"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "氣候風險/政策",
+        "金融市場"
+      ],
+      "keywords": [
+        "ESG uncertainty",
+        "G7 countries",
+        "United States transmitter",
+        "upper-tail dependence",
+        "cross-border investment"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 ScienceDirect 公開摘要與可見方法段、Crossref、OpenAlex 核驗，未繞過訂閱限制。",
+        "【研究問題與動機】G7 國家 ESG 不確定性的跨國傳導是否隨條件分位與時間改變，上尾與下尾是否具有不同的相對尾端依賴？",
+        "【研究變數】加拿大、法國、德國、義大利、日本、英國與美國的月度 ESG uncertainty 指標，涵蓋環境、社會與治理相關新聞不確定性。",
+        "【資料／市場／樣本】G7；policyuncertainty.com；2002-11 至 2025-06；月資料；公開頁未報告有效樣本量。",
+        "【模型與估計】QVAR connectedness、動態 TO／FROM／NET 與 relative tail dependence；完整分位網格、落後期、預測期與滾動窗在可取得摘要中未報告。",
+        "【穩健性檢驗】可取得摘要未報告替代指標、視窗、預測期或有限樣本校正。",
+        "【主要結果】G7 ESG 不確定性在不同分位間有強傳導，極端分位更強且不對稱；美國在中位與極端分位均持續為淨傳送者；RTD 顯示上尾傳導高於下尾，各國角色與強度隨時間改變。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】新聞文字指標可能混合環境、社會與治理來源；月資料與 G7 聚合可能掩蓋制度及高頻事件差異；缺乏全文時無法核對尾端有效樣本與穩健性。",
+        "【APA 7】Aharon, D. Y., Ali, S., & Naveed, M. (2026). Quantile-dependent connectedness of ESG uncertainty in G7 countries. Finance Research Letters, 99, 109933. https://doi.org/10.1016/j.frl.2026.109933",
+        "【與美智研究的關聯】4/5。重疊政策／ESG 不確定性、跨國尾部連結與 QVAR；可借鏡 RTD 比較上下尾傳導及檢驗美國是否為穩定外溢核心。主要差異是未直接連結 CPU 與綠色資產，也沒有 BK 或 TVP-VAR-SV。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {"claim": "【證據層級】摘要層級", "evidence": "出版商公開摘要、可見方法段及書目 API。", "confidence": "high", "source": "ScienceDirect／Crossref／OpenAlex", "connections": []},
+        {"claim": "【樣本】G7 月資料 2002-11 至 2025-06", "evidence": "ESG uncertainty 指標取自 policyuncertainty.com。", "confidence": "high", "source": "出版商公開頁", "connections": []},
+        {"claim": "【方法】QVAR 加 relative tail dependence", "evidence": "比較中位、極端分位與上下尾不對稱。", "confidence": "high", "source": "出版商摘要", "connections": []},
+        {"claim": "【核心結果】美國持續為淨傳送者", "evidence": "中位與極端分位皆成立。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【尾端結果】上尾傳導高於下尾", "evidence": "RTD 分析明確報告非對稱。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【動態結果】其他 G7 國家角色隨時間變化", "evidence": "淨接收／淨傳送角色非固定。", "confidence": "mid", "source": "出版商摘要", "connections": []},
+        {"claim": "【撤稿】OpenAlex 未標記撤稿", "evidence": "W7147479624 is_retracted=false；Crossref 無更新關係。", "confidence": "high", "source": "OpenAlex／Crossref", "connections": []},
+        {"claim": "【限制】ESG 指標混合多種政策與新聞來源", "evidence": "不能把連結度直接視為單一氣候政策衝擊。", "confidence": "high", "source": "指標與方法判讀", "connections": []},
+        {"claim": "【研究借鏡】可補上跨國不確定性尾端比較", "evidence": "RTD 與穩定淨傳送者檢驗可移植至 CPU 研究。", "confidence": "high", "source": "跨文獻比較", "connections": []}
+      ]
+    },
+    {
+      "id": "qvar-2026-12-05-world-rate-sovereign-cds",
+      "title": "Global Monetary Conditions and Sovereign CDS Connectedness in Emerging Markets: A Quantile Network Approach",
+      "search_date": "2026-12-05",
+      "authors": "Víctor A. Peña-Vargas; Jesús A. Gómez-Daza; Orlando Joaqui-Barandica",
+      "year": "2026",
+      "journal": "Journal of Risk and Financial Management, 19(5), Article 347",
+      "doi": "https://doi.org/10.3390/jrfm19050347",
+      "citations": "0 次（Crossref）／OpenAlex 未解析（2026-12-05）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.mdpi.com/1911-8074/19/5/347",
+      "reading_level": "全文精讀",
+      "abstract": "本文將美國、歐元區、日本、英國、瑞士及加拿大政策／影子利率的第一主成分建構為世界利率（WIR），並與 15 個新興市場五年期主權 CDS 一同納入滾動 QVAR-GFEVD 網絡。2008 年 3 月至 2026 年 2 月月資料顯示 TCI 呈 U 形：τ=0.05、0.45、0.95 分別約 98.7、88.1、99.5；WIR 多數分位為淨接收者，僅在 τ=0.85 溫和轉為傳送者。結果屬 reduced-form 連結度，不能直接解讀為全球貨幣政策的結構衝擊。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "sovereign CDS",
+        "world interest rate",
+        "monetary conditions",
+        "tail connectedness"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場"
+      ],
+      "keywords": [
+        "emerging markets",
+        "sovereign credit risk",
+        "shadow rates",
+        "principal component",
+        "U-shaped connectedness"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；閱讀 MDPI CC BY 公開 HTML，並以 Crossref 核對書目與被引次數。",
+        "【研究問題與動機】共同全球貨幣條件是否內生於新興市場主權 CDS 外溢網絡，其淨傳送／接收角色是否隨市場分位改變？",
+        "【研究變數】15 國五年期主權 CDS 月變動；由美國、歐元區、日本、英國、瑞士與加拿大政策／影子利率第一主成分建構的標準化 WIR。",
+        "【資料／市場／樣本】巴西、墨西哥、秘魯、智利、哥倫比亞、土耳其、波蘭、匈牙利、羅馬尼亞、俄羅斯、菲律賓、印尼、泰國、馬來西亞、南非；2008-03 至 2026-02；月資料；約 216 個月份，實際估計樣本量未單列。",
+        "【模型與估計】PCA 建構 WIR；CDS 取月對數變動；滾動 QVAR-GFEVD，τ=0.05 至 0.95，p=1、60 月視窗、H=10；計算 TCI、TO、FROM 與 NET。",
+        "【穩健性檢驗】72 月視窗、p=2，以及排除俄羅斯；72 月與排俄保留 U 形，p=2 使分位差異明顯變平，顯示尾端形狀對參數化程度敏感。",
+        "【主要結果】基準 TCI 由 τ=0.05 的 98.7 降至 τ=0.45 的 88.1，再升至 τ=0.95 的 99.5；WIR 在中央分位為明顯淨接收者（約 −36.90），τ=0.85 為 +5.68，但 τ=0.95 又降至 −7.35。",
+        "【作者提出的限制】全文未以獨立限制段集中列示；作者強調 WIR 不是全球所有利率或結構性貨幣政策衝擊，只是共同外部貨幣立場的縮減指標。",
+        "【其他限制】16 變量、60 月視窗的尾端 QVAR 有有限樣本與高維度風險；p=2 幾乎把 TCI 推至 99，顯示 U 形強度依賴規格；CDS 流動性與俄羅斯極端值仍可能影響網絡。",
+        "【APA 7】Peña-Vargas, V. A., Gómez-Daza, J. A., & Joaqui-Barandica, O. (2026). Global monetary conditions and sovereign CDS connectedness in emerging markets: A quantile network approach. Journal of Risk and Financial Management, 19(5), 347. https://doi.org/10.3390/jrfm19050347",
+        "【與美智研究的關聯】3/5。可借鏡把政策條件指標直接放入 QVAR 網絡、檢驗分位角色反轉及報告替代視窗／落後期敏感度；主要差異是主權信用風險與貨幣條件，不含氣候或綠色資產，也沒有 BK 頻率分解。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {"claim": "【證據層級】全文精讀", "evidence": "MDPI 公開 HTML、Crossref 書目。", "confidence": "high", "source": "全文／Crossref", "connections": []},
+        {"claim": "【樣本】15 個新興市場 CDS 加 WIR", "evidence": "2008-03 至 2026-02 月資料。", "confidence": "high", "source": "全文資料段", "connections": []},
+        {"claim": "【方法】60 月滾動 QVAR-GFEVD", "evidence": "p=1、H=10、τ=0.05–0.95。", "confidence": "high", "source": "全文方法段", "connections": []},
+        {"claim": "【TCI】呈明顯 U 形", "evidence": "98.7→88.1→99.5 對應 τ=0.05／0.45／0.95。", "confidence": "high", "source": "全文表 6", "connections": []},
+        {"claim": "【WIR】中央分位是淨接收者", "evidence": "中央區約 −36.90。", "confidence": "high", "source": "全文附表 A4", "connections": []},
+        {"claim": "【規格敏感】p=2 使分位輪廓變平", "evidence": "多數分位 TCI 接近 99。", "confidence": "high", "source": "全文穩健性附錄", "connections": []},
+        {"claim": "【撤稿】未發現更新或撤稿關係", "evidence": "Crossref relation 為空；OpenAlex 尚未解析。", "confidence": "mid", "source": "Crossref", "connections": []},
+        {"claim": "【限制】WIR 不是結構性貨幣政策衝擊", "evidence": "作者明確界定為共同外部貨幣立場指標。", "confidence": "high", "source": "全文方法說明", "connections": []},
+        {"claim": "【研究借鏡】政策指標可作為網絡內生節點", "evidence": "可移植至 CPU 與綠色資產 QVAR 設計。", "confidence": "high", "source": "跨文獻比較", "connections": []}
+      ]
+    },
+    {
+      "id": "qvar-2026-12-05-sovereign-cds-quantile-frequency",
+      "title": "Quantile-based time and frequency spillovers in sovereign CDS markets",
+      "search_date": "2026-12-05",
+      "authors": "Sami Al-Kharusi; Eray Gemici; Walid Mensi; Sang Hoon Kang",
+      "year": "2026",
+      "journal": "Studies in Economics and Finance, 43(4), 980–1011",
+      "doi": "https://doi.org/10.1108/SEF-07-2025-0476",
+      "citations": "3 次（Crossref）／OpenAlex 未解析（2026-12-05）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.emerald.com/sef/article/43/4/980/1340276/Quantile-based-time-and-frequency-spillovers-in",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2014 年 4 月 9 日至 2024 年 2 月 20 日九國主權 CDS 日資料，使用 quantile-frequency connectedness 檢視市場狀態與投資期限的外溢異質性。公開摘要顯示上下尾 TCI 均高於中位，短期外溢貢獻大於長期；墨西哥、南非與巴西主要為傳送者，澳洲與義大利為接收者，俄烏戰爭期間墨西哥與南非 NET 峰值約 +50 與 +40。結果是 reduced-form 連結度，不能直接視為戰爭或政策造成的因果效果。",
+      "tags": [
+        "quantile-frequency connectedness",
+        "sovereign CDS",
+        "tail spillovers",
+        "COVID-19",
+        "Ukraine conflict"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "CDS premium",
+        "Mexico",
+        "South Africa",
+        "Brazil",
+        "short-term connectedness"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 Crossref 完整摘要、RePEc 書目與出版商頁核驗，未將未讀全文內容當作精讀結論。",
+        "【研究問題與動機】九國主權 CDS 報酬外溢是否在不同條件分位與投資期限改變，危機事件是否伴隨網絡角色與強度變化？",
+        "【研究變數】九國主權 CDS premiums／報酬；摘要明列澳洲、義大利、墨西哥、南非、巴西，其他四國名稱未報告。",
+        "【資料／市場／樣本】九國主權 CDS；2014-04-09 至 2024-02-20；日資料；資料來源與有效樣本量在摘要中未報告。",
+        "【模型與估計】Chatziantoniou et al. (2022) quantile-frequency connectedness；分位、頻帶界線、落後期、預測期與滾動窗在摘要中未報告。",
+        "【穩健性檢驗】可取得摘要未報告替代分位、頻帶、視窗、危機日期或流動性修正。",
+        "【主要結果】上下尾 TCI 高於中位，短期連結度貢獻大於長期；墨西哥、南非、巴西主要為傳送者，澳洲與義大利為接收者；俄烏戰爭期間墨西哥與南非 NET 峰值約 +50 與 +40。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】CDS 流動性與非同步交易可能影響尾端估計；事件共時性不能識別 COVID-19 或戰爭的結構因果；無全文時無法核對國家完整清單與穩健性。",
+        "【APA 7】Al-Kharusi, S., Gemici, E., Mensi, W., & Kang, S. H. (2026). Quantile-based time and frequency spillovers in sovereign CDS markets. Studies in Economics and Finance, 43(4), 980–1011. https://doi.org/10.1108/SEF-07-2025-0476",
+        "【與美智研究的關聯】3/5。可借鏡尾端×頻率 connectedness、危機事件網絡角色與短期主導性；主要差異是主權 CDS 而非 CPU／綠色資產，且摘要未顯示 TVP-VAR-SV。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {"claim": "【證據層級】摘要層級", "evidence": "Crossref 摘要、RePEc 與出版商書目。", "confidence": "high", "source": "Crossref／RePEc", "connections": []},
+        {"claim": "【樣本】九國主權 CDS 日資料", "evidence": "2014-04-09 至 2024-02-20。", "confidence": "high", "source": "Crossref 摘要", "connections": []},
+        {"claim": "【方法】quantile-frequency connectedness", "evidence": "同時比較分位與頻率外溢。", "confidence": "high", "source": "Crossref 摘要", "connections": []},
+        {"claim": "【尾端】上下尾 TCI 高於中位", "evidence": "極端狀態外溢加強。", "confidence": "mid", "source": "Crossref 摘要", "connections": []},
+        {"claim": "【頻率】短期貢獻高於長期", "evidence": "全樣本與各時間尺度皆如此。", "confidence": "mid", "source": "Crossref 摘要", "connections": []},
+        {"claim": "【角色】墨西哥、南非、巴西為主要傳送者", "evidence": "澳洲與義大利為主要接收者。", "confidence": "mid", "source": "Crossref 摘要", "connections": []},
+        {"claim": "【撤稿】未發現更新或撤稿關係", "evidence": "Crossref relation 為空；OpenAlex 尚未解析。", "confidence": "mid", "source": "Crossref", "connections": []},
+        {"claim": "【限制】事件同期變化不是結構因果", "evidence": "reduced-form connectedness 無法隔離戰爭衝擊。", "confidence": "high", "source": "方法判讀", "connections": []},
+        {"claim": "【研究借鏡】危機期尾端短期外溢可作比較", "evidence": "可對照 CPU×綠色資產的短期傳導。", "confidence": "mid", "source": "跨文獻比較", "connections": []}
+      ]
+    },
     {
       "id": "qvar-2026-12-03-cpu-china-regional-carbon-spillovers",
       "title": "Climate Policy Uncertainty and Risk Spillovers: Evidence from China’s Carbon Markets",

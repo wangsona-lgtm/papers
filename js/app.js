@@ -231,9 +231,10 @@ function openModal(id) {
   if (p.pdf) html += '<div class="section"><h4>📁 檔案</h4><p><a href="' + escapeHtml(p.pdf) + '" target="_blank">📄 下載 PDF</a></p></div>';
   if (p.arxiv_url) html += '<div class="section"><h4>🔗 arXiv</h4><p><a href="' + escapeHtml(p.arxiv_url) + '" target="_blank" rel="noopener">' + escapeHtml(p.arxiv_url) + '</a></p></div>';
   
-  if (p.notes && p.notes.length > 0) {
+  var noteList = Array.isArray(p.notes) ? p.notes : (p.notes ? [p.notes] : []);
+  if (noteList.length > 0) {
     html += '<div class="section"><h4>📝 筆記</h4>';
-    for (var ni = 0; ni < p.notes.length; ni++) html += '<p style="margin-top:4px">• ' + escapeHtml(p.notes[ni]) + '</p>';
+    for (var ni = 0; ni < noteList.length; ni++) html += '<p style="margin-top:4px">• ' + escapeHtml(noteList[ni]) + '</p>';
     html += '</div>';
   }
   

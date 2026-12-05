@@ -188,7 +188,7 @@ function buildIndex() {
     var text = [
       p.title || '',
       p.abstract || '',
-      (p.notes || []).join(' '),
+      (Array.isArray(p.notes) ? p.notes.join(' ') : (p.notes || '')),
       p.authors || '',
       (p.tags || []).join(' '),
       p.journal || ''
@@ -245,7 +245,7 @@ function runSearch(q, source) {
     var text = [
       p.title || '',
       p.abstract || '',
-      (p.notes || []).join(' '),
+      (Array.isArray(p.notes) ? p.notes.join(' ') : (p.notes || '')),
       p.authors || '',
       (p.tags || []).join(' '),
       p.journal || ''
@@ -351,10 +351,11 @@ function showDetail(id) {
   var body = document.getElementById('modalBody');
 
   var notesHtml = '';
-  if (p.notes && p.notes.length > 0) {
+  var noteList = Array.isArray(p.notes) ? p.notes : (p.notes ? [p.notes] : []);
+  if (noteList.length > 0) {
     notesHtml = '<div class="section"><h4>📝 研究筆記</h4>';
-    for (var ni = 0; ni < p.notes.length; ni++) {
-      var n = p.notes[ni];
+    for (var ni = 0; ni < noteList.length; ni++) {
+      var n = noteList[ni];
       if (typeof n === 'string') {
         notesHtml += '<div class="note-item">' + escapeHtml(n) + '</div>';
       } else if (typeof n === 'object' && n.content) {
