@@ -1,6 +1,6 @@
 {
   "total": 327,
-  "updated": "2026-12-06 20:22:16",
+  "updated": "2026-12-06 20:38:31",
   "topics": [
     "AI/科技",
     "其他",
@@ -368,97 +368,99 @@
       ]
     },
     {
-      "id": "qvar-2026-12-06-us-green-attention-qqgc",
-      "title": "The Role of U.S. Investor Attention in Advancing Sustainability and Environmental Quality: Evidence from Quantile-Based Analysis",
+      "id": "qvar-2026-12-06-climate-green-bonds-energy-qvar-bk",
+      "title": "Green Bonds and Energy Markets Under Climate Risk Shock: A Spillover Perspective",
       "search_date": "2026-12-06",
-      "authors": "Mohamed Yousfi",
+      "authors": "Yun Xu; Xiaoliang Guo; Wei Jiang; Zusheng Tan; Billy Chiu",
       "year": "2026",
-      "journal": "Weather, Climate, and Society, 18(3), 669–686",
-      "doi": "https://doi.org/10.1175/WCAS-D-25-0181.1",
-      "citations": "0 次（Crossref）／OpenAlex 未解析（2026-12-06）",
+      "journal": "Sustainability, 18(7), Article 3522",
+      "doi": "https://doi.org/10.3390/su18073522",
+      "citations": "1 次（Crossref）／OpenAlex 未解析（2026-12-06）",
       "openalex_id": "",
       "openalex_url": "",
-      "fulltext_url": "https://journals.ametsoc.org/view/journals/wcas/18/3/WCAS-D-25-0181.1.xml",
-      "reading_level": "摘要層級",
-      "abstract": "本文以美國月資料，運用分位數對分位數核方法正則最小平方法、wavelet quantile regression 與 quantile-on-quantile Granger causality，檢視投資人對綠色議題的注意力與市政綠債、潔淨能源股票、再生能源消費及二氧化碳排放的異質關係。摘要顯示注意力與前三者多呈正向分位數／尺度依賴關聯，與 CO2 排放多呈負向關聯；因果檢定結果隨市場狀態而異，不能將摘要中的方向直接視為外生政策效果。",
+      "fulltext_url": "https://www.mdpi.com/2071-1050/18/7/3522",
+      "reading_level": "全文精讀",
+      "abstract": "本文以中國綠債、傳統與新能源市場及轉型風險指數，串接 DY、BK 與 QVAR-GFEVD，檢視 2018–2023 年不同市場狀態與投資期限的尾部外溢。平均狀態 TCI 為 11.87%，其中短／中／長期為 9.75%／1.79%／0.33%；在 τ=0.90 與 τ=0.10 時 TCI 升至 64.40% 與 65.11%。風電與水電在尾端多為淨傳送者，綠債與煤多為淨接收者；TRI 於 2021 年由接收者轉為傳送者，2022 年達高點。這些方向屬預測性連結度，不等同結構因果。",
       "tags": [
-        "quantile-on-quantile Granger causality",
-        "wavelet quantile regression",
-        "kernel regularized least squares",
-        "investor attention",
+        "QVAR-GFEVD",
+        "Barunik-Krehlik frequency connectedness",
+        "Diebold-Yilmaz connectedness",
+        "quantile-to-quantile regression",
+        "climate transition risk",
         "green bonds",
-        "clean energy"
+        "energy markets"
       ],
       "topics": [
         "氣候風險/政策",
         "綠債/ESG",
         "潔淨能源",
         "能源市場",
-        "行為金融"
+        "金融市場"
       ],
       "keywords": [
-        "US investor attention",
-        "municipal green bonds",
-        "clean energy equity",
-        "renewable energy consumption",
-        "carbon dioxide emissions",
-        "environmental quality"
+        "Transition Risk Index",
+        "China Green Bond Index",
+        "crude oil futures",
+        "natural gas futures",
+        "coal index",
+        "wind power",
+        "hydropower"
       ],
       "notes": [
-        "【閱讀層級】摘要層級；以 AMS 正式摘要頁、DOI 內容協商與 Crossref 書目核驗。全文頁本次未提供可解析內容，因此不推斷摘要外資料。",
-        "【研究問題與動機】美國投資人對綠色議題的注意力，是否會依變數分位與時間尺度，與綠色金融資產、再生能源消費及環境品質呈現異質關係？",
-        "【研究變數】美國綠色投資人注意力、市政綠債、潔淨能源股票、再生能源消費與 CO2 排放；各指標精確資料代碼與建構方式在摘要中未報告。",
-        "【資料／市場／樣本】美國月資料，2014 年 7 月至 2024 年 1 月；資料來源與有效樣本量在可取得摘要中未報告。",
-        "【模型與估計】quantile-on-quantile kernel-based regularized least squares 機器學習、wavelet quantile regression、quantile-on-quantile Granger causality。",
-        "【穩健性檢驗】可取得摘要未報告替代注意力指標、小波、落後期、分位網格、樣本切割或其他穩健性檢驗。",
-        "【主要結果】注意力與市政綠債、潔淨能源股票及再生能源消費在多個條件分位與時間尺度呈正向依賴；與 CO2 排放在多個尾端分位與尺度呈負向依賴；QQGC 的顯著性與方向隨市場狀態而異。",
-        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
-        "【其他限制】單一國家月資料與注意力代理可能受共同趨勢、媒體報導及政策事件影響；QQGC 是可預測性檢定，不能自動證明注意力外生地促成投資或減排。",
-        "【APA 7】Yousfi, M. (2026). The role of U.S. investor attention in advancing sustainability and environmental quality: Evidence from quantile-based analysis. Weather, Climate, and Society, 18(3), 669–686. https://doi.org/10.1175/WCAS-D-25-0181.1",
-        "【與美智研究的關聯】3/5。方法上重疊 wavelet quantile、QQGC 與綠色金融資產，可作新聞情緒／投資人注意力渠道的延伸；主要差異是沒有 QVAR 連結度、CPU、BK 或 TVP-VAR-SV。"
+        "【閱讀層級】全文精讀；MDPI 正式 OA HTML 提供資料、方法、表格、結果、結論與資料可用性聲明。",
+        "【研究問題與動機】氣候轉型風險如何在正常、上尾與下尾狀態及短中長期尺度，改變中國綠債、傳統能源與新能源市場的風險傳送角色？",
+        "【研究變數】Transition Risk Index（TRI）、中國綠色債券指數（GB）、ICE 原油期貨、NYMEX 天然氣、煤炭、風電及水電指數；價格序列轉為報酬後建模。",
+        "【資料／市場／樣本】2018-01-01 至 2023-12-29；中國綠債與能源市場，綠債及能源資料取自 Wind，TRI 取自 text-based climate-risk glossary／policyuncertainty.com。原文資料段未集中報告頻率與有效樣本量。",
+        "【模型與估計】DY 平均連結度、QVAR-GFEVD（τ=0.10、0.50、0.90）、Baruník–Křehlík 短中長期頻率分解、NPDC／TO／FROM／NET／TCI，以及 quantile-to-quantile regression；VAR 落後一期由 HQ、AIC、FPE 與 SC 選擇。",
+        "【穩健性檢驗】以 JB 與單根檢定確認非常態與平穩性，並以 DY、BK、QVAR、網絡與 QQR 交叉呈現；未見替代氣候指標、滾動窗、預測期或樣本切割的獨立穩健性章節。",
+        "【主要結果】平均 TCI=11.87%，短／中／長期為 9.75%／1.79%／0.33%；τ=0.90 與 τ=0.10 的 TCI 為 64.40% 與 65.11%。下尾時頻 TCI 為短 49.41%、中 12.39%、長 3.31%。風電與水電在兩個尾端多為淨傳送者，綠債與煤多為淨接收者；TRI 於 2021 年由接收轉傳送，2022 年達峰值。",
+        "【作者提出的限制】結論未另列作者限制；研究僅提出未來政策與監理延伸，未系統討論外部效度、指標替代或估計不確定性。",
+        "【其他限制】TRI 的資料說明與網址命名不完全一致，需在重現時核對實際序列；樣本含 COVID 與俄烏衝突但未見正式事件或結構斷點檢定；QVAR-GFEVD 描述預測性外溢，不能單獨證明氣候風險的結構因果。",
+        "【APA 7】Xu, Y., Guo, X., Jiang, W., Tan, Z., & Chiu, B. (2026). Green bonds and energy markets under climate risk shock: A spillover perspective. Sustainability, 18(7), 3522. https://doi.org/10.3390/su18073522",
+        "【與美智研究的關聯】5/5。直接重疊氣候風險×綠債×能源市場、QVAR-GFEVD 與 BK 時頻分解；可借鏡尾端 TCI、頻帶分解與節點角色輪替。主要差異是使用 TRI 而非 CPU，且沒有 TVP-VAR-SV。"
       ],
       "type": "search",
       "viewpoints": [
         {
-          "claim": "【證據層級】摘要層級",
-          "evidence": "AMS 正式摘要、DOI 與 Crossref 已交叉核驗。",
+          "claim": "【證據層級】全文精讀",
+          "evidence": "MDPI OA HTML 已核對資料、方法、表格與結論。",
           "confidence": "high",
-          "source": "AMS／DOI／Crossref",
+          "source": "MDPI 正式全文",
           "connections": []
         },
         {
-          "claim": "【方法】QQ-KRLS、WQR 與 QQGC",
-          "evidence": "同時處理分位異質與時間尺度。",
+          "claim": "【方法】QVAR-GFEVD 與 BK 串接狀態及期限",
+          "evidence": "另以 DY、網絡與 QQR 交叉呈現。",
           "confidence": "high",
-          "source": "正式摘要",
+          "source": "方法章",
           "connections": []
         },
         {
-          "claim": "【綠色資產】注意力與綠債、潔淨能源股票正相關",
-          "evidence": "多個條件分位與尺度呈正向依賴。",
-          "confidence": "mid",
-          "source": "正式摘要",
+          "claim": "【平均狀態】TCI 為 11.87%",
+          "evidence": "短／中／長期貢獻為 9.75%／1.79%／0.33%。",
+          "confidence": "high",
+          "source": "Table 3",
           "connections": []
         },
         {
-          "claim": "【能源】注意力與再生能源消費正相關",
-          "evidence": "摘要報告跨分位與尺度的正向依賴。",
-          "confidence": "mid",
-          "source": "正式摘要",
+          "claim": "【尾部】TCI 在上下尾升至約 64–65%",
+          "evidence": "τ=0.90 為 64.40%，τ=0.10 為 65.11%。",
+          "confidence": "high",
+          "source": "Tables 5–6",
           "connections": []
         },
         {
-          "claim": "【環境】注意力與 CO2 排放負相關",
-          "evidence": "負向依賴集中在多個尾端分位與尺度。",
-          "confidence": "mid",
-          "source": "正式摘要",
+          "claim": "【期限】外溢主要集中於短期",
+          "evidence": "下尾短／中／長期 TCI 為 49.41%／12.39%／3.31%。",
+          "confidence": "high",
+          "source": "Table 7",
           "connections": []
         },
         {
-          "claim": "【異質性】QQGC 結果依市場狀態改變",
-          "evidence": "顯著性與方向並非跨分位固定。",
-          "confidence": "mid",
-          "source": "正式摘要",
+          "claim": "【角色】風電與水電在尾端多為傳送者",
+          "evidence": "綠債與煤在兩個尾端多為淨接收者。",
+          "confidence": "high",
+          "source": "Tables 5–6",
           "connections": []
         },
         {
@@ -469,15 +471,15 @@
           "connections": []
         },
         {
-          "claim": "【限制】QQGC 不等於外生因果",
-          "evidence": "共同趨勢與政策事件仍可能共同驅動注意力與結果。",
+          "claim": "【限制】TRI 來源與識別需重現核對",
+          "evidence": "資料敘述、網址與序列命名不完全一致，且無正式斷點檢定。",
           "confidence": "high",
-          "source": "方法判讀",
+          "source": "全文資料品質判讀",
           "connections": []
         },
         {
-          "claim": "【研究借鏡】可延伸新聞情緒／注意力渠道",
-          "evidence": "為美智研究的調節變數與 WQQGC 設計提供比較。",
+          "claim": "【研究借鏡】提供氣候風險×綠債×能源的直接基準",
+          "evidence": "QVAR-BK 架構與美智研究主線高度重疊。",
           "confidence": "high",
           "source": "跨文獻比較",
           "connections": []
