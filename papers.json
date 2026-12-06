@@ -1,6 +1,6 @@
 {
-  "total": 324,
-  "updated": "2026-12-05 20:09:25",
+  "total": 327,
+  "updated": "2026-12-06 20:22:16",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,472 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-06-eua-green-bonds-wqqgc-bk",
+      "title": "Asymmetric and time–frequency risk spillovers from European carbon allowance futures contracts to green finance: Toward a global sustainable financial system",
+      "search_date": "2026-12-06",
+      "authors": "Moslem Ansarinasab",
+      "year": "2026",
+      "journal": "International Review of Economics & Finance, 109, Article 105465",
+      "doi": "https://doi.org/10.1016/j.iref.2026.105465",
+      "citations": "3 次（Crossref）／OpenAlex 未解析（2026-12-06）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026005782",
+      "reading_level": "摘要層級",
+      "abstract": "本文檢視歐盟碳排放配額期貨與德國、法國、西班牙及義大利綠色債券之間的非線性、分位數與時間頻率風險外溢。公開摘要顯示，EUA 為強勢系統性衝擊傳送者，綠債多為接收者；外溢在下尾分位與較長期尺度更強，且法德綠債對 EUA 下跌較敏感，義西綠債的反應較偏長期與落後。這些結果是條件依賴與預測性外溢，不等同碳價的結構因果效果。",
+      "tags": [
+        "WQQGC",
+        "Barunik-Krehlik frequency spillovers",
+        "wavelet quantile regression",
+        "MODWT",
+        "carbon allowance futures",
+        "green bonds"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "綠債/ESG",
+        "金融市場"
+      ],
+      "keywords": [
+        "European Union Allowances",
+        "German green bonds",
+        "French green bonds",
+        "Spanish green bonds",
+        "Italian green bonds",
+        "asymmetric spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 DOI 內容協商、ScienceDirect 公開摘要與 RePEc 出版商書目核驗。全文端點本次顯示訂閱限制，未繞過存取控制。",
+        "【研究問題與動機】歐盟碳定價衝擊是否會依分位數與投資期限，不對稱地傳向歐洲主權綠債，並削弱綠色固定收益的避險功能？",
+        "【研究變數】歐盟碳排放配額期貨（EUA）與德國、法國、西班牙、義大利綠色債券；摘要未報告各綠債指數的精確供應商或到期結構。",
+        "【資料／市場／樣本】歐洲市場日資料，2016-09-02 至 2025-09-22；樣本量與資料庫在可取得摘要中未報告。",
+        "【模型與估計】最大重疊離散小波轉換（MODWT）、偏小波相干（PWC）、小波分位數迴歸（WQR）、小波分位數對分位數 Granger 因果（WQQGC）及 Baruník–Křehlík 頻率外溢（BK-FS）。",
+        "【穩健性檢驗】可取得摘要未報告替代小波、頻帶、落後期、分位數、樣本切割或其他穩健性檢驗。",
+        "【主要結果】EUA 是強勢系統性衝擊傳送者、四國綠債主要為接收者；傳送力在下尾分位與長期尺度更強。法國與德國綠債對 EUA 下跌較敏感，義大利與西班牙綠債呈現較落後的長期反應。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】摘要不足以核對價格序列、交易日同步、WQQGC 顯著性校正與 BK 頻帶設定；結果描述條件可預測性，不能單獨識別碳政策或 EUA 的結構因果衝擊。",
+        "【APA 7】Ansarinasab, M. (2026). Asymmetric and time–frequency risk spillovers from European carbon allowance futures contracts to green finance: Toward a global sustainable financial system. International Review of Economics & Finance, 109, 105465. https://doi.org/10.1016/j.iref.2026.105465",
+        "【與美智研究的關聯】5/5。直接重疊碳價尾部衝擊、綠色資產、WQQGC 與 BK 頻率分解；可用作『碳價→綠債』的跨國異質比較。主要差異是未納入 CPU、TVP-VAR-SV 或更廣泛能源金融網絡。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "正式 DOI、出版商摘要與 RePEc 書目已交叉核驗；未取得可解析全文。",
+          "confidence": "high",
+          "source": "出版商摘要／DOI／RePEc",
+          "connections": []
+        },
+        {
+          "claim": "【方法】WQQGC 與 BK-FS 串接分位數與投資期限",
+          "evidence": "另搭配 MODWT、PWC 與 WQR。",
+          "confidence": "high",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方向】EUA 為衝擊傳送者",
+          "evidence": "四國綠債在摘要中主要被描述為接收者。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】下尾分位外溢較強",
+          "evidence": "EUA 下跌對綠債的傳送力增加。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】長期尺度外溢更強",
+          "evidence": "摘要明確指出長期頻帶的傳送力上升。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【跨國異質】法德較敏感、義西較落後",
+          "evidence": "法德對下跌衝擊較敏感；義西反應偏長期。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】未見 Crossref 更新或撤稿關係",
+          "evidence": "Crossref relation 為空；OpenAlex 尚未解析。",
+          "confidence": "mid",
+          "source": "Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】外溢不等於結構因果",
+          "evidence": "WQQGC 與 BK-FS 仍依賴觀察資料與模型設定。",
+          "confidence": "high",
+          "source": "方法判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】提供碳價尾部衝擊×綠債的直接比較基準",
+          "evidence": "可銜接美智研究的碳市場與綠色資產模組。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-06-cn-env-governance-alt-energy",
+      "title": "Quantile connectedness analysis of tail risk spillovers between Chinese environmental governance and global alternative energy markets",
+      "search_date": "2026-12-06",
+      "authors": "Ke Peng; Muhammad Munir; Yubin Li; Mariem Mejri",
+      "year": "2026",
+      "journal": "Discover Sustainability, 7(1), Article 1615",
+      "doi": "https://doi.org/10.1007/s43621-026-03592-0",
+      "citations": "0 次（Crossref）／OpenAlex 未解析（2026-12-06）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://link.springer.com/article/10.1007/s43621-026-03592-0",
+      "reading_level": "全文精讀",
+      "abstract": "本文以中國六個環境治理類股指數、綠色電力研發指數與 S&P 全球潔淨能源指數，建立先以滾動 PCA 移除共同因子、再估計 QVAR-GFEVD 的尾端連結網絡。2015–2024 全樣本 TCI 在 τ=0.10、0.50、0.90 分別為 87.48%、87.22%、87.47%，總量差異小但傳送者與接收者會明顯輪替；環境治理子產業在壓力期傳送風險，綠色創新與潔淨能源的角色則依市場狀態改變。作者強調這是預測性連結度而非嚴格因果。",
+      "tags": [
+        "factor-purged QVAR",
+        "QVAR-GFEVD",
+        "rolling PCA",
+        "quantile connectedness",
+        "environmental governance",
+        "green innovation",
+        "clean energy"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "綠債/ESG",
+        "金融市場"
+      ],
+      "keywords": [
+        "Chinese environmental governance",
+        "Green Power R&D",
+        "S&P Global Clean Energy Index",
+        "tail risk",
+        "portfolio diversification",
+        "systemic risk"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；Springer 正式 OA HTML 提供方法、資料、結果、穩健性、限制與完整書目。",
+        "【研究問題與動機】中國環境治理類股是否會在不同市場狀態向綠色創新與全球替代能源市場傳送尾部風險？移除共同市場因子後，傳送者／接收者角色是否仍成立？",
+        "【研究變數】六個申萬環境治理指數：整體環境治理（ENV-G）、大氣治理（ATM-G）、水與水處理（W&WT）、綜合環境治理（INTEG-EG）、固體廢棄物處理（SWT）、環保設備 II（EPD-II）；另含綠色電力研發（GP-R&D）與 S&P 全球潔淨能源（S&P-GCEI）。",
+        "【資料／市場／樣本】Wind 日資料，2015 年 1 月至 2024 年 7 月，中國環境治理／綠色創新類股與全球潔淨能源；以日對數報酬估計，原文未在正文摘要處集中報告有效觀測數。",
+        "【模型與估計】滾動 PCA 移除第一共同因子後，以 QVAR 在 τ=0.10、0.50、0.90 估計 GFEVD、TO、FROM、NET 與 TCI；主要滾動窗約 250 日，落後期以 BIC 選擇。",
+        "【穩健性檢驗】替代預測期 H=10、12、20；替代滾動窗 W=200、250、300；COVID-19 與俄烏戰爭危機子樣本；主要傳送／接收角色與方向性結果維持。",
+        "【主要結果】全樣本 TCI(0.10/0.50/0.90)=87.48%/87.22%/87.47%，總量差異僅約 0.3 點，尾部資訊主要表現在網絡角色輪替。GP-R&D 在下尾與中位為淨接收者（−2.07、−12.25），上尾轉為小幅淨傳送者（+1.56）；S&P-GCEI 的角色亦隨狀態改變，不能視為穩定避險資產。",
+        "【作者提出的限制】連結度不是嚴格因果；PCA 未必移除所有全球共同衝擊；極端分位可能受 2015 與 2020 特定危機支配；類股指數只是治理與創新的代理；政策與市場可能雙向內生。",
+        "【其他限制】全樣本 TCI 幾乎在各分位相同，經濟差異小於方向性差異；部分敘述把 S&P-GCEI 概括為接收者，但表中尾端 NET 為正，解讀應以『角色不穩定』而非固定接收者為準。",
+        "【APA 7】Peng, K., Munir, M., Li, Y., & Mejri, M. (2026). Quantile connectedness analysis of tail risk spillovers between Chinese environmental governance and global alternative energy markets. Discover Sustainability, 7(1), 1615. https://doi.org/10.1007/s43621-026-03592-0",
+        "【與美智研究的關聯】4/5。高度重疊 QVAR-GFEVD、尾部網絡與綠色資產；滾動 PCA 去共同因子可作為美智研究的額外穩健性。主要差異是沒有 CPU、TVP-VAR-SV 或 BK 頻率分解，且治理指數是類股代理。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】全文精讀",
+          "evidence": "Springer OA HTML 已核對資料、方法、數值、穩健性與限制。",
+          "confidence": "high",
+          "source": "Springer 正式全文",
+          "connections": []
+        },
+        {
+          "claim": "【方法】PCA 去共同因子後估計 QVAR-GFEVD",
+          "evidence": "聚焦產業特定而非共同市場衝擊。",
+          "confidence": "high",
+          "source": "方法章",
+          "connections": []
+        },
+        {
+          "claim": "【總量】三個分位的全樣本 TCI 都約 87%",
+          "evidence": "87.48%、87.22%、87.47%，差異不到 0.3 點。",
+          "confidence": "high",
+          "source": "Table 4",
+          "connections": []
+        },
+        {
+          "claim": "【結構】尾部資訊主要來自角色輪替",
+          "evidence": "總 TCI 近似，但治理、創新與潔淨能源的 NET 角色改變。",
+          "confidence": "high",
+          "source": "結果章",
+          "connections": []
+        },
+        {
+          "claim": "【創新】GP-R&D 由下尾／中位接收轉為上尾傳送",
+          "evidence": "NET 為 −2.07、−12.25、+1.56。",
+          "confidence": "high",
+          "source": "Table 4",
+          "connections": []
+        },
+        {
+          "claim": "【危機】COVID 子樣本的角色輪替強於 TCI 差異",
+          "evidence": "三分位 TCI 約 87.35–87.51，但節點方向大幅變化。",
+          "confidence": "high",
+          "source": "Table 5／危機子樣本",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】未見 Crossref 更新或撤稿關係",
+          "evidence": "Crossref relation 為空；OpenAlex 尚未解析。",
+          "confidence": "mid",
+          "source": "Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】連結度與類股代理不能證明政策因果",
+          "evidence": "作者明確列出因果、代理與內生性限制。",
+          "confidence": "high",
+          "source": "限制章",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】共同因子剔除可作額外穩健性",
+          "evidence": "可檢查美智研究結果是否由廣泛市場共同因子驅動。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-06-climate-risk-oil-qq-connectedness",
+      "title": "Climate risk spillovers and financial tail-events: Evidence from quantile analysis",
+      "search_date": "2026-12-06",
+      "authors": "Mariem Aloulou; Amar Rao; Vishal Dagar; Ashutosh Yadav",
+      "year": "2026",
+      "journal": "Research in International Business and Finance, 85, Article 103337",
+      "doi": "https://doi.org/10.1016/j.ribaf.2026.103337",
+      "citations": "6 次（Crossref）／6 次（OpenAlex，2026-12-06）",
+      "openalex_id": "W7128814545",
+      "openalex_url": "https://openalex.org/W7128814545",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0275531926000644",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 Brent、WTI、上海 INE 與 Murban 四種原油基準，配對實體風險、轉型風險與美國氣候政策不確定性三個指數，運用 quantile-on-quantile connectedness 檢視尾端衝擊網絡。公開摘要顯示氣候風險指數多為原油市場衝擊的淨接收者，且連結度在市場壓力、政治衝突與突發氣候事件的極端分位明顯提高。結果屬非線性條件外溢，不應寫成原油對氣候風險的單向結構因果。",
+      "tags": [
+        "quantile-on-quantile connectedness",
+        "climate risk",
+        "climate policy uncertainty",
+        "crude oil benchmarks",
+        "tail risk"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "Brent",
+        "WTI",
+        "INE crude oil",
+        "Murban crude oil",
+        "Physical Risk Index",
+        "Transition Risk Index",
+        "US Climate Policy Uncertainty"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 DOI 內容協商、ScienceDirect 公開摘要、RePEc 與 OpenAlex 核驗。出版商全文顯示訂閱限制，未繞過存取控制。",
+        "【研究問題與動機】不同區域與定價機制的原油基準，如何在物理風險、轉型風險與美國 CPU 的不同分位狀態下傳送或接收尾部風險？",
+        "【研究變數】Brent、WTI、INE 與 Murban 原油；Physical Risk Index、Transition Risk Index、U.S. Climate Policy Uncertainty Index。各指數來源與轉換方式在可取得摘要中未報告。",
+        "【資料／市場／樣本】涵蓋全球、美国、中國與中東原油基準及三類氣候風險指數；資料來源、樣本期間、頻率與樣本量在可取得摘要中未報告。",
+        "【模型與估計】quantile-on-quantile connectedness，辨識不同衝擊分位與反應分位的非線性、非對稱與狀態依賴外溢；分位網格、落後期與預測期未在摘要中報告。",
+        "【穩健性檢驗】可取得摘要未報告替代指數、油價基準、分位網格、視窗、預測期或危機樣本穩健性。",
+        "【主要結果】三個氣候風險指數多為原油市場衝擊的淨接收者；系統連結度在極端分位、市場壓力、政治衝突與突發氣候事件期間明顯上升，線性平均模型可能低估關鍵時點的系統風險。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】無法由摘要核對樣本與精確數值；原油與氣候指數可能共同受全球風險因子驅動；QQ 連結度仍是預測性／條件性網絡，不能直接識別因果方向。",
+        "【APA 7】Aloulou, M., Rao, A., Dagar, V., & Yadav, A. (2026). Climate risk spillovers and financial tail-events: Evidence from quantile analysis. Research in International Business and Finance, 85, 103337. https://doi.org/10.1016/j.ribaf.2026.103337",
+        "【與美智研究的關聯】4/5。直接比較物理風險、轉型風險與 CPU，且涵蓋四個油價基準與尾部分位外溢；可借鏡風險指標分拆與跨基準異質性。主要差異是沒有 BK 時頻分解、TVP-VAR-SV 或綠債／碳價節點。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "正式 DOI、RePEc 出版商摘要與 OpenAlex 已交叉核驗。",
+          "confidence": "high",
+          "source": "出版商摘要／RePEc／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【方法】quantile-on-quantile connectedness",
+          "evidence": "同時區分衝擊分位與反應分位。",
+          "confidence": "high",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【風險分拆】物理、轉型與 CPU 並列",
+          "evidence": "三種氣候風險指標與四個原油基準共同建模。",
+          "confidence": "high",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方向】氣候風險指數多為淨接收者",
+          "evidence": "衝擊主要由原油市場傳入。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】極端分位連結度顯著升高",
+          "evidence": "市場壓力與事件期間更強。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【事件】政治衝突與突發氣候事件伴隨外溢升高",
+          "evidence": "摘要將兩類事件列為連結度強化時段。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】OpenAlex 顯示未撤稿",
+          "evidence": "W7128814545 is_retracted=false；Crossref relation 為空。",
+          "confidence": "high",
+          "source": "OpenAlex／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】摘要未揭露樣本與精確參數",
+          "evidence": "不可據此填補頻率、期間或數值。",
+          "confidence": "high",
+          "source": "證據邊界",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】可比較 CPU 與物理／轉型風險",
+          "evidence": "為美智研究提供氣候風險分拆與跨油價基準設計。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-06-us-green-attention-qqgc",
+      "title": "The Role of U.S. Investor Attention in Advancing Sustainability and Environmental Quality: Evidence from Quantile-Based Analysis",
+      "search_date": "2026-12-06",
+      "authors": "Mohamed Yousfi",
+      "year": "2026",
+      "journal": "Weather, Climate, and Society, 18(3), 669–686",
+      "doi": "https://doi.org/10.1175/WCAS-D-25-0181.1",
+      "citations": "0 次（Crossref）／OpenAlex 未解析（2026-12-06）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://journals.ametsoc.org/view/journals/wcas/18/3/WCAS-D-25-0181.1.xml",
+      "reading_level": "摘要層級",
+      "abstract": "本文以美國月資料，運用分位數對分位數核方法正則最小平方法、wavelet quantile regression 與 quantile-on-quantile Granger causality，檢視投資人對綠色議題的注意力與市政綠債、潔淨能源股票、再生能源消費及二氧化碳排放的異質關係。摘要顯示注意力與前三者多呈正向分位數／尺度依賴關聯，與 CO2 排放多呈負向關聯；因果檢定結果隨市場狀態而異，不能將摘要中的方向直接視為外生政策效果。",
+      "tags": [
+        "quantile-on-quantile Granger causality",
+        "wavelet quantile regression",
+        "kernel regularized least squares",
+        "investor attention",
+        "green bonds",
+        "clean energy"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "潔淨能源",
+        "能源市場",
+        "行為金融"
+      ],
+      "keywords": [
+        "US investor attention",
+        "municipal green bonds",
+        "clean energy equity",
+        "renewable energy consumption",
+        "carbon dioxide emissions",
+        "environmental quality"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 AMS 正式摘要頁、DOI 內容協商與 Crossref 書目核驗。全文頁本次未提供可解析內容，因此不推斷摘要外資料。",
+        "【研究問題與動機】美國投資人對綠色議題的注意力，是否會依變數分位與時間尺度，與綠色金融資產、再生能源消費及環境品質呈現異質關係？",
+        "【研究變數】美國綠色投資人注意力、市政綠債、潔淨能源股票、再生能源消費與 CO2 排放；各指標精確資料代碼與建構方式在摘要中未報告。",
+        "【資料／市場／樣本】美國月資料，2014 年 7 月至 2024 年 1 月；資料來源與有效樣本量在可取得摘要中未報告。",
+        "【模型與估計】quantile-on-quantile kernel-based regularized least squares 機器學習、wavelet quantile regression、quantile-on-quantile Granger causality。",
+        "【穩健性檢驗】可取得摘要未報告替代注意力指標、小波、落後期、分位網格、樣本切割或其他穩健性檢驗。",
+        "【主要結果】注意力與市政綠債、潔淨能源股票及再生能源消費在多個條件分位與時間尺度呈正向依賴；與 CO2 排放在多個尾端分位與尺度呈負向依賴；QQGC 的顯著性與方向隨市場狀態而異。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】單一國家月資料與注意力代理可能受共同趨勢、媒體報導及政策事件影響；QQGC 是可預測性檢定，不能自動證明注意力外生地促成投資或減排。",
+        "【APA 7】Yousfi, M. (2026). The role of U.S. investor attention in advancing sustainability and environmental quality: Evidence from quantile-based analysis. Weather, Climate, and Society, 18(3), 669–686. https://doi.org/10.1175/WCAS-D-25-0181.1",
+        "【與美智研究的關聯】3/5。方法上重疊 wavelet quantile、QQGC 與綠色金融資產，可作新聞情緒／投資人注意力渠道的延伸；主要差異是沒有 QVAR 連結度、CPU、BK 或 TVP-VAR-SV。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "AMS 正式摘要、DOI 與 Crossref 已交叉核驗。",
+          "confidence": "high",
+          "source": "AMS／DOI／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【方法】QQ-KRLS、WQR 與 QQGC",
+          "evidence": "同時處理分位異質與時間尺度。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【綠色資產】注意力與綠債、潔淨能源股票正相關",
+          "evidence": "多個條件分位與尺度呈正向依賴。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【能源】注意力與再生能源消費正相關",
+          "evidence": "摘要報告跨分位與尺度的正向依賴。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【環境】注意力與 CO2 排放負相關",
+          "evidence": "負向依賴集中在多個尾端分位與尺度。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【異質性】QQGC 結果依市場狀態改變",
+          "evidence": "顯著性與方向並非跨分位固定。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】未見 Crossref 更新或撤稿關係",
+          "evidence": "Crossref relation 為空；OpenAlex 尚未解析。",
+          "confidence": "mid",
+          "source": "Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】QQGC 不等於外生因果",
+          "evidence": "共同趨勢與政策事件仍可能共同驅動注意力與結果。",
+          "confidence": "high",
+          "source": "方法判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】可延伸新聞情緒／注意力渠道",
+          "evidence": "為美智研究的調節變數與 WQQGC 設計提供比較。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-05-cpu-energy-stocks-qvar-bk-restore",
       "title": "Quantile time-frequency spillovers among climate policy uncertainty, energy markets, and stock markets",
@@ -15040,47 +15506,122 @@
       "diagram": "graph TD\n    CleanCryptocurr[\"📄 Clean Cryptocurrencies or Greenwashing? Evidence f\"]\n    style CleanCryptocurr fill:#2563eb,color:#fff,font-weight:bold\n    vp0研究方法QVAR[\"💡 研究方法：QVAR (Quantile Vector Autoregressio\"]\n    style vp0研究方法QVAR fill:#fef3c7,stroke:#d97706\n    CleanCryptocurr --> vp0研究方法QVAR\n    vp1研究主題加密貨幣[\"💡 研究主題：加密貨幣/數位金融\"]\n    style vp1研究主題加密貨幣 fill:#fef3c7,stroke:#d97706\n    CleanCryptocurr --> vp1研究主題加密貨幣\n    vp0研究方法QVAR --- vp1研究主題加密貨幣"
     },
     {
-      "id": "qvar-2026-10-09-W7165368896",
-      "title": "How climate risk impacts interaction among green assets under varying market states: time-frequency QVAR with autoencoder",
-      "search_date": "2026-10-09",
-      "authors": "",
+      "id": "qvar-2026-09-05-frl-110372",
+      "title": "How climate risk impacts interaction among green assets under varying market states: Evidence from a time-frequency QVAR model integrating an autoencoder",
+      "search_date": "2026-09-05",
+      "authors": "Wei-Yi-Qing Wang; Chi Xie; Xiao-Xin Li; Zhi-Yu Zhang",
       "year": "2026",
-      "journal": "",
-      "doi": "10.1016/j.frl.2026.110372",
-      "citations": "",
+      "journal": "Finance Research Letters, 107, Article 110372",
+      "doi": "https://doi.org/10.1016/j.frl.2026.110372",
+      "citations": "0 次（Crossref）／0 次（OpenAlex，2026-12-06）",
+      "openalex_id": "W7165368896",
       "openalex_url": "https://openalex.org/W7165368896",
-      "abstract": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1544612326009001",
+      "reading_level": "摘要層級",
+      "abstract": "本文以自編碼器整合多項氣候風險代理變數形成氣候風險指數，並用 time-frequency QVAR 檢視氣候風險在不同市場狀態與投資期限下如何改變綠色資產間的互動；另以新聞情緒與經濟政策不確定性作為調節因素。公開摘要顯示氣候風險對綠色資產互動的方向會隨熊市、常態、牛市與短長期而改變；綠色加密貨幣多為風險傳送者，綠色股票多為接收者，綠債與碳配額相對孤立。",
       "tags": [
-        "QVAR"
+        "QVAR",
+        "time-frequency connectedness",
+        "autoencoder",
+        "climate risk",
+        "green assets",
+        "moderation"
       ],
       "topics": [
-        "氣候風險/政策"
+        "氣候風險/政策",
+        "綠債/ESG",
+        "碳市場/碳交易",
+        "加密貨幣/數位金融",
+        "金融市場"
+      ],
+      "keywords": [
+        "climate risk",
+        "green stocks",
+        "green bonds",
+        "carbon allowances",
+        "green cryptocurrencies",
+        "news sentiment",
+        "economic policy uncertainty"
       ],
       "type": "search",
       "notes": [
-        "年份：2026",
-        "主題：氣候風險/政策",
-        "方法：QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-        "---",
-        "DOI：10.1016/j.frl.2026.110372"
+        "【閱讀層級】摘要層級；以 ScienceDirect 公開摘要、highlights、DOI、Crossref 與 OpenAlex 核驗。未取得可完整解析全文，因此不把未揭露資訊補寫成精讀結果。",
+        "【研究問題與動機】先以 autoencoder 彙整異質氣候風險代理，再檢視氣候風險如何在熊市、常態、牛市與不同期限下重塑綠色資產互動，並測試新聞情緒與 EPU 的調節角色。",
+        "【研究變數】氣候風險（由八個代理變數輸入 autoencoder；公開預覽可確認 GWI、NDI、PRI、ETI 等）、綠色股票、綠色債券、碳配額、綠色加密貨幣、新聞情緒（NS）與經濟政策不確定性（EPU）。",
+        "【資料／市場／樣本】市場範圍、資料庫、樣本期間、資料頻率與樣本量在可取得摘要中未報告。",
+        "【模型與估計】autoencoder 氣候風險指數、time-frequency QVAR，以及 NS 與 EPU 的調節迴歸；分位數、滾動窗、預測期與頻帶設定在摘要中未完整報告。",
+        "【穩健性檢驗】可取得摘要未報告替代風險指標、分位數、視窗、頻帶或其他穩健性檢驗。",
+        "【主要結果】常態市場下 CR 降低綠色資產互動；熊市下抑制、牛市下增強。CR 的負向影響由短期轉為長期正向（摘要以超過五天描述長期轉折）；NS 在短期較像加速器，EPU 在長期較像穩定器。綠色加密貨幣多為傳送者、綠色股票多為接收者，綠債與碳配額相對孤立。",
+        "【作者提出的限制】可取得摘要未報告作者提出的限制。",
+        "【其他限制】autoencoder 的可解釋性與代理選擇會影響 CR 指數；未取得全文前無法核對樣本、分位數與頻帶；綠色加密貨幣的能源標籤可能忽略能源來源與全生命週期。結果是條件關聯／網絡方向，不宜改寫成結構因果。",
+        "【APA 7】Wang, W.-Y.-Q., Xie, C., Li, X.-X., & Zhang, Z.-Y. (2026). How climate risk impacts interaction among green assets under varying market states: Evidence from a time-frequency QVAR model integrating an autoencoder. Finance Research Letters, 107, 110372. https://doi.org/10.1016/j.frl.2026.110372",
+        "【與美智研究的關聯】5/5。直接重疊氣候風險×綠色資產、time-frequency QVAR 與熊／常／牛市場；可借鏡多代理 CR 指數及 NS/EPU 調節。主要差異是未以 CPU 為唯一核心衝擊，也未呈現 TVP-VAR-SV＋BK 三層架構。"
       ],
       "viewpoints": [
         {
-          "claim": "研究方法：QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-          "evidence": "QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-          "confidence": "mid",
-          "source": "方法",
+          "claim": "【證據層級】摘要層級",
+          "evidence": "ScienceDirect 摘要、DOI、Crossref 與 OpenAlex 交叉核驗。",
+          "confidence": "high",
+          "source": "出版商摘要／Crossref／OpenAlex",
           "connections": []
         },
         {
-          "claim": "研究主題：氣候風險/政策",
-          "evidence": "氣候風險/政策",
+          "claim": "【方法】autoencoder 與 time-frequency QVAR",
+          "evidence": "先整合氣候風險代理，再估計分位數與期限異質連結。",
+          "confidence": "high",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【狀態】CR 作用依熊市、常態與牛市改變",
+          "evidence": "熊市抑制、牛市增強，常態下互動下降。",
           "confidence": "mid",
-          "source": "主題",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】CR 影響由短期負向轉為長期正向",
+          "evidence": "摘要將超過五日描述為轉折後的長期效果。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【調節】NS 與 EPU 的作用期限不同",
+          "evidence": "NS 偏短期加速器，EPU 偏長期穩定器。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【網絡】綠色加密貨幣偏傳送、綠色股票偏接收",
+          "evidence": "綠債與碳配額在網絡中相對孤立。",
+          "confidence": "mid",
+          "source": "出版商摘要",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】OpenAlex 顯示未撤稿",
+          "evidence": "W7165368896 is_retracted=false；Crossref relation 為空。",
+          "confidence": "high",
+          "source": "OpenAlex／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】摘要不足以核對估計參數",
+          "evidence": "樣本、分位數、滾動窗與頻帶未完整揭露。",
+          "confidence": "high",
+          "source": "證據邊界",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】可直接銜接氣候風險×綠色資產架構",
+          "evidence": "多代理 CR、time-frequency QVAR 與 NS/EPU 調節皆可作比較。",
+          "confidence": "high",
+          "source": "跨文獻比較",
           "connections": []
         }
-      ],
-      "diagram": "graph TD\n    Howclimateriski[\"📄 How climate risk impacts interaction among green a\"]\n    style Howclimateriski fill:#2563eb,color:#fff,font-weight:bold\n    vp0研究方法QVAR[\"💡 研究方法：QVAR (Quantile Vector Autoregressio\"]\n    style vp0研究方法QVAR fill:#fef3c7,stroke:#d97706\n    Howclimateriski --> vp0研究方法QVAR\n    vp1研究主題氣候風險[\"💡 研究主題：氣候風險/政策\"]\n    style vp1研究主題氣候風險 fill:#fef3c7,stroke:#d97706\n    Howclimateriski --> vp1研究主題氣候風險\n    vp0研究方法QVAR --- vp1研究主題氣候風險"
+      ]
     },
     {
       "id": "qvar-2026-10-09-W7147035673",
@@ -15821,49 +16362,6 @@
         }
       ],
       "diagram": "graph TD\n    Dowageschasepri[\"📄 Do wages chase prices or prices chase wages? Revis\"]\n    style Dowageschasepri fill:#2563eb,color:#fff,font-weight:bold\n    vp0研究方法QARDL[\"💡 研究方法：QARDL (Quantile Autoregressive Dist\"]\n    style vp0研究方法QARDL fill:#fef3c7,stroke:#d97706\n    Dowageschasepri --> vp0研究方法QARDL\n    vp1研究主題其他[\"💡 研究主題：其他\"]\n    style vp1研究主題其他 fill:#fef3c7,stroke:#d97706\n    Dowageschasepri --> vp1研究主題其他\n    vp0研究方法QARDL --- vp1研究主題其他"
-    },
-    {
-      "id": "qvar-2026-09-03-[W7165368896](https://openalex.org/W7165368896)",
-      "title": "How climate risk impacts interaction among green assets under varying market states: Evidence from a time-frequency QVAR model integrating an autoencoder",
-      "search_date": "2026-09-03",
-      "authors": "",
-      "year": "2026",
-      "journal": "",
-      "doi": "[10.1016/j.frl.2026.110372](https://doi.org/10.1016/j.frl.2026.110372)",
-      "citations": "",
-      "openalex_url": "",
-      "abstract": "",
-      "tags": [
-        "QVAR"
-      ],
-      "topics": [
-        "氣候風險/政策"
-      ],
-      "type": "search",
-      "notes": [
-        "年份：2026",
-        "主題：氣候風險/政策",
-        "方法：QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-        "---",
-        "DOI：[10.1016/j.frl.2026.110372](https://doi.org/10.1016/j.frl.2026.110372)"
-      ],
-      "viewpoints": [
-        {
-          "claim": "研究方法：QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-          "evidence": "QVAR (Quantile Vector Autoregression) + VAR (Vector Autoregression)",
-          "confidence": "mid",
-          "source": "方法",
-          "connections": []
-        },
-        {
-          "claim": "研究主題：氣候風險/政策",
-          "evidence": "氣候風險/政策",
-          "confidence": "mid",
-          "source": "主題",
-          "connections": []
-        }
-      ],
-      "diagram": "graph TD\n    Howclimateriski[\"📄 How climate risk impacts interaction among green a\"]\n    style Howclimateriski fill:#2563eb,color:#fff,font-weight:bold\n    vp0研究方法QVAR[\"💡 研究方法：QVAR (Quantile Vector Autoregressio\"]\n    style vp0研究方法QVAR fill:#fef3c7,stroke:#d97706\n    Howclimateriski --> vp0研究方法QVAR\n    vp1研究主題氣候風險[\"💡 研究主題：氣候風險/政策\"]\n    style vp1研究主題氣候風險 fill:#fef3c7,stroke:#d97706\n    Howclimateriski --> vp1研究主題氣候風險\n    vp0研究方法QVAR --- vp1研究主題氣候風險"
     },
     {
       "id": "qvar-2026-09-03-[W7164643542](https://openalex.org/W7164643542)",
