@@ -1,6 +1,6 @@
 {
-  "total": 327,
-  "updated": "2026-12-06 20:38:31",
+  "total": 329,
+  "updated": "2026-12-07 20:09:37",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,241 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-07-cpu-emv-energy-tvp-var-frequency",
+      "title": "Time and Frequency Connectedness Among Climate Policy Uncertainty, Equity Market Volatility and Energy Markets",
+      "search_date": "2026-12-07",
+      "authors": "Jianming Zhu; Yifei Gao; Xiangjin Wang; Peng Wang",
+      "year": "2026",
+      "journal": "Emerging Markets Finance and Trade, 62(16), 7106–7125",
+      "doi": "https://doi.org/10.1080/1540496X.2026.2658127",
+      "citations": "3 次（Crossref）／OpenAlex 未解析（2026-12-07）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.tandfonline.com/doi/abs/10.1080/1540496X.2026.2658127",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2005 年 3 月至 2025 年 3 月的美國氣候政策不確定性、股市波動與原油、天然氣、煤炭市場，運用 TVP-VAR 從時間與頻率面分析動態外溢。摘要顯示，煤炭與股市波動是主要系統性衝擊來源；CPU 在 2020 年後由淨接收者轉為淨傳送者，且對其他市場的影響主要集中短期。中長期波動則主要由股市波動驅動，CPU 的直接影響大致消失、改經政策預期渠道傳遞。這些結果反映預測性連結度，不構成結構因果識別。",
+      "tags": [
+        "TVP-VAR",
+        "time-frequency connectedness",
+        "frequency-domain spillovers",
+        "climate policy uncertainty",
+        "equity market volatility",
+        "energy markets"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "金融市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "U.S. climate policy uncertainty",
+        "equity market volatility",
+        "crude oil",
+        "natural gas",
+        "coal",
+        "short-term spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 Taylor & Francis 正式摘要、Crossref 與 RePEc 書目核驗。公開頁面本次未提供可合法解析的完整正文，因此不推斷摘要外的資料來源、參數或數值。",
+        "【研究問題與動機】美國氣候政策不確定性、股市波動與化石能源市場的衝擊傳遞，如何隨時間及短中長期投資尺度改變？CPU 是否會由被動接收者轉為主動傳送者？",
+        "【研究變數】美國 Climate Policy Uncertainty、Equity Market Volatility，以及原油、天然氣與煤炭市場；各序列的正式代碼與轉換方式在可取得摘要中未報告。",
+        "【資料／市場／樣本】美國與全球能源金融市場，2005 年 3 月至 2025 年 3 月；資料頻率、來源及有效樣本量在可取得摘要中未報告。",
+        "【模型與估計】TVP-VAR 動態 connectedness，並從時間域與頻率域分解外溢；可取得摘要未報告落後期、預測期、先驗設定或頻帶切點。",
+        "【穩健性檢驗】可取得摘要未報告替代 CPU／EMV 指標、不同預測期、落後期、頻帶、事件窗或樣本切割結果，需待合法全文核驗。",
+        "【主要結果】煤炭與 EMV 為主要系統性衝擊與價格波動來源。CPU 在 2020 年後由淨接收者轉為淨傳送者；短期頻帶中 CPU 對其他市場的影響最強。中長期主要由 EMV 驅動，CPU 的直接作用大致消失，影響轉由政策預期渠道傳遞。",
+        "【作者提出的限制】可取得摘要未列作者明示限制，需待合法全文核驗。",
+        "【其他限制】摘要未提供頻帶定義與完整估計設定；樣本含全球金融危機、COVID-19 與能源衝擊，但摘要未顯示正式事件識別。TVP-VAR connectedness 衡量條件關聯與預測性傳遞，不能單獨證明 CPU 的外生因果效果。",
+        "【APA 7】Zhu, J., Gao, Y., Wang, X., & Wang, P. (2026). Time and frequency connectedness among climate policy uncertainty, equity market volatility and energy markets. Emerging Markets Finance and Trade, 62(16), 7106–7125. https://doi.org/10.1080/1540496X.2026.2658127",
+        "【與美智研究的關聯】5/5。直接重疊 CPU、能源金融市場、動態與時頻外溢，可作為美智 TVP-VAR-SV＋BK＋QVAR 主線的基準與機制比較。可借鏡 CPU 在 2020 年後角色翻轉及短期政策衝擊；主要差異是摘要未顯示 QVAR、尾部分位或隨機波動設定。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "正式摘要、Crossref 與 RePEc 已核對；未繞過全文存取控制。",
+          "confidence": "high",
+          "source": "Taylor & Francis／Crossref／RePEc",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-VAR 串接時間與頻率域 connectedness",
+          "evidence": "摘要明示 TVP-VAR 及 time-frequency transmission。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【角色】煤炭與 EMV 是主要衝擊來源",
+          "evidence": "兩者在系統連結度與價格波動中居主導地位。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【結構變化】CPU 在 2020 年後轉為淨傳送者",
+          "evidence": "摘要報告 CPU 由被動接收轉為主動傳送。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】CPU 影響集中短期",
+          "evidence": "中長期直接影響大致消失，主要由 EMV 驅動。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【引用】Crossref 被引 3 次",
+          "evidence": "OpenAlex 於 2026-12-07 尚未解析該 DOI。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】未見 Crossref 更新或撤稿關係",
+          "evidence": "Crossref relation 為空；OpenAlex 無可用紀錄。",
+          "confidence": "mid",
+          "source": "Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】摘要不足以重建估計設定",
+          "evidence": "頻帶、落後期、預測期與穩健性細節均未公開於摘要。",
+          "confidence": "high",
+          "source": "證據層級判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】CPU 角色翻轉與短期政策衝擊可直接比較",
+          "evidence": "與美智 CPU×能源金融市場時頻外溢主線高度重疊。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-07-biodiversity-clean-energy-higher-moments",
+      "title": "Biodiversity and Clean Energy Market Spillovers: Strategic Insights Into Tail Risk and Ecosystem Resilience",
+      "search_date": "2026-12-07",
+      "authors": "Nadia Arfaoui; Adnan Aslam",
+      "year": "2026",
+      "journal": "Business Strategy and the Environment, Advance online publication, Article e71898",
+      "doi": "https://doi.org/10.1002/bse.71898",
+      "citations": "0 次（Crossref）／OpenAlex 未解析（2026-12-07）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/bse.71898",
+      "reading_level": "全文精讀",
+      "abstract": "本文以生物多樣性及全球潔淨能源、風能、太陽能、氫能與電動車指數，結合 GJRSK、TVP-VAR-GFEVD 與小波共振，衡量報酬、波動、偏態與峰態的動態與時頻外溢。四類 TCI 分別為 70.77%、67.23%、53.68% 與 52.97%。S&P 潔淨能源主導報酬與偏態傳送，氫能主導波動傳送，電動車與氫能主導峰態尾部傳送；生物多樣性及風能多為淨接收者。連結度在疫情、俄烏戰爭及近期地緣政治緊張期間升高，但主題指數成分重疊與共同因子仍限制因果解讀。",
+      "tags": [
+        "GJRSK",
+        "TVP-VAR-GFEVD",
+        "higher-order moment connectedness",
+        "wavelet coherence",
+        "biodiversity",
+        "clean energy",
+        "tail risk"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "潔淨能源",
+        "金融市場"
+      ],
+      "keywords": [
+        "S&P Global LargeMidCap Biodiversity Index",
+        "S&P Global Clean Energy Transition Index",
+        "wind",
+        "solar",
+        "hydrogen",
+        "electric vehicles",
+        "skewness",
+        "kurtosis"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；Wiley 正式 OA HTML 與 UWE 機構典藏全文已核對資料、方法、表格、結果、限制及附錄。",
+        "【研究問題與動機】生物多樣性股票與潔淨能源各部門在報酬、波動、偏態及峰態上的動態外溢是否不同？這些市場的共振與領先落後關係如何跨短中長期尺度改變？",
+        "【研究變數】S&P Global LargeMidCap Biodiversity、S&P Global Clean Energy Transition、ISE Global Wind Energy、MAC Global Solar Energy、S&P Kensho Hydrogen Economy 與 S&P Kensho Electric Vehicles 指數；由價格計算報酬，再估計條件波動、偏態與峰態。",
+        "【資料／市場／樣本】Bloomberg 全球主題指數日收盤價，2019-06-21 至 2025-11-17；有效樣本量原文未集中報告。起始日受生物多樣性指數歷史資料可得性限制。",
+        "【模型與估計】GJRSK 聯合估計條件波動、偏態與峰態；TVP-VAR 以 Kalman filter 與 GFEVD 估計 TCI、TO、FROM、NET、NPDC，基準預測期 20 日。SIC 選擇報酬／偏態／峰態一階、波動六階；Morlet wavelet coherence 分析時頻共振與領先落後。",
+        "【穩健性檢驗】將 TVP-VAR 預測期由基準 20 日改為 30 與 40 日，TCI 動態與主要峰值一致；WTC 顯著性由 10 次 Monte Carlo randomizations 增至 1,000 次後結果亦一致。",
+        "【主要結果】報酬、波動、偏態與峰態 TCI 分別為 70.77%、67.23%、53.68% 與 52.97%。S&P Clean 為報酬與偏態主要傳送者；氫能為波動主要傳送者；電動車與氫能主導峰態傳送。生物多樣性跨四個動差多為淨接收者，風能對高階風險特別敏感；生物多樣性與氫能／電動車在中長期呈強且持續的正向共振。",
+        "【作者提出的限制】2019–2025 樣本較短，可能無法充分辨識長期結構與制度轉換；主題指數可能有成分重疊，指數建構、權重與再平衡也會影響共動。作者建議使用替代生物多樣性指數、公司層級曝險與控制共同因子的 connectedness 模型。",
+        "【其他限制】Bloomberg 資料與主題指數成分不完全公開，重現成本較高；預測期與 Monte Carlo 敏感度不能排除共同市場、利率、政策或成分重疊所造成的機械連結。TVP-VAR 與 WTC 顯示條件傳遞及共振，不足以建立結構因果。",
+        "【APA 7】Arfaoui, N., & Aslam, A. (2026). Biodiversity and clean energy market spillovers: Strategic insights into tail risk and ecosystem resilience. Business Strategy and the Environment, Advance online publication, e71898. https://doi.org/10.1002/bse.71898",
+        "【與美智研究的關聯】4/5。重疊氣候／綠色資產、TVP-VAR connectedness、尾部高階動差與時間頻率分析，可借鏡偏態／峰態外溢、20／30／40 日預測期穩健性及生物多樣性新節點。主要差異是沒有 CPU、QVAR、BK 或 TVP-VAR-SV，且以動差而非條件分位刻畫尾部。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】全文精讀",
+          "evidence": "Wiley OA HTML 與 UWE 機構典藏全文已交叉核對。",
+          "confidence": "high",
+          "source": "Wiley／UWE",
+          "connections": []
+        },
+        {
+          "claim": "【方法】GJRSK＋TVP-VAR-GFEVD＋WTC",
+          "evidence": "同時刻畫報酬、波動、偏態、峰態與投資期限。",
+          "confidence": "high",
+          "source": "Methods",
+          "connections": []
+        },
+        {
+          "claim": "【連結度】四類 TCI 皆超過 50%",
+          "evidence": "報酬 70.77%、波動 67.23%、偏態 53.68%、峰態 52.97%。",
+          "confidence": "high",
+          "source": "Tables 2–5",
+          "connections": []
+        },
+        {
+          "claim": "【角色】傳送者隨動差改變",
+          "evidence": "S&P Clean 主導報酬／偏態，氫能主導波動，EV／氫能主導峰態。",
+          "confidence": "high",
+          "source": "Empirical findings",
+          "connections": []
+        },
+        {
+          "claim": "【接收者】生物多樣性與風能較脆弱",
+          "evidence": "生物多樣性跨四動差為淨接收者，風能接收高階風險。",
+          "confidence": "high",
+          "source": "Tables 2–5／network plots",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】替代預測期與 1,000 次隨機化一致",
+          "evidence": "H=30／40 與基準 H=20 的 TCI 動態一致；WTC 亦通過擴增模擬。",
+          "confidence": "high",
+          "source": "Robustness checks／Appendix B",
+          "connections": []
+        },
+        {
+          "claim": "【撤稿】未見 Crossref 更新或撤稿關係",
+          "evidence": "Crossref relation 為空；OpenAlex 尚未解析。",
+          "confidence": "mid",
+          "source": "Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【限制】短樣本、指數重疊與共同因子",
+          "evidence": "作者明示 2019–2025 樣本與 thematic-index overlap 限制。",
+          "confidence": "high",
+          "source": "Limitations and future directions",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】可把尾部由分位數延伸至偏態與峰態",
+          "evidence": "提供與 QVAR 尾部結果互補的高階動差 connectedness 設計。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-06-eua-green-bonds-wqqgc-bk",
       "title": "Asymmetric and time–frequency risk spillovers from European carbon allowance futures contracts to green finance: Toward a global sustainable financial system",
