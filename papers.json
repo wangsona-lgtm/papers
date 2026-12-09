@@ -1,6 +1,6 @@
 {
-  "total": 329,
-  "updated": "2026-12-07 20:09:37",
+  "total": 330,
+  "updated": "2026-12-09 20:08:45",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,122 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-09-biodiversity-shipping-tvp-qvar-frequency",
+      "title": "From Nature to Freight: Quantile and Time-Frequency Evidence on Biodiversity-Shipping Market Linkages",
+      "search_date": "2026-12-09",
+      "authors": "Hongjun Zeng; Le Yu; Xue Lei; Shenglin Ma",
+      "year": "2026",
+      "journal": "International Journal of Shipping and Transport Logistics, 23(3), 281–318",
+      "doi": "https://doi.org/10.1504/IJSTL.2026.158002",
+      "citations": "Crossref／OpenAlex 尚未解析（2026-12-09）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.inderscience.com/info/inarticle.php?artid=158002",
+      "reading_level": "摘要層級",
+      "abstract": "本文以生物多樣性指數與七項波羅的海航運指數，結合 TVP-QVAR 頻率連結度與小波共振，分析 2019 年 6 月至 2025 年 9 月的尾部及投資期限異質性。總連結度在空頭狀態升至 64.53%；生物多樣性指數短期為淨風險接收者，但在較長期限轉為淨傳送者。長期小波連結明顯強於短期，並在 2020 年 COVID-19 疫情與 2022 年俄烏戰爭期間達到高點。這些結果描述狀態與期限依賴的預測性連結，不構成生物多樣性風險對航運市場的結構因果識別。",
+      "tags": [
+        "TVP-QVAR",
+        "quantile connectedness",
+        "frequency connectedness",
+        "wavelet coherence",
+        "biodiversity risk",
+        "shipping markets"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "金融市場",
+        "原物料/商品"
+      ],
+      "keywords": [
+        "Biodiversity Index",
+        "Baltic shipping indices",
+        "tail risk",
+        "short-term receiver",
+        "long-term transmitter",
+        "COVID-19",
+        "Russia-Ukraine conflict"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Inderscience 正式論文頁、期刊卷期目錄與 DOI。Crossref 與 OpenAlex 於 2026-12-09 均尚未解析該 DOI；公開頁面未提供可合法取得的完整正文，故不推斷摘要外的估計設定或結果。",
+        "【研究問題與動機】生物多樣性風險與航運市場的連結是否隨市場分位與投資期限改變？生物多樣性指數在短期與長期究竟是衝擊接收者還是傳送者？",
+        "【研究變數】生物多樣性指數與七項波羅的海航運指數；正式摘要未列七項航運指數的完整名稱、價格轉換方式或計價幣別。",
+        "【資料／市場／樣本】全球生物多樣性主題金融市場與波羅的海航運市場，日資料，2019 年 6 月至 2025 年 9 月；確切起訖日、資料來源、缺值處理與有效樣本量未報告。",
+        "【模型與估計】TVP-QVAR frequency connectedness 用以衡量分位數與期限依賴的方向性外溢，另以 wavelet coherence 檢視時頻共振；可取得摘要未報告落後期、預測期、分位網格、頻帶切點或估計先驗。",
+        "【穩健性檢驗】小波共振提供與 TVP-QVAR 頻率連結度互補的時頻證據，並比較 COVID-19 與俄烏戰爭等壓力期；摘要未報告替代視窗、預測期、分位數、bootstrap 或替代生物多樣性指標。",
+        "【主要結果】空頭狀態的總連結度升至 64.53%，支持極端市場下連結增強。生物多樣性指數在短期是淨風險接收者，較長期限則轉為淨傳送者；小波共振的長期連結明顯強於短期，並在 2020 年疫情與 2022 年俄烏戰爭期間達高點。",
+        "【作者提出的限制】可取得摘要未提供作者明示限制，需待合法全文核驗。",
+        "【其他限制】樣本自 2019 年起且橫跨兩個重大危機，長期頻帶可能受短樣本與共同全球風險因子影響；七項航運指數名稱及成分未公開於摘要，限制市場層級解讀。TVP-QVAR 與小波共振衡量條件連結，不能單獨證明生物多樣性衝擊的外生因果效果。",
+        "【APA 7】Zeng, H., Yu, L., Lei, X., & Ma, S. (2026). From nature to freight: Quantile and time-frequency evidence on biodiversity-shipping market linkages. International Journal of Shipping and Transport Logistics, 23(3), 281–318. https://doi.org/10.1504/IJSTL.2026.158002",
+        "【與美智研究的關聯】4/5。直接重疊 TVP-QVAR、分位數—頻率外溢、氣候／自然風險與航運市場，可借鏡短期接收—長期傳送的角色翻轉及航運資產節點設計。主要差異是本文使用生物多樣性而非 CPU／碳價，且摘要未顯示 TVP-VAR-SV、BK 分解或結構識別。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "Inderscience 正式文章頁、期刊卷期目錄與 DOI 已核對；未繞過全文存取控制。",
+          "confidence": "high",
+          "source": "Inderscience",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-QVAR 頻率連結度加小波共振",
+          "evidence": "正式摘要明示兩項方法，用於分位數、期限與時頻異質性。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】空頭狀態 TCI 為 64.53%",
+          "evidence": "摘要報告極端市場的總連結度明顯上升。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【角色】生物多樣性短期接收、長期傳送",
+          "evidence": "摘要明示其淨方向隨投資期限翻轉。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】長期共振強於短期",
+          "evidence": "小波結果顯示長期連結顯著較強。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【事件】2020 疫情與 2022 俄烏戰爭為高點",
+          "evidence": "摘要將 connectedness 高峰對應兩個全球壓力事件。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【引用／撤稿】聚合索引尚未解析",
+          "evidence": "Crossref 與 OpenAlex API 均回傳 404，故不填零被引或虛構撤稿狀態。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【限制】摘要不足以重建 QVAR 與頻帶設定",
+          "evidence": "落後期、預測期、分位網格、頻帶切點與穩健性細節均未報告。",
+          "confidence": "high",
+          "source": "證據層級判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】航運節點與期限角色翻轉可直接延伸",
+          "evidence": "與美智的氣候／碳價尾部衝擊×航運與 time-frequency QVAR 主線高度相容。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-07-cpu-emv-energy-tvp-var-frequency",
       "title": "Time and Frequency Connectedness Among Climate Policy Uncertainty, Equity Market Volatility and Energy Markets",
