@@ -1,6 +1,6 @@
 {
-  "total": 330,
-  "updated": "2026-12-09 20:08:45",
+  "total": 333,
+  "updated": "2026-12-10 20:15:12",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,357 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-10-turkiye-epu-qqr-wavelet",
+      "title": "Financial market responses to economic policy uncertainty in Türkiye: Quantile-based and time-frequency evidence",
+      "search_date": "2026-12-10",
+      "authors": "Halil İbrahim Keskin; Ufuk Can",
+      "year": "2026",
+      "journal": "International Review of Economics & Finance, 112, Article 106132",
+      "doi": "https://doi.org/10.1016/j.iref.2026.106132",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-10）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://tcmb.gov.tr/wps/wcm/connect/504e2bae-217e-4dc0-ab5b-e71a7ff7eb3d/Sonnnn.pdf?CACHEID=ROOTWORKSPACE-504e2bae-217e-4dc0-ab5b-e71a7ff7eb3d-q8.R0U.&MOD=AJPERES",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2010 年 1 月至 2024 年 12 月的 179 筆月資料，結合分位數對分位數迴歸（QQR）、Morlet 小波共振及分位數／小波 Granger 預測因果檢驗，分析土耳其經濟政策不確定性與股票、匯率、黃金、原油、房價、存款利率及兩年／五年公債殖利率的狀態與期限異質性。QQR 曲面雖隨聯合分布改變，但 Wald 檢定未發現低、中、高不確定性區域的平均斜率有系統差異；沒有任何資產能穩定對沖國內政策不確定性。外匯不具安全避風港性質，黃金的顯著正向反應集中於高不確定性狀態，兩年期殖利率在部分高不確定性狀態上升，代表債券價格承壓。結果描述條件關聯與預測方向，不構成結構因果識別。",
+      "tags": [
+        "quantile-on-quantile regression",
+        "wavelet coherence",
+        "quantile Granger causality",
+        "wavelet Granger causality",
+        "economic policy uncertainty",
+        "safe haven"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "方法論"
+      ],
+      "keywords": [
+        "Türkiye EPU",
+        "BIST 100",
+        "foreign exchange",
+        "gold",
+        "government bond yields",
+        "policy credibility",
+        "time-frequency dependence"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已核對 Crossref 的正式期刊書目與 DOI，並閱讀土耳其共和國中央銀行公開的同題、同作者機構工作論文全文。Crossref 顯示期刊版本採 CC BY 4.0，但 OpenAlex 於 2026-12-10 尚未解析該 DOI；機構全文不是出版商排版版本。",
+        "【研究問題與動機】土耳其國內經濟政策不確定性對主要資產與利率工具的關聯，是否隨不確定性狀態、市場分位與投資期限改變？外匯、黃金或公債能否在高不確定性與不利市場狀態下提供一致的避險或安全避風港功能？",
+        "【研究變數】解釋變數為土耳其新聞型 EPU 指數的自然對數；結果變數包括 BIST-100、里拉兌美元／歐元等權匯率籃子、里拉計價黃金、美元計價原油、房價指數的對數報酬，以及存款利率、兩年期與五年期政府公債殖利率的一階差分。另以全球 EPU 作替代規格。",
+        "【資料／市場／樣本】土耳其，月資料，2010 年 1 月至 2024 年 12 月，共 179 筆。EPU 來自 policyuncertainty.com；除公債殖利率外的金融變數來自土耳其共和國中央銀行 EVDS，兩年與五年期殖利率來自 Investing.com。",
+        "【模型與估計】基準為 Sim–Zhou QQR，在 0.10–0.90 的 9×9 分位網格估計，基準頻寬 h=0.05；另以 18 與 26 個限制的 moving-block-bootstrap Wald 檢定比較不確定性區域。Morlet 小波共振以 1,000 次 Monte Carlo 檢定 5% 顯著性，並以 causality-in-quantiles 與 CWT Granger 檢驗預測方向。",
+        "【穩健性檢驗】比較跨 EPU 分位平均後的 QQR 係數與標準分位數迴歸；改用 h=0.04、0.05、0.06，曲面相關係數約 0.716–0.987；以全球 EPU 取代國內 EPU；補做分位數與小波預測因果檢驗。作者明確指出這些程序只建立預測依賴，不能取代結構因果識別。",
+        "【主要結果】八項結果變數的區域 Wald 檢定 p 值為 0.684–0.984，未拒絕低、中、高 EPU 區域平均斜率相等；逐一分位僅黃金兩處差異在未校正下達 5%，Bonferroni 後不再顯著。外匯沒有安全避風港證據；EPU 在 0.70 分位增加 10% 時，黃金月報酬第 0.30 分位約增加 3 個百分點，但更高不確定性時可反轉。兩年期殖利率在 EPU 0.90 與殖利率變動上尾約上升 4 個百分點，意味債價下跌。",
+        "【作者提出的限制】單一國家結果未必外推至其他高通膨新興市場；月資料會平滑日內或事件期反應；QQR、小波與 Granger 檢驗不能識別外生政策不確定性衝擊；總體指數未分解貨幣、財政與監管不確定性；總體市場資料無法觀察個別投資人再平衡。",
+        "【其他限制】179 筆月資料在 9×9 尾部分位網格下有效觀測有限，作者也因此未做更細的危機子樣本。將殖利率變動解讀為債券保護需反向映射至價格，且不同資產的頻率與流動性差異可能影響橫向比較。",
+        "【APA 7】Keskin, H. İ., & Can, U. (2026). Financial market responses to economic policy uncertainty in Türkiye: Quantile-based and time-frequency evidence. International Review of Economics & Finance, 112, Article 106132. https://doi.org/10.1016/j.iref.2026.106132",
+        "【與美智研究的關聯】3/5。重疊分位數非線性、時頻分析、政策不確定性與能源／金融資產，可借鏡正式檢驗 QQR 曲面異質性、頻寬敏感度與『預測依賴不等於結構因果』的報告方式。主要差異是本文不使用 QVAR、TVP-VAR-SV、BK 或 connectedness 網絡，且研究的是一般 EPU 與土耳其資產，而非氣候政策不確定性與綠色資產外溢。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法機構全文精讀",
+          "evidence": "正式 DOI 與期刊書目由 Crossref 核對；分析依中央銀行公開的同題同作者全文，並標示其非出版商排版版本。",
+          "confidence": "high",
+          "source": "Crossref／土耳其共和國中央銀行",
+          "connections": []
+        },
+        {
+          "claim": "【方法】QQR 與 Morlet 小波共同刻畫狀態與期限",
+          "evidence": "QQR 使用 9×9 分位網格，小波共振以 1,000 次 Monte Carlo 判定顯著區域。",
+          "confidence": "high",
+          "source": "全文方法段",
+          "connections": []
+        },
+        {
+          "claim": "【正式檢定】曲面起伏不等於區域平均效果不同",
+          "evidence": "八項結果的區域 Wald 檢定 p 值皆不低於 0.684，未拒絕三個 EPU 區域平均斜率相等。",
+          "confidence": "high",
+          "source": "全文 Table 4",
+          "connections": []
+        },
+        {
+          "claim": "【避險】沒有資產能一致對沖國內 EPU",
+          "evidence": "外匯沒有安全避風港性質；黃金正向反應只集中於部分高不確定性狀態。",
+          "confidence": "high",
+          "source": "全文結論",
+          "connections": []
+        },
+        {
+          "claim": "【債券】殖利率上升代表價格受壓",
+          "evidence": "兩年期殖利率在部分高 EPU 與上尾狀態顯著上升，不能被誤寫成債券避險。",
+          "confidence": "high",
+          "source": "全文結果與討論",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】QQR 曲面對頻寬大致穩定",
+          "evidence": "h=0.04、0.05、0.06 的成對曲面相關約為 0.716–0.987。",
+          "confidence": "high",
+          "source": "全文 Table 5",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】僅支持預測依賴",
+          "evidence": "作者明示分位數與小波 Granger 檢驗不處理結構因果與內生性。",
+          "confidence": "high",
+          "source": "全文方法段",
+          "connections": []
+        },
+        {
+          "claim": "【索引】OpenAlex 尚未解析",
+          "evidence": "2026-12-10 以 DOI 精確查詢未取得 OpenAlex work，故不填零被引或虛構識別碼。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】應對分位曲面做正式異質性檢定",
+          "evidence": "該文展示視覺上非線性的曲面仍可能無法通過區域平均差異檢定，適合補強美智研究的推論紀律。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-10-gpr-sentiment-green-equity-mqqr",
+      "title": "Does geopolitical risk amplify sentiment effects in green equity markets? Evidence from multivariate quantile-on-quantile analysis",
+      "search_date": "2026-12-10",
+      "authors": "Simran Agarwal; Puja Padhi",
+      "year": "2026",
+      "journal": "Journal of Behavioral and Experimental Finance, 52, Article 101264",
+      "doi": "https://doi.org/10.1016/j.jbef.2026.101264",
+      "citations": "Crossref 0；OpenAlex 0（W7218948615，2026-12-10）",
+      "openalex_id": "W7218948615",
+      "openalex_url": "https://openalex.org/W7218948615",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/abs/pii/S2214635026001267",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2014 年 1 月 1 日至 2025 年 12 月 31 日的 2,645 筆日資料，建立 PCA 市場型情緒、FinBERT 新聞型情緒與 GDELT 歐洲地緣政治風險指數，並以含市場控制變數及情緒×GPR 交互項的多變量分位數對分位數迴歸，分析歐洲再生能源股報酬的尾部異質性。新聞型情緒與 ERIX 報酬的關聯幅度更大、顯著區域更廣；GPR 並非在所有市場狀態一律放大情緒效果，而只在特定情緒—報酬分位組合中產生顯著調節。結果支持狀態依賴關聯，但不構成 GPR 對綠色股報酬的結構因果識別。",
+      "tags": [
+        "multivariate quantile-on-quantile regression",
+        "FinBERT",
+        "GDELT",
+        "geopolitical risk",
+        "investor sentiment",
+        "green equity"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "地緣政治/國防",
+        "綠債/ESG",
+        "行為金融",
+        "金融市場"
+      ],
+      "keywords": [
+        "European Renewable Energy Index",
+        "news sentiment",
+        "market sentiment",
+        "PCA",
+        "European GPR",
+        "EUA futures",
+        "tail dependence"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 ScienceDirect 正式文章頁、Crossref 與 OpenAlex。OpenAlex 顯示該文未撤稿且為非開放取用，未繞過付費牆；所有結果只依正式摘要及公開書目。",
+        "【研究問題與動機】歐洲綠色股報酬與投資人情緒的關聯是否依情緒與報酬分位改變？地緣政治風險究竟普遍放大情緒效果，還是只在特定市場狀態中選擇性調節？新聞敘事情緒與市場交易情緒是否傳遞不同訊號？",
+        "【研究變數】被解釋變數為 European Renewable Energy Index（ERIX）對數報酬；核心解釋變數為 FinBERT 新聞情緒 SentiNews 與 PCA 市場情緒 SentiMarket，GDELT 建構的每日歐洲 GPR 為調節變數。控制向量包括 STOXX Europe 600 報酬、Brent 原油、EUR/USD 與 EUA 碳期貨。",
+        "【資料／市場／樣本】歐洲市場，日資料，2014-01-01 至 2025-12-31，共 2,645 筆。ERIX、STOXX Europe 600、Brent、EUR/USD 與 EUA 來自 Bloomberg；歐洲 GPR 以 GDELT 事件資料建構。摘要未完整報告新聞語料來源、缺值與非交易日對齊方式。",
+        "【模型與估計】多變量 QQR（m-QQR）同時放入市場控制變數與 sentiment×GPR 交互項，估計情緒分位、GPR 狀態及 ERIX 報酬分位的聯合異質性；並比較新聞型與市場型兩種情緒通道。摘要未提供分位網格、頻寬、核函數或推論重抽樣細節。",
+        "【穩健性檢驗】正式摘要未報告替代分位網格、頻寬、語言模型、GPR 指標、危機子樣本或 placebo 檢驗；公開導言僅說明會比較雙變量與多變量 QQR，因此不能把該比較寫成已通過的完整穩健性證據。",
+        "【主要結果】情緒—綠色股報酬關聯在聯合分布中高度異質；FinBERT 新聞情緒的關聯幅度明顯大於 PCA 市場情緒，且顯著區域更廣。GPR 是選擇性、狀態依賴的調節者，顯著效果集中在特定情緒與報酬分位，而不是跨全分布的一致放大器。",
+        "【作者提出的限制】可取得摘要未提供作者明示限制，需待合法全文核驗。",
+        "【其他限制】FinBERT 與 GDELT 指標都受到語料選擇、事件編碼與聚合規則影響；歐洲單一綠色股指數未必代表個別產業或其他地區。m-QQR 估計的是條件關聯與調節異質性，未以外生衝擊或工具變數識別 GPR 的因果效果。",
+        "【APA 7】Agarwal, S., & Padhi, P. (2026). Does geopolitical risk amplify sentiment effects in green equity markets? Evidence from multivariate quantile-on-quantile analysis. Journal of Behavioral and Experimental Finance, 52, Article 101264. https://doi.org/10.1016/j.jbef.2026.101264",
+        "【與美智研究的關聯】4/5。直接重疊綠色資產、尾部分位、外部風險狀態與資產報酬，可借鏡 FinBERT／GDELT 指標建構及『調節只在特定分位成立』的寫法。主要差異是本文使用 m-QQR 而非 QVAR、TVP-VAR-SV 或 BK，沒有估計系統 connectedness，也不以氣候政策不確定性為核心衝擊。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級",
+          "evidence": "正式文章頁與 DOI／OpenAlex 已核對；OpenAlex 標示 closed，未繞過付費牆。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【方法】m-QQR 納入 sentiment×GPR 交互作用",
+          "evidence": "正式摘要明示多變量 QQR、控制向量與地緣政治風險調節項。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資料】2014–2025 年共 2,645 筆日資料",
+          "evidence": "官方頁面列出完整起訖日與樣本量。",
+          "confidence": "high",
+          "source": "ScienceDirect",
+          "connections": []
+        },
+        {
+          "claim": "【情緒通道】新聞型情緒更強",
+          "evidence": "摘要報告其關聯幅度更大，且在聯合分布中的顯著區域更廣。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【GPR】不是全分布的一致放大器",
+          "evidence": "顯著調節集中在特定情緒—報酬狀態，而非所有分位。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【控制變數】納入市場、原油、匯率與 EUA",
+          "evidence": "官方公開方法節錄列出 STOXX Europe 600、Brent、EUR/USD 與 EUA。",
+          "confidence": "high",
+          "source": "ScienceDirect 公開節錄",
+          "connections": []
+        },
+        {
+          "claim": "【引用／撤稿】OpenAlex 0 引且未撤稿",
+          "evidence": "OpenAlex W7218948615 顯示 cited_by_count=0、is_retracted=false、is_paratext=false。",
+          "confidence": "high",
+          "source": "OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【限制】摘要不足以核對估計調參與完整穩健性",
+          "evidence": "分位網格、頻寬、重抽樣及替代指標細節未在摘要報告。",
+          "confidence": "high",
+          "source": "證據層級判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】外部風險調節應寫成狀態選擇性",
+          "evidence": "本文拒絕把 GPR 概括成全面放大器，適合美智研究在解讀 CPU 或氣候風險調節時採用。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-10-us-strategic-commodities-elasticnet-connectedness",
+      "title": "Decoupled signals: Real and financial connectedness across U.S. strategic commodity markets",
+      "search_date": "2026-12-10",
+      "authors": "Quoc Lap Nguyen",
+      "year": "2026",
+      "journal": "Resources Policy, 123, Article 106099",
+      "doi": "https://doi.org/10.1016/j.resourpol.2026.106099",
+      "citations": "Crossref 0；OpenAlex 0（W7206215109，2026-12-10）",
+      "openalex_id": "W7206215109",
+      "openalex_url": "https://openalex.org/W7206215109",
+      "fulltext_url": "https://doi.org/10.2139/ssrn.7397280",
+      "reading_level": "摘要層級",
+      "abstract": "本文把生產者物價、貿易值與聯邦支出等實體經濟序列，和農業軟商品、銅、能源、半導體及稀土相關金融報酬放入混合 connectedness 網絡，以 elastic-net VAR、一般化預測誤差變異數分解、殘差區塊 bootstrap 與 circular-shift null，檢驗實體—金融訊號是否脫鉤。農業與銅／能源網絡的跨類別外溢低於比例混合基準、但明顯高於獨立基準，屬部分脫鉤；銅／能源系統比農業系統更連結。淨外溢主要反映同時共動，只有銅網絡出現對實體序列的樣本外領先，且結果對時點敏感；稀土短樣本無可估動態，滾動 connectedness 亦無早期預警內容。",
+      "tags": [
+        "elastic-net VAR",
+        "generalized FEVD",
+        "residual block bootstrap",
+        "circular-shift null",
+        "critical minerals",
+        "real-financial connectedness"
+      ],
+      "topics": [
+        "原物料/商品",
+        "地緣政治/國防",
+        "能源市場",
+        "金融市場"
+      ],
+      "keywords": [
+        "rare earth equities",
+        "semiconductors",
+        "copper",
+        "energy",
+        "trade policy",
+        "export controls",
+        "decoupling"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 ScienceDirect 正式文章頁、Crossref 與 OpenAlex，並參照官方頁公開的章節節錄。OpenAlex 將 SSRN 版本標為 green OA，但本次未取得可完整核讀的合法 PDF，因此不宣稱全文精讀。",
+        "【研究問題與動機】金融市場是否能反映美國戰略商品實體供應鏈的變化？農業與銅／能源網絡中的實體與金融節點是完全獨立、部分脫鉤或充分混合？稀土／半導體金融工具能否提供 2023–2026 關鍵礦物衝突的可估動態與早期預警？",
+        "【研究變數】農業／軟商品與銅／能源網絡同時包含生產者物價指數、商品貿易值、聯邦支出、股票與商品報酬；第三個短網絡包含 Nasdaq 半導體、稀土股票與 ETF 等金融序列，沒有稀土生產者物價或貿易實體序列。摘要未列完整節點名稱。",
+        "【資料／市場／樣本】美國市場，Refinitiv Datastream 的日、週與月資料；農業與銅／能源兩個較長樣本的確切起訖日與有效樣本量未在摘要報告。半導體／稀土短網絡涵蓋 2023–2026 關鍵礦物事件期。",
+        "【模型與估計】以 elastic-net regularized VAR 處理高維度與短樣本，再用 Koop–Pesaran–Shin 一般化 FEVD 建構 Diebold–Yilmaz 總體、方向與淨 connectedness。實體—金融脫鉤定義為跨類別外溢低於全節點比例混合基準；以 circular-shift null、殘差 circular-block bootstrap、排序與樣本外預測檢查統計與經濟解釋。",
+        "【穩健性檢驗】公開內容報告區塊長度敏感度、偏誤修正與反向百分位區間、節點層級 circular-shift placebo、名目／實質與月中／月底時點版本、衝擊排序、樣本外領先以及滾動早期預警檢查。摘要未提供所有調參與完整數值。",
+        "【主要結果】農業及銅／能源系統的跨類別外溢為部分脫鉤：低於比例混合但高於獨立基準；銅／能源網絡比農業網絡更連結。淨外溢多由同時共動驅動，金融序列只有在銅網絡對實體序列表現樣本外領先且對時點敏感。稀土金融短網絡沒有可估動態，兩個長網絡的滾動 connectedness 也沒有早期預警內容。",
+        "【作者提出的限制】實體序列是名目月值或物價指數，貿易值、PPI 與月底金融報酬的時間戳不一致；稀土網絡缺少實體生產／貿易節點且樣本太短；淨外溢主要為同時共動，不能直接解讀為因果傳遞。",
+        "【其他限制】三個網絡的頻率與節點組成不同，總 connectedness 不宜直接視為同質比較；elastic-net 正則化與樣本短度可能壓縮或重排邊權。只有美國與 Refinitiv 節點，未涵蓋中國供應鏈實體資料，對全球稀土地緣政治的外推有限。",
+        "【APA 7】Nguyen, Q. L. (2026). Decoupled signals: Real and financial connectedness across U.S. strategic commodity markets. Resources Policy, 123, Article 106099. https://doi.org/10.1016/j.resourpol.2026.106099",
+        "【與美智研究的關聯】3/5。重疊 FEVD connectedness、能源／商品節點、稀土與地緣政治外部衝擊，可借鏡把實體與金融資料放入同一網絡、用 null 與 bootstrap 對 connectedness 做推論，以及避免把淨傳送者寫成因果來源。主要差異是本文沒有 QVAR、BK、TVP-VAR-SV 或氣候風險，稀土網絡也未能估出動態。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級與官方公開節錄",
+          "evidence": "正式 DOI、出版商頁與 OpenAlex 已核對；雖有 green OA SSRN 記錄，本次未取得完整 PDF。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【方法】elastic-net VAR 加一般化 FEVD",
+          "evidence": "研究以正則化 VAR 處理高維短樣本，再建構次序不變的 connectedness。",
+          "confidence": "high",
+          "source": "正式摘要與官方公開方法節錄",
+          "connections": []
+        },
+        {
+          "claim": "【脫鉤】實體與金融訊號是部分而非完全脫鉤",
+          "evidence": "跨類別外溢低於比例混合基準、但遠高於 circular-shift 獨立基準。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【系統差異】銅／能源網絡更連結",
+          "evidence": "摘要明示銅網絡 connectedness 高於農業網絡，部分源於節點組成。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【預測】只有銅網絡出現有限領先",
+          "evidence": "金融序列對實體序列的樣本外領先只在銅網絡成立，且對時點設定敏感。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【稀土】短網絡無可估動態",
+          "evidence": "稀土／半導體網絡只有金融節點且樣本太短，作者明示 no estimable dynamics。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】淨外溢主要為同時共動",
+          "evidence": "作者明確否定把 net spillover 直接解讀為 causal transmission。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【引用／撤稿】OpenAlex 0 引且未撤稿",
+          "evidence": "OpenAlex W7206215109 顯示 cited_by_count=0、is_retracted=false，並連到 SSRN green OA 版本。",
+          "confidence": "high",
+          "source": "OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】connectedness 應搭配 null 與不確定性區間",
+          "evidence": "circular-shift null、區塊 bootstrap 與時點敏感度能防止把估計噪音或同時共動誤寫成傳遞。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-09-biodiversity-shipping-tvp-qvar-frequency",
       "title": "From Nature to Freight: Quantile and Time-Frequency Evidence on Biodiversity-Shipping Market Linkages",
