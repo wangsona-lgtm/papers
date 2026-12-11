@@ -1,6 +1,6 @@
 {
-  "total": 333,
-  "updated": "2026-12-10 20:15:12",
+  "total": 338,
+  "updated": "2026-12-11 20:10:30",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,588 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-11-cpu-energy-r2-connectedness",
+      "title": "Shifting Currents: Unraveling the Dynamic Dance Between Climate Policy Uncertainty and Energy Market Volatility",
+      "search_date": "2026-12-11",
+      "authors": "A. Bouteska; Le Thanh Ha; Jihène Ghouli; Naif Alsagr",
+      "year": "2026",
+      "journal": "Business Strategy and the Environment, 35(8), 11846–11872",
+      "doi": "https://doi.org/10.1002/bse.70735",
+      "citations": "Crossref 2；OpenAlex 尚未解析（2026-12-11）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://onlinelibrary.wiley.com/doi/10.1002/bse.70735",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2017 年 1 月至 2023 年 12 月的月資料，運用 R² 分解連結法分析氣候政策不確定性與潔淨能源、太陽能、原油及天然氣市場之即期與落後雙向傳遞。結果顯示，2018 年第 3 季至 2020 年末，潔淨與太陽能市場較常主導氣候不確定性；自 2022 年第 4 季起，方向轉為氣候不確定性主導潔淨／太陽能。氣候不確定性在 2019 與 2021 年對原油較具主導性，2022 年後半反轉；其對天然氣的主導延續至 2023 年第 1 季，之後亦反轉。這些方向是模型化連結與預測資訊流，不構成結構因果。",
+      "tags": [
+        "R-squared decomposed connectedness",
+        "climate policy uncertainty",
+        "clean energy",
+        "solar energy",
+        "crude oil",
+        "natural gas"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "能源市場",
+        "金融市場"
+      ],
+      "keywords": [
+        "climate policy uncertainty",
+        "renewable energy volatility",
+        "energy transition",
+        "model-free connectedness",
+        "direction reversal",
+        "monthly data"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Wiley 正式文章頁與 Crossref 書目。公開頁只提供摘要及參考文獻，未取得可完整核驗的方法、資料與附錄正文，因此不把頁面上的『Read the full text』標示當成已完成全文精讀。",
+        "【研究問題與動機】氣候政策不確定性與潔淨／傳統能源市場的風險連結是否具有雙向、時變與落後結構？市場究竟在何時塑造政策不確定性，何時又由政策不確定性主導，對能源轉型與資產配置有何含意？",
+        "【研究變數】核心變數為氣候政策不確定性指標，以及潔淨能源、太陽能、原油與天然氣市場的月度波動／變動。可取得摘要未報告各市場代理指標的精確代碼、轉換方式或不確定性指標版本。",
+        "【資料／市場／樣本】全球能源市場，月資料，2017 年 1 月至 2023 年 12 月，推算 84 個月份；公開摘要未報告資料庫、缺值處理與有效樣本量，故這些欄位保守標示為未報告。",
+        "【模型與估計】採 R² decomposed linkage／connectedness 方法，同時刻畫即期與落後的方向性連結，辨識 CPU 與各能源市場在不同時段的淨主導角色。公開摘要未提供落後期、窗口設定、正規化或推論程序。",
+        "【穩健性檢驗】可取得摘要未報告替代 CPU 指標、替代能源代理、窗口／落後期敏感度、危機子樣本或統計顯著性檢驗，因此不能把動態方向圖直接寫成已通過完整穩健性驗證。",
+        "【主要結果】潔淨與太陽能市場於 2018Q3–2020 年末較常主導 CPU；自 2022Q4 起，CPU 轉為主導潔淨／太陽能。CPU 對原油在 2019 與 2021 年較具主導性，2022 年後半反轉；對天然氣的主導延續至 2023Q1，2023Q2 起方向逆轉。",
+        "【作者提出的限制】可取得摘要未列作者明示限制；全文仍需核對指標建構、估計設定與限制段落。",
+        "【其他限制】月資料可能平滑危機期的日內或短期反應；R² 分解的方向性不等於外生 CPU 衝擊的因果效果；摘要未提供信賴區間，時段式角色反轉亦可能受窗口與指標選擇影響。",
+        "【APA 7】Bouteska, A., Ha, L. T., Ghouli, J., & Alsagr, N. (2026). Shifting currents: Unraveling the dynamic dance between climate policy uncertainty and energy market volatility. Business Strategy and the Environment, 35(8), 11846–11872. https://doi.org/10.1002/bse.70735",
+        "【與美智研究的關聯】5/5。主題直接重疊 CPU×潔淨／傳統能源、動態連結與期限／落後傳遞，可用來界定『政策不確定性何時是傳送者、何時是接收者』並與 TVP-VAR-SV、BK、QVAR 結果交叉驗證。主要差異是本文使用月資料與 R² 分解連結，不含分位數尾部、BK 頻域或結構性 CPU 識別。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要核驗",
+          "evidence": "書目、期間、方法與主要方向反轉均由 Wiley 正式摘要及 Crossref 核對；沒有把受限正文冒充全文精讀。",
+          "confidence": "high",
+          "source": "Wiley／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【方法】R² 分解刻畫即期與落後連結",
+          "evidence": "摘要明示使用 R² decomposed linkage method 分析 CPU 與能源市場的 reciprocal relationship。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【潔淨能源】主導方向會反轉",
+          "evidence": "潔淨與太陽能於 2018Q3–2020 年末較常主導 CPU，但自 2022Q4 起 CPU 轉為主導。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【化石能源】CPU 的主導不是固定狀態",
+          "evidence": "CPU 對原油與天然氣的主導均在樣本後段出現反轉。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】方向性連結不等於外生政策衝擊",
+          "evidence": "研究提供模型化資訊傳遞方向，摘要未呈現結構工具變數或外生事件識別。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【未知項】估計與推論細節待全文核驗",
+          "evidence": "公開摘要未報告窗口、落後期、信賴區間與替代指標檢驗。",
+          "confidence": "high",
+          "source": "公開資訊缺口",
+          "connections": []
+        },
+        {
+          "claim": "【索引】Crossref 2 次引用，OpenAlex 未解析",
+          "evidence": "2026-12-11 精確 DOI 核驗；未以零值替代缺失 OpenAlex 紀錄。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】接收者與傳送者角色應允許時變",
+          "evidence": "同一 CPU—能源配對在不同時段呈現方向反轉，支持動態而非全樣本固定角色的設計。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        },
+        {
+          "claim": "【主要限制】沒有分位數與頻域分解",
+          "evidence": "本文可補充平均動態方向，但無法回答尾部狀態與 BK 投資期限問題。",
+          "confidence": "high",
+          "source": "與美智研究比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-11-energy-china-sectors-tvp-var",
+      "title": "Dissecting the crisis-driven risk spillover nexus between global energy commodities and Chinese sectoral equities: a TVP-VAR approach across pandemic and geopolitical regimes",
+      "search_date": "2026-12-11",
+      "authors": "Muhammad Munir; Ke Peng; Yiqi Wang; Mariem Mejri",
+      "year": "2026",
+      "journal": "Finance Research Open, 2(4), Article 100194",
+      "doi": "https://doi.org/10.1016/j.finr.2026.100194",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-11）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S3050700626001040",
+      "reading_level": "摘要層級",
+      "abstract": "本文使用 2015 年 1 月至 2024 年 10 月日資料，以 TVP-VAR connectedness 分析 11 項 S&P GSCI 能源與貴金屬子指數，以及中國能源與金融產業股指數的動態報酬外溢。能源綜合、石油與原油指數持續是淨傳送者，貴金屬及中國能源、金融產業指數多為淨接收者；TCI 與淨成對方向連結在 COVID-19 與俄烏戰爭等系統事件期間明顯升高。結果顯示危機期的金融傳染具有時變與方向不對稱，但不識別危機事件或地緣政治風險的結構因果效果。",
+      "tags": [
+        "TVP-VAR",
+        "dynamic connectedness",
+        "energy commodities",
+        "Chinese sectoral equities",
+        "geopolitical regimes",
+        "pairwise connectedness"
+      ],
+      "topics": [
+        "能源市場",
+        "原物料/商品",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "S&P GSCI",
+        "crude oil",
+        "precious metals",
+        "Wind energy index",
+        "COVID-19",
+        "Russia-Ukraine war"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；正式期刊書目、作者與 DOI 由 Crossref 核對，研究設計與結果依同題 SSRN 公開摘要及正式文章頁。雖 Crossref 記錄含 CC BY 4.0 授權，本文未完整讀取出版商全文，故仍保守標示摘要層級。",
+        "【研究問題與動機】全球能源／貴金屬商品與中國能源、金融類股之間的報酬風險如何動態傳遞？COVID-19 與俄烏戰爭等危機是否改變主要衝擊傳送者、接收者與成對傳遞路徑？",
+        "【研究變數】11 項 S&P GSCI 子指數涵蓋全球能源與貴金屬市場；中國端為 Wind 能源產業與金融產業指數。公開摘要特別辨識能源綜合 GEN、石油 GPT、原油 GCO、貴金屬 GPM，以及 CENG、CFIN 的角色。",
+        "【資料／市場／樣本】全球商品與中國產業股票市場，日資料，2015 年 1 月至 2024 年 10 月；商品資料來自 S&P GSCI，類股資料來自 Wind。公開摘要未報告精確起訖交易日、有效觀測數與缺值／時區對齊方式。",
+        "【模型與估計】以 TVP-VAR 配合廣義預測誤差變異分解建構總連結 TCI、方向性 TO／FROM／NET、淨成對方向 NPDC、成對連結 PCI 與網絡圖，追蹤危機前後的動態外溢結構。",
+        "【穩健性檢驗】摘要以 TCI、NPDC、PCI 與網絡圖的多種連結指標交叉描述，並比較疫情與地緣政治危機時段；未公開報告替代落後期、先驗、預測期、估計窗口或正式事件研究檢驗，故不把危機對照當成完整因果穩健性。",
+        "【主要結果】S&P GSCI Energy、Petroleum 與 Crude Oil 指數是較一致的淨傳送者；Precious Metals、Wind Energy Industry 與 Financial Industry 指數多為淨接收者。TCI 與 NPDC 在 COVID-19、俄烏戰爭等危機期間尖升，顯示傳染強度與路徑具有時間敏感性。",
+        "【作者提出的限制】可取得摘要未列作者明示限制；全文仍需核對模型設定、危機切點與限制段落。",
+        "【其他限制】只有兩個中國產業股指數，難以代表完整中國市場；商品與類股交易時區、假日與流動性差異可能影響日資料連結；危機同期的角色變化不等於危機造成的外生效果。",
+        "【APA 7】Munir, M., Peng, K., Wang, Y., & Mejri, M. (2026). Dissecting the crisis-driven risk spillover nexus between global energy commodities and Chinese sectoral equities: A TVP-VAR approach across pandemic and geopolitical regimes. Finance Research Open, 2(4), Article 100194. https://doi.org/10.1016/j.finr.2026.100194",
+        "【與美智研究的關聯】4/5。重疊 TVP-VAR、動態 GFEVD、能源市場與地緣政治危機，可借鏡危機期 TCI／NPDC／網絡呈現與商品—產業股跨市場設計。主要差異是沒有 CPU、QVAR、尾部分位或 BK 頻域分解，也不含綠色資產。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式書目加同題公開摘要",
+          "evidence": "Crossref 核對正式版本；設計與結果依 SSRN 同題摘要，未把未讀全文當成精讀。",
+          "confidence": "high",
+          "source": "Crossref／SSRN",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-VAR 追蹤危機期動態連結",
+          "evidence": "研究報告 TCI、方向性與成對連結以及網絡圖。",
+          "confidence": "high",
+          "source": "公開摘要",
+          "connections": []
+        },
+        {
+          "claim": "【能源】能源綜合、石油與原油是主要淨傳送者",
+          "evidence": "GEN、GPT、GCO 在摘要中被列為持續淨傳送來源。",
+          "confidence": "high",
+          "source": "公開摘要",
+          "connections": []
+        },
+        {
+          "claim": "【中國類股】能源與金融類股多為接收者",
+          "evidence": "CENG 與 CFIN 與貴金屬 GPM 多呈淨接收角色。",
+          "confidence": "high",
+          "source": "公開摘要",
+          "connections": []
+        },
+        {
+          "claim": "【危機】連結強度在疫情與戰爭期升高",
+          "evidence": "TCI 與 NPDC 於 COVID-19 與俄烏戰爭時段明顯增強。",
+          "confidence": "high",
+          "source": "公開摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】事件同期變化不等於危機因果效果",
+          "evidence": "摘要未呈現外生事件識別或反事實設計。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【索引】Crossref 0 引用，OpenAlex 尚未解析",
+          "evidence": "2026-12-11 精確 DOI 查詢；未將索引缺失填成零。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【限制】尾部與投資期限異質性未被回答",
+          "evidence": "TVP-VAR 動態平均連結不等同 QVAR 尾部或 BK 頻段分解。",
+          "confidence": "high",
+          "source": "跨方法比較",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】可擴充為 CPU×能源商品×中國綠色類股",
+          "evidence": "其跨商品—產業股網絡可直接移植到政策不確定性與綠色資產系統。",
+          "confidence": "mid",
+          "source": "跨文獻推論",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-11-us-china-tensions-tvp-var",
+      "title": "U.S.-China tensions and systemic risk transmission across asset classes: New evidence from a TVP-VAR connectedness framework",
+      "search_date": "2026-12-11",
+      "authors": "David Y. Aharon; Martin M. Bojaj; Arie Jacobi",
+      "year": "2027",
+      "journal": "Emerging Markets Review, 76, Article 101580",
+      "doi": "https://doi.org/10.1016/j.ememar.2026.101580",
+      "citations": "Crossref 0；OpenAlex 0（W7222814074，2026-12-11）",
+      "openalex_id": "W7222814074",
+      "openalex_url": "https://openalex.org/W7222814074",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/abs/pii/S1566014126001445",
+      "reading_level": "摘要層級",
+      "abstract": "本文將新建構的美中緊張指數（UCT）與 S&P 500、CSI 300、黃金、原油、USD/CNY 及 VIX 納入 TVP-VAR connectedness，分析 1993 年以來跨資產系統風險傳遞。全球化／貿易戰前，UCT、USD/CNY、黃金及美股較常傳送衝擊；貿易戰與 COVID-19 時期，中國股市與黃金成為主要傳送者，UCT 則由衝擊來源轉為較被動的壓力反映者。結果支持角色隨制度階段改變，但 UCT 的影響整體溫和且具時間依賴，不能解讀為美中緊張必然造成跨資產風險。",
+      "tags": [
+        "TVP-VAR",
+        "dynamic connectedness",
+        "U.S.-China tension index",
+        "systemic risk",
+        "cross-asset markets",
+        "bilateral tension"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "金融市場",
+        "原物料/商品",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "UCT index",
+        "S&P 500",
+        "CSI 300",
+        "USD/CNY",
+        "gold",
+        "oil",
+        "VIX"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 ScienceDirect 正式摘要、Crossref、OpenAlex 與 Technion 研究資料頁。OpenAlex 顯示未撤稿且非開放取用，未繞過付費牆。",
+        "【研究問題與動機】新建構的美中雙邊緊張指數在跨資產系統風險網絡中究竟是衝擊來源、接收者，還是金融壓力的反映？其角色是否在貿易戰與 COVID-19 後發生結構轉換？",
+        "【研究變數】美中緊張指數 UCT；S&P 500、CSI 300；黃金、原油；USD/CNY 匯率與 VIX。變數共同代表美中股市、商品、匯率與全球風險情緒。",
+        "【資料／市場／樣本】美國、中國與全球商品市場，樣本自 1993 年開始；正式摘要未報告精確終止日、資料頻率、觀測數與各序列來源，因此保守填為未報告。",
+        "【模型與估計】使用 TVP-VAR connectedness 建構時變總體、方向性與成對系統風險傳遞，並比較貿易戰前全球化階段與貿易戰／COVID-19 階段。",
+        "【穩健性檢驗】摘要明示使用不同不確定性衡量、替代樣本切點、burn-in 診斷與 UCT 替代轉換；公開摘要未提供各規格數值，故只能確認檢驗類型，不能延伸未報告的顯著性。",
+        "【主要結果】貿易戰前，UCT、USD/CNY、黃金與美股較常傳送系統風險，中國股市、原油與 VIX 多吸收衝擊。貿易戰及 COVID-19 階段，中國股市與黃金成為主導傳送者，UCT 由衝擊來源轉為較被動且影響溫和的壓力反映者。",
+        "【作者提出的限制】可取得摘要未列作者明示限制；全文仍需核對 UCT 建構、資料頻率與限制段落。",
+        "【其他限制】新指數的字典、媒體來源與標準化方式可能影響 UCT；用制度階段切樣本仍無法排除同期貨幣政策、疫情與商品供需衝擊；connectedness 角色不是結構因果。",
+        "【APA 7】Aharon, D. Y., Bojaj, M. M., & Jacobi, A. (2027). U.S.-China tensions and systemic risk transmission across asset classes: New evidence from a TVP-VAR connectedness framework. Emerging Markets Review, 76, Article 101580. https://doi.org/10.1016/j.ememar.2026.101580",
+        "【與美智研究的關聯】4/5。重疊 TVP-VAR、政策／地緣政治不確定性與跨資產風險網絡，可借鏡新指數建構後的角色反轉、替代切點與 burn-in 診斷。主要差異是本文沒有氣候政策、綠色資產、QVAR 尾部或 BK 頻域。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要與機構頁交叉核驗",
+          "evidence": "ScienceDirect、Crossref、OpenAlex 與 Technion 書目及摘要一致。",
+          "confidence": "high",
+          "source": "ScienceDirect／Crossref／OpenAlex／Technion",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-VAR 允許系統角色隨時間改變",
+          "evidence": "同一 UCT 指數在兩個制度階段由傳送者轉為較被動接收／反映者。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【全球化階段】UCT 與匯率、黃金、美股傳送較多風險",
+          "evidence": "貿易戰前這四者被摘要列為主要風險傳送者。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【貿易戰後】中國股市與黃金成為主導傳送者",
+          "evidence": "角色轉換集中於貿易戰與 COVID-19 階段。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【UCT】更像壓力反映者而非持續外生來源",
+          "evidence": "摘要明示其後期影響溫和且多為被動角色。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】替代不確定性、切點與 burn-in 均有檢查",
+          "evidence": "正式摘要列出四類穩健性程序，但未公開數值。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【索引】OpenAlex W7222814074，0 引用且未撤稿",
+          "evidence": "2026-12-11 OpenAlex 與 Crossref 精確 DOI 核驗。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【因果邊界】制度階段比較不是外生衝擊識別",
+          "evidence": "模型追蹤預測誤差變異傳遞，無法排除同時期疫情、政策與供需變化。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】CPU 指數亦應檢查傳送者角色是否反轉",
+          "evidence": "UCT 案例顯示不確定性指數可能由來源轉成接收者，適合設計狀態與時段檢驗。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-11-green-crypto-ai-tvp-var-deep",
+      "title": "Advanced computational modeling of complex financial networks: Forecasting dynamic risk spillovers integrating TVP-VAR and deep neural networks",
+      "search_date": "2026-12-11",
+      "authors": "Yi-Ta Lee; Kuo-Shing Chen; Chien-Chiang Lee",
+      "year": "2027",
+      "journal": "Electronic Research Archive, 35(1), 994–1038",
+      "doi": "https://doi.org/10.3934/era.2027033",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-11）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.aimspress.com/aimspress-data/era/2027/1/PDF/era-35-01-033.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2020 年 10 月 25 日至 2024 年 9 月 14 日的 1,421 筆日報酬，分析五種綠色加密貨幣與五種 AI 代幣的報酬及波動外溢。研究先以三階 TVP-VAR 與時頻 GFEVD 建構動態連結，再用 RNN、LSTM、GRU 預測連結軌跡，並以穩定性約束的 ANN-TVAR 作端到端基準。綠色加密貨幣整體較常向 AI 代幣傳送衝擊，2022 年後 ETH、SOL、ADA、ALGO 的短期外溢尤其突出；GRU 對方向性報酬外溢較優，標準 RNN 對總波動外溢與快速波動尖峰較優，顯示預測優勢依目標而異。",
+      "tags": [
+        "TVP-VAR",
+        "frequency connectedness",
+        "GFEVD",
+        "RNN",
+        "LSTM",
+        "GRU",
+        "ANN-TVAR"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "AI/科技",
+        "潔淨能源",
+        "方法論",
+        "金融市場"
+      ],
+      "keywords": [
+        "green cryptocurrency",
+        "AI tokens",
+        "deep neural networks",
+        "spillover forecasting",
+        "model confidence set",
+        "walk-forward validation"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已核對 AIMS Press 正式文章頁、Crossref、CC BY 4.0 授權及 45 頁正式 PDF，並視覺檢查首頁、資料頁、模型信賴集合表與限制頁。OpenAlex 於 2026-12-11 尚未解析 DOI。",
+        "【研究問題與動機】綠色加密貨幣與 AI 代幣之間的報酬／波動風險網絡如何隨時間與投資期限演變？以 TVP-VAR 萃取的連結狀態能否由 RNN、LSTM、GRU 或端到端 ANN-TVAR 準確預測？",
+        "【研究變數】綠色加密貨幣為 ETH、SOL、XRP、ADA、ALGO；AI 代幣為 NEAR、FET、RNDR、INJ、AKT。使用日收盤價計算對數報酬，並建構報酬與波動 TCI、TO、FROM、NET、NPDC 及其短／長期頻段。",
+        "【資料／市場／樣本】全球 24/7 加密市場，CoinMarketCap 日資料，2020-10-25 至 2024-09-14；每個序列 1,421 筆，10 項資產合計 14,210 個 asset-day 觀測。",
+        "【模型與估計】基準為 p=3（全域 AIC 最小）的 TVP-VAR、Pesaran–Shin GFEVD 與時頻分解；短期定義為 1–5 日，長期為 5 日以上。第二階段以 RNN、LSTM、GRU 預測連結；另建構 Cholesky 正定、伴隨矩陣穩定性約束的 ANN-TVAR(p) 端到端基準。",
+        "【穩健性檢驗】採 60% 訓練、20% 驗證與 200 日測試的時間序列區塊；最佳模型再於前 80% 重估；30 組隨機種子；使用 RMSE／MSE／MAE、Diebold–Mariano 與 2,000 次 block bootstrap 的 90% Model Confidence Set；另做 walk-forward 無洩漏核驗及端到端 hybrid benchmark。",
+        "【主要結果】綠色加密貨幣整體是 AI 代幣的淨衝擊傳送者，ETH、SOL、ADA、ALGO 在 2022 年後特別突出，且短期外溢主導。GRU 對多數方向性報酬外溢的 RMSE 最低；RNN 對總波動 TCI 與多項淨波動目標較強；LSTM 在表 6 的 90% MCS 中普遍被排除，顯示沒有單一架構全面最優。",
+        "【作者提出的限制】作者提出未來需擴充至更高頻日內 connectedness、傳統綠債與 AI 股票的跨市場連結，以及 regime-switching tail-risk contagion，反映目前樣本頻率、資產範圍與尾部制度切換仍有限。",
+        "【其他限制】『綠色』分類依代幣能源效率而非可稽核全生命週期碳足跡；四年樣本含強烈加密市場制度變遷；深度模型預測的是第一階段估計量，未完整傳遞 connectedness 估計誤差；沒有 QVAR 尾部狀態。",
+        "【APA 7】Lee, Y.-T., Chen, K.-S., & Lee, C.-C. (2027). Advanced computational modeling of complex financial networks: Forecasting dynamic risk spillovers integrating TVP-VAR and deep neural networks. Electronic Research Archive, 35(1), 994–1038. https://doi.org/10.3934/era.2027033",
+        "【與美智研究的關聯】4/5。重疊 TVP-VAR、時頻 GFEVD、綠色資產與動態網絡，特別可借鏡以區塊驗證、DM／MCS 比較外溢預測模型，以及穩定性約束的端到端連結預測。主要差異是資產為加密／AI 代幣，沒有 CPU、QVAR 或 BK 的氣候政策尾部問題。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】CC BY 正式全文精讀",
+          "evidence": "正式 45 頁 PDF 與文章頁均已核驗，並檢查資料、結果、表 6 與限制頁。",
+          "confidence": "high",
+          "source": "AIMS Press／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【資料】10 項資產、1,421 筆日報酬",
+          "evidence": "2020-10-25 至 2024-09-14，CoinMarketCap，合計 14,210 asset-day。",
+          "confidence": "high",
+          "source": "全文 Section 4.1",
+          "connections": []
+        },
+        {
+          "claim": "【方法】p=3 TVP-VAR 加時頻 GFEVD",
+          "evidence": "p=3 由全域 AIC 選取；頻段切為 1–5 日與 5 日以上。",
+          "confidence": "high",
+          "source": "全文 Sections 3–4",
+          "connections": []
+        },
+        {
+          "claim": "【網絡】綠色加密貨幣多向 AI 代幣傳送衝擊",
+          "evidence": "ETH、SOL、ADA、ALGO 於 2022 年後的淨傳送角色及短期外溢最突出。",
+          "confidence": "high",
+          "source": "全文 Figures 2–6",
+          "connections": []
+        },
+        {
+          "claim": "【預測】GRU 較適合方向性報酬外溢",
+          "evidence": "GRU 在多數資產的淨報酬外溢 RMSE 排名第一。",
+          "confidence": "high",
+          "source": "全文 Tables 5–6",
+          "connections": []
+        },
+        {
+          "claim": "【預測】RNN 較能追蹤快速波動外溢",
+          "evidence": "RNN 對總波動 TCI 與多個淨波動目標表現較佳。",
+          "confidence": "high",
+          "source": "全文 Tables 5–6",
+          "connections": []
+        },
+        {
+          "claim": "【推論】模型比較納入 DM 與 MCS",
+          "evidence": "30 種子、2,000 次 block bootstrap，90% MCS 排除多數 LSTM 規格。",
+          "confidence": "high",
+          "source": "全文 Table 6",
+          "connections": []
+        },
+        {
+          "claim": "【限制】仍未處理尾部分位與跨市場綠色資產",
+          "evidence": "作者建議擴充 intraday、綠債／AI 股與 regime-switching tail risk。",
+          "confidence": "high",
+          "source": "全文 Section 6",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】外溢預測需用時間區塊而非隨機切分",
+          "evidence": "60/20/200 日時間分割與 walk-forward 核驗可避免資訊洩漏，適合連結指標預測。",
+          "confidence": "high",
+          "source": "全文方法比較",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-11-crypto-digital-gold-wavelet-tvp-var",
+      "title": "Time frequency connectedness between cryptocurrencies, digital gold and global stock markets: evidence from TVP-VAR and wavelet analysis",
+      "search_date": "2026-12-11",
+      "authors": "Nadia Belkhir; Aamir Aijaz Syed",
+      "year": "2026",
+      "journal": "Quality & Quantity, 60(5), 15387–15418",
+      "doi": "https://doi.org/10.1007/s11135-026-02785-z",
+      "citations": "Crossref 2；OpenAlex 2（W7155099370，2026-12-11）",
+      "openalex_id": "W7155099370",
+      "openalex_url": "https://openalex.org/W7155099370",
+      "fulltext_url": "https://link.springer.com/article/10.1007/s11135-026-02785-z",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 TVP-VAR 與小波分析檢視加密貨幣、數位黃金及全球股市的動態時頻連結。市場連結隨時間大幅變動，並在全球不確定性與金融壓力升高時增強；加密貨幣的衝擊主要集中在短期，與全球股市的長期連結相對較弱。數位黃金在危機期與股票的外溢較有限且較不持久，較接近安全避風港；小波結果亦顯示互動以高頻為主。摘要未提供樣本起訖、資產清單與正式避險檢驗，因此不能把『較像安全避風港』寫成對所有危機與市場成立的定論。",
+      "tags": [
+        "TVP-VAR",
+        "wavelet analysis",
+        "time-frequency connectedness",
+        "cryptocurrency",
+        "digital gold",
+        "global stock markets"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "金融市場",
+        "方法論"
+      ],
+      "keywords": [
+        "systemic risk",
+        "safe haven",
+        "short-term spillover",
+        "global uncertainty",
+        "high-frequency interaction",
+        "portfolio diversification"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Springer／RePEc 書目與摘要、Crossref、OpenAlex。OpenAlex 顯示未撤稿且非開放取用，未繞過付費牆。",
+        "【研究問題與動機】加密貨幣、數位黃金與全球股市的風險連結如何同時隨時間與投資期限改變？數位黃金是否較一般加密貨幣具危機避險特性？",
+        "【研究變數】加密貨幣、digital gold 與全球股票市場報酬／風險連結；公開摘要未列完整資產名稱、股市國家、數位黃金定義與資料轉換。",
+        "【資料／市場／樣本】全球加密與股票市場；公開摘要未報告樣本起訖、頻率、資料來源及觀測數，故均填未報告。",
+        "【模型與估計】使用 TVP-VAR connectedness 追蹤動態總體與方向性外溢，並以 wavelet analysis 區分短期高頻與較長期依賴。公開摘要未說明預測期、頻段切點、落後期或先驗設定。",
+        "【穩健性檢驗】TVP-VAR 與小波結果在方向上互相補充，但摘要未報告替代樣本、替代加密分類、不同頻段／先驗或正式安全避風港迴歸，因此只能視為跨方法佐證。",
+        "【主要結果】連結在高不確定性與金融壓力期增強；加密貨幣主要傳遞短期衝擊，與全球股市的長期連結較弱；數位黃金在危機期與股市的外溢較有限、持續性較低，呈現較接近安全避風港的模式；小波互動以高頻為主。",
+        "【作者提出的限制】可取得摘要未列作者明示限制；需合法全文才能核對限制段落。",
+        "【其他限制】數位黃金分類可能混合黃金支持代幣與行銷標籤；缺少資產清單與樣本期會限制可重現性；『安全避風港』應以正式條件相關或尾部檢驗確認，不能只依較低 connectedness 推定。",
+        "【APA 7】Belkhir, N., & Syed, A. A. (2026). Time frequency connectedness between cryptocurrencies, digital gold and global stock markets: Evidence from TVP-VAR and wavelet analysis. Quality & Quantity, 60(5), 15387–15418. https://doi.org/10.1007/s11135-026-02785-z",
+        "【與美智研究的關聯】3/5。重疊 TVP-VAR、時頻外溢與危機期角色，可借鏡用小波對照 connectedness 的期限證據及對安全避風港敘述保持保守。主要差異是研究加密與全球股市，沒有 CPU、綠色金融、QVAR 或 BK。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要與索引交叉核驗",
+          "evidence": "Springer／RePEc 摘要、Crossref 與 OpenAlex 書目一致；未取得合法全文。",
+          "confidence": "high",
+          "source": "Springer／RePEc／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【方法】TVP-VAR 與小波共同處理時頻異質性",
+          "evidence": "前者追蹤動態網絡，後者分辨高頻與長期互動。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【狀態】不確定性升高時連結增強",
+          "evidence": "全球不確定性與金融壓力期的 connectedness 明顯上升。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】加密衝擊集中在短期",
+          "evidence": "摘要報告高頻互動主導，與股市的長期連結較弱。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【數位黃金】呈現較低且較短暫的股市外溢",
+          "evidence": "危機期特徵較接近安全避風港，但摘要不足以證明普遍避險。",
+          "confidence": "mid",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【限制】安全避風港需要正式條件檢驗",
+          "evidence": "較低 connectedness 本身不能替代尾部相關或避險迴歸。",
+          "confidence": "high",
+          "source": "方法邊界判讀",
+          "connections": []
+        },
+        {
+          "claim": "【未知項】樣本與資產清單未公開於摘要",
+          "evidence": "起訖、頻率、數位黃金定義與全球股市組成都待全文核驗。",
+          "confidence": "high",
+          "source": "公開資訊缺口",
+          "connections": []
+        },
+        {
+          "claim": "【索引】Crossref 與 OpenAlex 均為 2 次引用",
+          "evidence": "OpenAlex W7155099370，2026-12-11 顯示未撤稿。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【研究借鏡】時頻結果應與避險檢驗分開報告",
+          "evidence": "期限上的弱連結是分散化線索，不應直接提升為安全避風港定論。",
+          "confidence": "high",
+          "source": "跨文獻比較",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-10-turkiye-epu-qqr-wavelet",
       "title": "Financial market responses to economic policy uncertainty in Türkiye: Quantile-based and time-frequency evidence",
