@@ -1,6 +1,6 @@
 {
-  "total": 338,
-  "updated": "2026-12-11 20:10:30",
+  "total": 341,
+  "updated": "2026-12-13 20:04:11",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,356 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-13-hormuz-commodity-bk",
+      "title": "When the Strait Stops: The 2026 Hormuz Crisis and the Frequency Analysis of Commodity Market Connectedness",
+      "search_date": "2026-12-13",
+      "authors": "Mucahit Kochan; Cigdem Gonul Kochan",
+      "year": "2026",
+      "journal": "The Quarterly Review of Economics and Finance, 110, Article 102248",
+      "doi": "https://doi.org/10.1016/j.qref.2026.102248",
+      "citations": "Crossref 0；OpenAlex 0（W7221070608；2026-12-13）",
+      "openalex_id": "W7221070608",
+      "openalex_url": "https://openalex.org/W7221070608",
+      "fulltext_url": "https://doi.org/10.2139/ssrn.6516493",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2020 年 1 月至 2026 年 6 月的 Brent 原油、TTF 天然氣、玉米、小麥與黃豆日報酬，運用 Diebold–Yilmaz 連結指標與 Baruník–Křehlík 頻域分解，比較 2026 年荷莫茲海峽危機、俄烏戰爭與 COVID-19 的等長 66 日窗口。荷莫茲窗口的總連結度為 47.12%，與俄烏戰爭的 51.02% 接近、且高於 COVID-19 的 27.92%；但三組區間估計重疊，不宜將點估計解讀為明確排序。危機前 20 個交易日由能源市場傳遞，之後玉米成為最大淨傳送者；全窗口中 Brent 與 TTF 為淨接收者，三種穀物均為淨傳送者，玉米的淨溢出 +2.69 是三個窗口中唯一 95% bootstrap 信賴區間不含零者。這些結果與肥料投入通道一致，但不是該通道的直接因果證據。",
+      "tags": [
+        "Barunik-Krehlik frequency connectedness",
+        "Diebold-Yilmaz",
+        "Strait of Hormuz",
+        "commodity spillovers",
+        "energy-food nexus",
+        "block bootstrap"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "能源市場",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "Hormuz crisis",
+        "Brent crude oil",
+        "TTF natural gas",
+        "corn",
+        "wheat",
+        "soybeans",
+        "frequency-domain connectedness"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Elsevier 正式文章頁的摘要、方法／資料／穩健性公開節錄、Crossref 書目與 OpenAlex 正式版紀錄。OpenAlex 將 SSRN 預印本 DOI 10.2139/ssrn.6516493 併入同一正式作品；本次未取得可逐頁核驗的完整正式正文，因此不標示全文精讀。",
+        "【研究問題與動機】單一實體海運咽喉同時中斷原油、天然氣與農業投入供應時，能源與穀物之間的連結強度、期限結構與淨傳遞角色如何改變？荷莫茲危機是否呈現不同於 COVID-19 與俄烏戰爭的跨商品傳遞架構？",
+        "【研究變數】Brent 原油現貨日報酬、Dutch TTF 天然氣連續期貨日報酬，以及 CBOT 玉米、小麥與黃豆近月連續期貨日報酬；核心指標為總連結度、方向性／淨溢出及 BK 短長頻帶分解。",
+        "【資料／市場／樣本】全球能源與農產品市場，日資料，2020-01-02 至 2026-06-01。Brent 取自 EIA/FRED，TTF 取自 NYMEX，穀物取自 CBOT。危機比較使用三個等長 66 觀察值窗口；正式摘要未報告完整樣本的有效觀察值總數。",
+        "【模型與估計】採 Diebold–Yilmaz（2012）GFEVD 連結架構，並以 Baruník–Křehlík（2018）做頻域分解；以等長窗口比較 COVID-19、俄烏戰爭與荷莫茲危機。公開節錄另報告子樣本角色演變與 block-bootstrap 信賴區間。",
+        "【穩健性檢驗】公開穩健性節錄報告基準加八種替代設定，包括落後期、預測期、forward-fill、Henry Hub／WTI 能源基準及 GARCH 過濾報酬。荷莫茲窗口 TCI 在 40.2%–49.5% 間，Brent、TTF 維持淨接收，玉米在九種設定皆為主要淨傳送者。",
+        "【主要結果】荷莫茲、俄烏與 COVID-19 等長窗口 TCI 分別為 47.12%、51.02%、27.92%；三者 bootstrap 區間重疊。荷莫茲全窗口中能源為淨接收、三穀物為淨傳送；玉米 NET=+2.69 且 95% 信賴區間不含零。傳遞領導由前 20 日能源轉向其後玉米。",
+        "【作者提出的限制】正式摘要與公開結論節錄未集中列出限制段落；作者明確提醒三個窗口的信賴區間重疊，不能依 TCI 點估計建立危機強弱排名，並把肥料通道表述為相符機制而非直接證據。",
+        "【其他限制】事件窗口短且危機仍在演變；連結度衡量預測誤差資訊傳遞，不識別結構因果。連續期貨、forward-fill 與危機起訖日選擇可能影響結果；五市場系統未納入運費、肥料現貨、航運股或國別糧價，不能直接推論埃及糧食通膨。",
+        "【APA 7】Kochan, M., & Kochan, C. G. (2026). When the strait stops: The 2026 Hormuz crisis and the frequency analysis of commodity market connectedness. The Quarterly Review of Economics and Finance, 110, Article 102248. https://doi.org/10.1016/j.qref.2026.102248",
+        "【與美智研究的關聯】5/5。直接對應荷莫茲海峽衝擊、能源—糧食跨市場傳遞與 BK 頻域分解，可作為碳價尾部衝擊×航運／糧食通膨研究的事件設計與等長窗口範本。可借鏡 block-bootstrap、子樣本角色轉換及『機制相符但非因果』措辭；主要差異是本文沒有 QVAR、CPU、碳價、航運市場或國別通膨。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要與公開方法節錄核驗",
+          "evidence": "書目、樣本、核心方法、主要數值與穩健性均由 Elsevier 正式頁面公開內容、Crossref 與 OpenAlex 交叉核對；完整正文未取得。",
+          "confidence": "high",
+          "source": "Elsevier／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【事件比較】荷莫茲 TCI 不可被解讀為顯著高於其他危機",
+          "evidence": "三個 66 日窗口的 TCI 點估計不同，但 bootstrap 信賴區間重疊。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【角色轉換】能源先傳遞、玉米後接手",
+          "evidence": "子樣本顯示前 20 個交易日由能源市場傳遞，之後玉米成為最大淨傳送者。",
+          "confidence": "high",
+          "source": "正式摘要／公開結果節錄",
+          "connections": []
+        },
+        {
+          "claim": "【穀物】玉米是統計上最穩定的淨傳送者",
+          "evidence": "玉米 NET=+2.69，為三個危機窗口中唯一 95% bootstrap 信賴區間不含零的個別淨溢出。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】實體咽喉衝擊需以頻域連結監測",
+          "evidence": "研究採 BK 分解辨識不同持續期限的跨商品共同移動。",
+          "confidence": "high",
+          "source": "正式方法",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】能源接收與玉米傳送不依賴單一設定",
+          "evidence": "九種設定中 Brent、TTF 維持淨接收，玉米皆為主要淨傳送者。",
+          "confidence": "high",
+          "source": "公開穩健性節錄",
+          "connections": []
+        },
+        {
+          "claim": "【機制界線】結果僅與肥料通道一致",
+          "evidence": "作者明示該配置不是肥料通道的直接證據，避免把連結度寫成因果。",
+          "confidence": "high",
+          "source": "正式摘要／Highlights",
+          "connections": []
+        },
+        {
+          "claim": "【版本關係】SSRN 與期刊版視為同一作品",
+          "evidence": "OpenAlex W7221070608 同時列出正式 DOI 與 SSRN submitted version；網站只建立正式版卡片。",
+          "confidence": "high",
+          "source": "OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【研究延伸】尚不能回答國別糧價或航運資產反應",
+          "evidence": "現有五變數只有能源與 CBOT 穀物，不含運價、航運股、肥料價格或埃及 CPI。",
+          "confidence": "high",
+          "source": "變數設計推論",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-13-europe-green-bonds-tvp-var",
+      "title": "Green and Conventional Bonds Volatility Dynamics in Connectedness and Spillover Framework: Evidence from Europe",
+      "search_date": "2026-12-13",
+      "authors": "Hüseyin Öcal; Mehmet Bentürk; Anton Abdulbasah Kamil",
+      "year": "2026",
+      "journal": "Economics, 14(5), 225–260",
+      "doi": "https://doi.org/10.2478/eoik-2026-0085",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-13）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://reference-global.com/download/article/10.2478/eoik-2026-0085.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2020 年 5 月 1 日至 2025 年 1 月 24 日、1,236 筆 Bloomberg 日資料，比較歐洲 ESG／氣候轉型投資級公司債與傳統投資級公司債的條件波動，並連結 VIXIE、VIX、EVZ、MOVE、GVZ 與 VSTOXX。作者先以 GJR-GARCH(1,1) 估計債券條件波動，再以 TVP-VAR(1)–GFEVD 衡量時變連結。綠債與傳統債都是淨接收者，但綠債自身衝擊占比更高（88.46% 對 87.16%）、外部 FROM 較低（11.54% 對 12.84%），系統平均 TCI 亦略低（40.58% 對 40.92%）。VIX 與 VSTOXX 是主要淨傳送者；綠債對 VIX 與 MOVE 衝擊的敏感度顯著較低。替代三落後期仍保留方向與顯著性。這些是波動連結差異，不能直接等同綠色標籤的因果效果或完整避險。",
+      "tags": [
+        "TVP-VAR",
+        "GFEVD",
+        "Diebold-Yilmaz",
+        "GJR-GARCH",
+        "green bonds",
+        "volatility connectedness"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "氣候風險/政策",
+        "金融市場"
+      ],
+      "keywords": [
+        "European ESG bonds",
+        "conventional corporate bonds",
+        "VIX",
+        "VSTOXX",
+        "MOVE",
+        "safe-haven",
+        "Bloomberg"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已下載並核對出版社 CC BY-NC-ND 4.0 的 36 頁正式 PDF，並以出版社頁與 Crossref 核對 DOI、作者、卷期、頁碼及出版日期。OpenAlex 於 2026-12-13 尚未解析此 DOI。",
+        "【研究問題與動機】歐洲 ESG／氣候轉型公司債相較傳統公司債，是否較少吸收全球波動指標的衝擊、在危機期間更具韌性，並提供可辨識的部分避險與分散效果？",
+        "【研究變數】MSCI EUR Corporates IG Climate Change ESG Select Index（GBI）、MSCI EUR Corporates IG Select Index（CBI），以及 VIXIE、VIX、EVZ、MOVE、GVZ、VSTOXX。作者以日價格計算報酬，再用 GJR-GARCH(1,1) 取得債券條件波動。",
+        "【資料／市場／樣本】歐洲投資級公司債與全球／歐洲波動市場；Bloomberg 日資料，2020-05-01 至 2025-01-24，共 1,236 筆。GBI 符合 EU Climate Transition Benchmark 最低要求，CBI 為可比的歐元投資級公司債基準。",
+        "【模型與估計】ADF、Granger 因果與共整合等前置檢查；GJR-GARCH(1,1) 估計條件波動；TVP-VAR(1) 隨機漫步係數、Pesaran–Shin GFEVD、H=10、200 日平滑窗口，計算 TCI、TO、FROM、NET。VIX／MOVE 差異另以 Newey–West HAC 標準誤檢定。",
+        "【穩健性檢驗】基準落後一期由 BIC 選定；替代規格用 AIC 選定三期。三期結果中，ESG 債收到的 VIX 溢出仍比傳統債低 1.25 個百分點（t=-6.86），MOVE 對傳統債的溢出仍高 1.88 個百分點（t=4.73），方向與顯著性未變。",
+        "【主要結果】傳統債與綠債自身衝擊占比分別 87.16% 與 88.46%，外部 FROM 為 12.84% 與 11.54%，NET 為 -8.52 與 -8.48；平均 TCI 為 40.92% 與 40.58%，最大值 63.13% 與 61.69%。VIX 與 VSTOXX 為主要淨傳送者。基準下 MOVE 對傳統債的溢出比綠債高 0.42 個百分點（p<0.001）。",
+        "【作者提出的限制】只用 MSCI EUR Corporates IG Climate Change ESG Select Index 代理歐洲 ESG 債，無法涵蓋不同發行人、期限、貨幣、信用品質與債券特徵；作者建議加入其他永續債指標並延伸至新興市場與國別分析。",
+        "【其他限制】樣本自 COVID-19 初期開始，缺乏疫情前長基線；GBI 與 CBI 並非完全相同成分，標籤差異可能混入產業、存續期與發行人選擇。TCI 差距很小，『部分避險』不等於危機中保本，TVP-VAR 連結也不識別 ESG 標籤的因果效果。",
+        "【APA 7】Öcal, H., Bentürk, M., & Kamil, A. A. (2026). Green and conventional bonds volatility dynamics in connectedness and spillover framework: Evidence from Europe. Economics, 14(5), 225–260. https://doi.org/10.2478/eoik-2026-0085",
+        "【與美智研究的關聯】4/5。主題重疊綠色資產、氣候轉型基準與動態連結，可借鏡 GJR-GARCH→TVP-VAR-GFEVD、危機期 TCI 與 Newey–West 配對差異檢定，作為 QVAR／BK 結果的均值域對照。主要差異是本文沒有 CPU、尾部分位數、BK 頻帶或 SV，且研究對象限於歐洲投資級公司債。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】出版社正式全文核驗",
+          "evidence": "資料、模型、表格、穩健性、限制與 APA 均由 36 頁正式開放 PDF 逐節核對。",
+          "confidence": "high",
+          "source": "Reference Global 正式 PDF／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【市場角色】兩類債券都是淨波動接收者",
+          "evidence": "CBI 與 GBI 的 NET 分別為 -8.52 與 -8.48。",
+          "confidence": "high",
+          "source": "表 13／表 18",
+          "connections": []
+        },
+        {
+          "claim": "【綠債韌性】綠債受到的外部衝擊略低",
+          "evidence": "GBI 的 FROM=11.54%、CBI=12.84%，且 GBI 自身衝擊占比 88.46% 高於 CBI 的 87.16%。",
+          "confidence": "high",
+          "source": "表 13／表 18",
+          "connections": []
+        },
+        {
+          "claim": "【系統來源】VIX 與 VSTOXX 是主要傳送者",
+          "evidence": "兩套系統中 VIX 與 VSTOXX 皆有正 NET 與最高 NPT。",
+          "confidence": "high",
+          "source": "連結表與網路圖",
+          "connections": []
+        },
+        {
+          "claim": "【危機動態】連結度在壓力期上升",
+          "evidence": "兩系統動態 TCI 在 COVID-19 與地緣政治壓力期出現高峰，最大值分別 63.13% 與 61.69%。",
+          "confidence": "high",
+          "source": "圖 1／圖 6與描述統計",
+          "connections": []
+        },
+        {
+          "claim": "【差異檢定】綠債較不敏感於 VIX 與 MOVE",
+          "evidence": "Newey–West 檢定顯示 VIX 與 MOVE 的配對溢出差異具統計顯著性。",
+          "confidence": "high",
+          "source": "配對連結檢定",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】落後期替換不改方向",
+          "evidence": "以 AIC 的 p=3 取代 BIC 的 p=1 後，VIX／MOVE 差異的方向與顯著性保持。",
+          "confidence": "high",
+          "source": "附錄穩健性",
+          "connections": []
+        },
+        {
+          "claim": "【外推限制】單一 ESG 指數不足代表全市場",
+          "evidence": "作者明示 GBI 無法涵蓋發行人、期限、貨幣、信用品質與債券特徵的多樣性。",
+          "confidence": "high",
+          "source": "作者限制",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】較低連結不等於綠色標籤造成韌性",
+          "evidence": "觀察性指數比較與 TVP-VAR-GFEVD 未處理標籤選擇或成分差異的結構識別。",
+          "confidence": "medium",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-13-europe-natural-gas-regime-qvar",
+      "title": "Regime-Dependent Connectedness in European Natural Gas Markets: Evidence from Quantile VAR Analysis",
+      "search_date": "2026-12-13",
+      "authors": "Mariem Brahim; Walid Mensi; Amine Ben Amar; Sanghoon Kang",
+      "year": "2026",
+      "journal": "Studies in Economics and Finance, 43(5), 1335–1358",
+      "doi": "https://doi.org/10.1108/SEF-07-2025-0530",
+      "citations": "Crossref 2；OpenAlex 尚未解析（2026-12-13）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.emerald.com/sef/article-abstract/doi/10.1108/SEF-07-2025-0530/1364930/Regime-dependent-connectedness-in-European-natural",
+      "reading_level": "摘要層級",
+      "abstract": "本文研究歐洲四個天然氣樞紐 NBP、TTF、THE 與 PSV 在低／高波動狀態及不同市場分位數下的風險連結。作者結合 Markov-switching、TVP-VAR connectedness 與 QVAR connectedness。高波動狀態的整體連結明顯增強；低波動時 TTF 為淨接收者、NBP／THE／PSV 為淨傳送者，高波動時除 PSV 外皆轉為淨接收者。QVAR 顯示連結在下尾熊市最強；疫情前 TTF 與 THE 為淨傳送者，NBP 與 PSV 為淨接收者，但 COVID-19、俄烏戰爭與以巴衝突改變各樞紐角色。這些結果揭示狀態依賴與尾部異質性，不代表衝突對價格的結構因果效果。",
+      "tags": [
+        "Markov switching",
+        "TVP-VAR connectedness",
+        "QVAR connectedness",
+        "European natural gas",
+        "regime dependence",
+        "geopolitical shocks"
+      ],
+      "topics": [
+        "能源市場",
+        "地緣政治/國防",
+        "方法論",
+        "金融市場"
+      ],
+      "keywords": [
+        "NBP",
+        "TTF",
+        "THE",
+        "PSV",
+        "bearish tail",
+        "COVID-19",
+        "Russia-Ukraine conflict"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Emerald 正式摘要頁、Crossref、RePEc 與作者機構書目。出版社頁顯示目前無正文存取權，故未把 PDF 連結或書目索引當成全文精讀；OpenAlex 於 2026-12-13 尚未解析此 DOI。",
+        "【研究問題與動機】NBP、TTF、THE 與 PSV 四個歐洲天然氣樞紐的衝擊傳遞是否隨低／高波動狀態、熊市／正常／牛市分位數與重大危機改變？哪些樞紐在不同狀態扮演淨傳送者或接收者？",
+        "【研究變數】英國 NBP、荷蘭 TTF、德國 Trading Hub Europe（THE）與義大利 PSV 天然氣市場價格／報酬或波動。正式摘要未報告確切資料代碼、轉換方式與各分位數數值，因此不補推。",
+        "【資料／市場／樣本】歐洲天然氣樞紐；正式摘要未報告資料來源、樣本起訖、頻率與有效樣本量，均標示未報告。摘要以 COVID-19、俄烏戰爭與以巴衝突作為角色變化的重大事件背景。",
+        "【模型與估計】三階段設計：Markov-switching 判定低／高波動狀態；TVP-VAR connectedness 捕捉連續結構變化；QVAR connectedness 衡量不同市場條件的非線性與非對稱溢出。摘要未提供落後期、GFEVD horizon 或 QVAR 分位數設定。",
+        "【穩健性檢驗】正式摘要未報告替代樞紐、替代狀態數、落後期／先驗、分位數網格、預測期或樣本切割穩健性；只能確認 Markov-switching、TVP-VAR 與 QVAR 三種互補架構的結果敘述。",
+        "【主要結果】高波動狀態連結顯著增強。低波動時 TTF 為淨接收者，NBP、THE、PSV 為淨傳送者；高波動時除 PSV 外皆成淨接收者。QVAR 下尾連結最強；疫情前 TTF／THE 傳送、NBP／PSV 接收，重大危機改變這些角色。",
+        "【作者提出的限制】可取得摘要未列作者明示限制；全文仍需核對樣本、估計設定、統計推論與限制段落。",
+        "【其他限制】摘要開頭存在目的句截斷／拼字錯誤；缺少樣本與數值使效果大小無法評估。Markov 狀態與事件重疊不等於衝突的因果識別；四個樞紐也不足涵蓋 LNG、儲氣、管線容量與監管差異。",
+        "【APA 7】Brahim, M., Mensi, W., Ben Amar, A., & Kang, S. (2026). Regime-dependent connectedness in European natural gas markets: Evidence from quantile VAR analysis. Studies in Economics and Finance, 43(5), 1335–1358. https://doi.org/10.1108/SEF-07-2025-0530",
+        "【與美智研究的關聯】4/5。方法重疊 TVP-VAR＋QVAR 與危機期傳送／接收角色轉換，可作為 CPU×能源市場研究的狀態辨識延伸，並提示把 Markov 波動狀態與 QVAR 尾部並列。主要差異是本文未納入 CPU、SV、BK 頻率、綠色資產或碳市場，且目前只能做摘要層級分析。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要核驗",
+          "evidence": "書目、四市場、三階段方法與主要角色變化由 Emerald 正式摘要、Crossref、RePEc 與作者機構頁交叉核對。",
+          "confidence": "high",
+          "source": "Emerald／Crossref／RePEc",
+          "connections": []
+        },
+        {
+          "claim": "【狀態】高波動時連結顯著增強",
+          "evidence": "正式摘要明示四個歐洲天然氣市場在高波動 regime 的 connectedness 明顯上升。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【低波動角色】TTF 接收、其餘三者傳送",
+          "evidence": "低波動時 TTF 是淨接收者，NBP、THE 與 PSV 為淨傳送者。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【高波動角色】PSV 是唯一未轉為接收者的樞紐",
+          "evidence": "高波動狀態下，除 PSV 外的市場皆轉為淨接收者。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】熊市下尾的連結最強",
+          "evidence": "QVAR 結果特別指出 bearish lower-quantile connectedness 較強。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【危機角色】傳送／接收身分不是固定特徵",
+          "evidence": "COVID-19、俄烏戰爭與以巴衝突期間，各樞紐角色顯著改變。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方法互補】MS、TVP-VAR 與 QVAR回答不同異質性",
+          "evidence": "Markov-switching辨識 regime，TVP-VAR追蹤時變，QVAR辨識市場尾部。",
+          "confidence": "high",
+          "source": "正式方法摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資訊缺口】樣本與設定尚不可核驗",
+          "evidence": "公開摘要未提供資料來源、期間、頻率、樣本量、落後期、horizon 或精確分位數。",
+          "confidence": "high",
+          "source": "可取得內容盤點",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】危機重疊只支持時點關聯",
+          "evidence": "connectedness 與 regime 描述沒有外生衝擊或結構識別，不能把角色變化寫成衝突的因果效果。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-11-cpu-energy-r2-connectedness",
       "title": "Shifting Currents: Unraveling the Dynamic Dance Between Climate Policy Uncertainty and Energy Market Volatility",
