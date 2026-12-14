@@ -1,6 +1,6 @@
 {
-  "total": 341,
-  "updated": "2026-12-13 20:04:11",
+  "total": 345,
+  "updated": "2026-12-14 20:15:15",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,474 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-14-food-fuel-quantile-connectedness",
+      "title": "Shock Transmission and Systemic Risk in Agricultural Commodity Markets: A Quantile Connectedness Analysis of the Food-Fuel Nexus",
+      "search_date": "2026-12-14",
+      "authors": "Aswini Kumar Mishra; Kamesh Anand; Ashok K. Mishra",
+      "year": "2026",
+      "journal": "Agribusiness, advance online publication, Article agr.70193",
+      "doi": "https://doi.org/10.1002/agr.70193",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-14）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://onlinelibrary.wiley.com/doi/10.1002/agr.70193",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2000–2025 年 15 種主要農產品與能源期貨，結合 QVAR 與廣義預測誤差變異分解，檢視 food–fuel 網絡在下尾、常態與上尾市場狀態的系統風險。總連結度在危機與價格飆升等極端狀態明顯提高；能源期貨在各分位數持續為淨衝擊傳送者，黃豆與豆油等生質燃料相關農產品在成長狀態也轉為重要傳送者，軟性商品則多為淨接收者且在下跌期更脆弱。動態 Granger 因果分析顯示 EPU、GPR、VIX、黃金與美元的影響具有市場狀態不對稱性。這些結果描述預測性連結與因果檢定關係，不等同政策或地緣事件的結構因果效果。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "food-fuel nexus",
+        "agricultural futures",
+        "energy futures",
+        "dynamic Granger causality"
+      ],
+      "topics": [
+        "能源市場",
+        "原物料/商品",
+        "地緣政治/國防",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "agricultural commodities",
+        "energy futures",
+        "soybeans",
+        "soybean oil",
+        "economic policy uncertainty",
+        "geopolitical risk",
+        "systemic risk"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已以 Crossref 出版社登錄的完整摘要與書目核對作者、題名、期刊、DOI、樣本範圍、方法與主要結果。Wiley 全文/XML 端點本次回傳 403，未繞過存取控制；OpenAlex 於 2026-12-14 尚未解析此 DOI。",
+        "【研究問題與動機】食品與能源系統透過生產投入、運輸及生質燃料政策日益整合，農產品與能源期貨的衝擊傳導是否在下跌、正常與上漲狀態呈現不同系統風險？哪些商品在各狀態扮演傳送者或接收者？",
+        "【研究變數】15 種主要農產品與能源期貨；摘要明示能源、黃豆、豆油及軟性商品群。外生驅動因子包括經濟政策不確定性、地緣政治風險、市場波動、黃金價格與美元；摘要未列出其餘期貨名稱、代碼與報酬轉換方式。",
+        "【資料／市場／樣本】全球農產品與能源期貨市場，2000–2025 年；共 15 個期貨序列。公開摘要未報告資料庫、確切起訖日、資料頻率、對齊規則與有效樣本量，故不自行推定。",
+        "【模型與估計】採 QVAR 配合 generalized forecast error variance decomposition，分別衡量下尾、條件中位與上尾狀態的總量、方向與淨連結；另以 dynamic Granger causality 檢查五類宏觀金融驅動因子的時變預測關係。摘要未報告精確分位數、落後期、預測期或窗長。",
+        "【穩健性檢驗】可取得摘要未報告替代分位數、替代商品組合、視窗、預測期或不同 GFEVD 規格；多市場狀態與動態 Granger 分析提供互補描述，但不能取代全文中的正式穩健性核驗。",
+        "【主要結果】極端下跌與上漲狀態的總連結度明顯升高。能源期貨在各分位數均為淨傳送者；黃豆與豆油在成長狀態成為顯著傳送者；軟性商品主要吸收衝擊且下跌期更脆弱。EPU、GPR、VIX、黃金與美元的影響依市場狀態不對稱。",
+        "【作者提出的限制】出版社摘要未列作者限制，全文可得後仍需核對資料處理、精確商品清單、估計參數、統計推論及限制段落。",
+        "【其他限制】樣本跨越 25 年，期貨契約展期、流動性與制度變化可能影響連結；動態 Granger 因果是預測先後關係，不等於外生政策衝擊。摘要未提供數值 TCI 或信賴區間，也未納入運價、肥料、國別糧價或碳市場。",
+        "【APA 7】Mishra, A. K., Anand, K., & Mishra, A. K. (2026). Shock transmission and systemic risk in agricultural commodity markets: A quantile connectedness analysis of the food-fuel nexus. Agribusiness. Advance online publication. https://doi.org/10.1002/agr.70193",
+        "【與美智研究的關聯】4/5。方法重疊 QVAR-GFEVD、尾部連結與 GPR／不確定性驅動因子，主題可延伸荷莫茲海峽×能源—糧食通膨研究。可借鏡 15 商品 food–fuel 網絡與生質燃料角色翻轉；主要差異是沒有 CPU、綠色資產、TVP-VAR-SV、BK 頻率或航運市場。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】出版社登錄摘要核驗",
+          "evidence": "書目、樣本範圍、15 種期貨、QVAR-GFEVD、動態 Granger 與方向性結果均由 Crossref 出版社摘要核對。",
+          "confidence": "high",
+          "source": "Crossref／Wiley DOI metadata",
+          "connections": []
+        },
+        {
+          "claim": "【尾部風險】極端狀態的系統連結上升",
+          "evidence": "摘要明示危機與價格飆升時總連結度顯著提高。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【能源角色】能源期貨持續傳送衝擊",
+          "evidence": "能源期貨在下尾、中位與上尾均被報告為淨傳送者。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【生質燃料通道】黃豆與豆油在成長狀態傳送",
+          "evidence": "生質燃料相關農產品在上漲狀態成為重要淨傳送者。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【軟性商品】下跌期主要吸收外部衝擊",
+          "evidence": "軟性商品多為淨接收者，且在 downturns 更脆弱。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【外部驅動】宏觀金融因子影響具狀態不對稱",
+          "evidence": "EPU、GPR、VIX、黃金與美元的動態 Granger 關係隨市場狀態改變。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資訊缺口】精確設定尚未公開核驗",
+          "evidence": "摘要沒有完整商品名、頻率、分位數、落後期、horizon、窗長或有效樣本量。",
+          "confidence": "high",
+          "source": "可取得內容盤點",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】Granger 不等於結構因果",
+          "evidence": "方法辨識預測先後，未提供外生政策或地緣事件識別。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        },
+        {
+          "claim": "【研究延伸】可接到能源—糧食—運輸網絡",
+          "evidence": "現有 food–fuel 網絡可加入航運、肥料、碳價與國別糧價，檢查尾部與頻率通道。",
+          "confidence": "medium",
+          "source": "研究延伸推論",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-14-energy-etf-gcc-islamic-qvar",
+      "title": "Tail risk connectedness between global energy ETFs and GCC sharia-compliant equity markets: Hedging implications",
+      "search_date": "2026-12-14",
+      "authors": "Khawla Almulla; Umaid A. Sheikh",
+      "year": "2026",
+      "journal": "Research in Globalization, 13, Article 100410",
+      "doi": "https://doi.org/10.1016/j.resglo.2026.100410",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-14）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S2590051X2600078X",
+      "reading_level": "摘要層級",
+      "abstract": "本文以全球能源 ETF 與波灣合作理事會（GCC）伊斯蘭股票市場，採 QVAR Extended Joint connectedness 衡量不同波動分位數的尾部傳導，並用 DCC-GARCH-t copula 建立避險比率與投資組合。下尾與中位狀態中，能源 ETF 對科威特、卡達與阿聯酋股票傳遞較多波動；極端上尾時，GCC 伊斯蘭股市從所有能源 ETF 接收更多衝擊。巴林、阿曼與沙烏地阿拉伯跨分位數相對較不易受影響；能源 ETF 在下尾為淨傳送者、GCC 股票為淨接收者，但角色會在中位與上尾改變。DCC-GARCH-t copula 顯示阿曼市場與能源 ETF 配置的避險效果最高。",
+      "tags": [
+        "QVAR",
+        "Extended Joint Connectedness",
+        "energy ETFs",
+        "Islamic equities",
+        "DCC-GARCH-t copula",
+        "tail risk"
+      ],
+      "topics": [
+        "能源市場",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "GCC",
+        "Kuwait",
+        "Qatar",
+        "United Arab Emirates",
+        "Bahrain",
+        "Oman",
+        "Saudi Arabia",
+        "hedging effectiveness"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Elsevier 正式公開摘要、Crossref 書目與 CC BY-NC 4.0 授權資訊。正式文章為開放取用，但本次 PDF／API 全文端點回傳 403／400，未繞過；OpenAlex 於 2026-12-14 尚未解析此 DOI。",
+        "【研究問題與動機】全球能源 ETF 的尾部波動如何傳至 GCC 伊斯蘭股票市場？各國伊斯蘭股市的受衝擊程度是否隨分位數改變，哪些市場可與能源 ETF 形成較有效的動態避險組合？",
+        "【研究變數】全球能源 ETF 報酬／波動，以及科威特、卡達、阿聯酋、巴林、阿曼與沙烏地阿拉伯的 Sharia-compliant equity returns。摘要未列 ETF 名稱、指數代碼與資料轉換。",
+        "【資料／市場／樣本】全球能源 ETF 與 GCC 六國伊斯蘭股票市場；正式摘要未報告資料來源、樣本起訖、頻率與有效樣本量，均標示未報告。",
+        "【模型與估計】QVAR 搭配 Cunado et al.（2023）的 Extended Joint connectedness，以避免 row-normalization 偏誤並衡量不同波動分位數的 TO／FROM／NET；另以 DCC-GARCH-t copula 估計相關、避險比率、最適權重與避險效果。摘要未公開精確分位數、落後期與預測期。",
+        "【穩健性檢驗】QVAR 與 DCC-GARCH-t copula 從連結與投資組合兩個角度互補，但可取得摘要未報告替代 ETF、替代 copula、窗長、預測期或交易成本穩健性。",
+        "【主要結果】下尾／中位時能源 ETF 對科威特、卡達與阿聯酋傳遞較多波動；上尾時 GCC 股市由各能源 ETF 接收更多衝擊。巴林、阿曼與沙烏地跨分位數最不易受影響；下尾能源 ETF 為淨傳送、GCC 股票為淨接收。阿曼市場提供最高能源 ETF 避險效果。",
+        "【作者提出的限制】出版社摘要未列作者限制；全文可得後仍需核對 ETF 名單、樣本、估計參數、交易成本與限制段落。",
+        "【其他限制】沒有樣本期與數值效果使經濟量級難以判斷；伊斯蘭篩選、油氣依賴與匯率制度可能共同造成國別差異。連結與動態避險是條件關聯，不識別能源衝擊或地緣事件的結構因果。",
+        "【APA 7】Almulla, K., & Sheikh, U. A. (2026). Tail risk connectedness between global energy ETFs and GCC sharia-compliant equity markets: Hedging implications. Research in Globalization, 13, Article 100410. https://doi.org/10.1016/j.resglo.2026.100410",
+        "【與美智研究的關聯】3/5。方法重疊 QVAR、尾部 NET 角色與資產配置，可作為能源資產對區域金融市場傳導的比較案例；Extended Joint connectedness 也可用來檢查 row-normalization 敏感度。主要差異是沒有 CPU、綠色資產、TVP-VAR-SV 或 BK 頻率分解。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要核驗",
+          "evidence": "書目、方法、國別方向與避險結論由 Elsevier 正式公開摘要與 Crossref 交叉核對。",
+          "confidence": "high",
+          "source": "Elsevier／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【下尾／中位】能源 ETF 對三個 GCC 市場傳送較多",
+          "evidence": "科威特、卡達與阿聯酋在下尾及中位接收較高能源 ETF 波動。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【上尾】GCC 股市吸收更多能源 ETF 衝擊",
+          "evidence": "極端高波動分位數下，GCC 伊斯蘭股市從全部能源 ETF 接收更多波動。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【國別異質性】巴林、阿曼與沙烏地較不敏感",
+          "evidence": "三市場跨各波動分位數皆被報告為相對最低曝險。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【角色翻轉】傳送與接收身分隨分位數改變",
+          "evidence": "下尾能源 ETF 全為淨傳送、GCC 股票為淨接收，但中位與上尾角色改變。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【投資組合】阿曼市場提供最高避險效果",
+          "evidence": "DCC-GARCH-t copula 結果將阿曼辨識為能源 ETF 組合的最佳 GCC 對沖市場。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方法】Extended Joint 用於避免列正規化偏誤",
+          "evidence": "作者明示選用 Extended Joint connectedness 以處理 row-normalization 問題。",
+          "confidence": "high",
+          "source": "正式方法摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資訊缺口】樣本與效果數值尚未核驗",
+          "evidence": "公開摘要沒有 ETF 名單、期間、頻率、樣本量、分位數、落後期或 TCI 數值。",
+          "confidence": "high",
+          "source": "可取得內容盤點",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】國別差異可能混入制度特徵",
+          "evidence": "QVAR／copula 沒有分離 Sharia 篩選、能源依賴、匯率制度與外生衝擊。",
+          "confidence": "medium",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-14-djim-quantile-frequency",
+      "title": "Regional spillovers and systemic risk transmission in Islamic equity markets: Quantile-Frequency connectedness evidence from DJIM indices",
+      "search_date": "2026-12-14",
+      "authors": "Mohamed Zakaria Fodol; Hakan Aslan",
+      "year": "2026",
+      "journal": "Borsa Istanbul Review, 26(6), Article 100883",
+      "doi": "https://doi.org/10.1016/j.bir.2026.100883",
+      "citations": "Crossref 1；OpenAlex 尚未解析（2026-12-14）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S2214845026001031",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2015–2025 年六個 Dow Jones Islamic Market 區域指數，整合 QVAR 與 Baruník–Křehlík 頻率分解，檢視伊斯蘭股市在不同市場狀態與投資期限的系統風險。基準 TCI 為 32.44%，短期 24.45% 明顯高於長期 7.98%。DJIM 美國（NET +12.56%）與歐洲（+3.93%）持續為淨傳送者，亞太不含日本（-12.40%）與土耳其（-4.09%；自身變異 85.87%）主要吸收衝擊。熊市尾部連結大幅升高，但長期整合即使在危機高峰仍較低。加入全球 DJIM 基準會重組傳送者—接收者排序，顯示區域角色取決於系統設計，不能視為固定市場屬性。",
+      "tags": [
+        "QVAR",
+        "Barunik-Krehlik",
+        "quantile-frequency connectedness",
+        "Islamic equity markets",
+        "DJIM indices",
+        "systemic risk"
+      ],
+      "topics": [
+        "金融市場",
+        "宏觀總體",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "Dow Jones Islamic Market",
+        "United States",
+        "Europe",
+        "Asia-Pacific ex-Japan",
+        "Türkiye",
+        "World Emerging Markets",
+        "monetary tightening"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；已核對 Elsevier 正式公開摘要、Crossref 書目與 CC BY-NC-ND 4.0 授權資訊。全文端點本次不可直接取得，故只保留摘要明示的樣本、數值、方法與穩健性；OpenAlex 於 2026-12-14 尚未解析此 DOI。",
+        "【研究問題與動機】六個標準化 DJIM 區域指數的系統風險傳導，是否同時隨熊／正常／牛市狀態與短／長投資期限改變？Sharia 篩選是否形成區域核心—邊陲及部分市場分割？",
+        "【研究變數】DJIM U.S.、Europe、Asia-Pacific ex-Japan、Türkiye、World 與 World Emerging Markets 六個區域伊斯蘭股票指數報酬；摘要未報告資料代碼與報酬轉換。",
+        "【資料／市場／樣本】美國、歐洲、亞太不含日本、土耳其、全球與全球新興伊斯蘭股票市場，2015–2025 年；涵蓋 COVID-19 與 2022 年後貨幣緊縮。摘要未報告資料來源、頻率、確切日期與有效樣本量。",
+        "【模型與估計】整合 QVAR 與 Baruník–Křehlík 頻率 connectedness，估計分位數 TCI、TO／FROM／NET，以及短期與長期頻帶；摘要未公開精確分位數、頻帶切點、落後期、horizon 或 rolling window。",
+        "【穩健性檢驗】作者變更系統配置並加入全球 DJIM 基準；核心短期主導與尾部升高敘事保留，但傳送者—接收者排序出現結構重組，顯示節點角色對網絡邊界敏感。",
+        "【主要結果】基準 TCI=32.44%，短期 24.45%、長期 7.98%。DJIM U.S. NET=+12.56%、Europe=+3.93%；Asia-Pacific ex-Japan=-12.40%、Türkiye=-4.09%，土耳其自身變異占 85.87%。熊市尾部連結增強，長期整合仍低。",
+        "【作者提出的限制】摘要未集中列出作者限制；但正式結果明示加入全球基準會重組區域角色，因此角色不是絕對市場屬性，解讀須依系統配置。",
+        "【其他限制】六個高度聚合指數不能分辨產業、公司或國別 Sharia 篩選差異；樣本與估計設定未由全文核驗。QVAR-BK 連結度是預測誤差依賴，不識別 COVID-19 或貨幣緊縮的因果效果。",
+        "【APA 7】Fodol, M. Z., & Aslan, H. (2026). Regional spillovers and systemic risk transmission in Islamic equity markets: Quantile-frequency connectedness evidence from DJIM indices. Borsa Istanbul Review, 26(6), Article 100883. https://doi.org/10.1016/j.bir.2026.100883",
+        "【與美智研究的關聯】4/5。直接重疊 QVAR、BK 短長頻率、尾部放大與網絡角色；可借鏡系統邊界敏感度檢驗，避免把 NET 身分寫成固定特徵。主要差異是本文沒有 CPU、氣候風險、綠色資產、TVP-VAR-SV 或碳市場。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要核驗",
+          "evidence": "六指數、2015–2025、QVAR-BK、TCI、NET 與系統配置穩健性均由 Elsevier 正式摘要與 Crossref 核對。",
+          "confidence": "high",
+          "source": "Elsevier／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【總體連結】伊斯蘭區域股市為中度整合",
+          "evidence": "基準總連結度為 32.44%。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【期限】短期傳導主導",
+          "evidence": "短期連結 24.45%，高於長期 7.98%。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【核心】美國與歐洲為淨傳送者",
+          "evidence": "DJIM U.S. NET=+12.56%，Europe=+3.93%。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【邊陲】亞太與土耳其主要吸收衝擊",
+          "evidence": "Asia-Pacific ex-Japan NET=-12.40%，Türkiye=-4.09%，且土耳其自身變異占 85.87%。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部】熊市連結顯著增強",
+          "evidence": "摘要明示 bearish quantiles 的 tail connectedness 大幅上升。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【分割】危機高峰的長期整合仍有限",
+          "evidence": "長期限連結即使在危機高峰仍偏低，與部分市場分割一致。",
+          "confidence": "high",
+          "source": "正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】網絡角色依系統邊界而變",
+          "evidence": "加入全球 DJIM 基準會結構性重組傳送者—接收者排序。",
+          "confidence": "high",
+          "source": "正式摘要穩健性",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】危機敘事不是政策因果",
+          "evidence": "QVAR-BK 未提供外生事件或結構衝擊識別。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-09-11-ijccsm-transition-finance",
+      "title": "Dynamic spillovers between climate risk, energy transition, and sustainable finance: implications for financial markets",
+      "search_date": "2026-09-11",
+      "authors": "Dhoha Mellouli",
+      "year": "2026",
+      "journal": "International Journal of Climate Change Strategies and Management, 18(2), 1–21",
+      "doi": "https://doi.org/10.1108/IJCCSM-11-2025-0433",
+      "citations": "Crossref 3；OpenAlex 尚未可靠解析（2026-12-14）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.emerald.com/ijccsm/article-pdf/18/2/1/11196291/ijccsm-11-2025-0433en.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 2018 年 11 月 7 日至 2024 年 12 月 31 日的日資料，研究全球 CO₂ 指數、WilderHill Clean Energy Index、原油、天然氣、Global X Global Sustainability Leaders ETF 與綠債指數的時變、分位數與頻率連結。中位數 TCI 在疫情前、COVID-19 與俄烏戰爭分別為 17.12%、23.82%、18.03%，下尾則升至 75.19%、75.56%、73.55%；短期 connectedness 17.38 明顯高於長期 4.51。再生能源、循環經濟永續與 CO₂ 多為淨傳送者，綠債與天然氣多為淨接收者。這些結果顯示危機期尾部與短期傳導放大，但不構成危機或能源轉型政策的因果識別。",
+      "tags": [
+        "TVP-VAR",
+        "QVAR",
+        "frequency connectedness",
+        "climate risk",
+        "energy transition",
+        "green bonds"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "綠債/ESG",
+        "碳市場/碳交易",
+        "能源市場"
+      ],
+      "keywords": [
+        "CO2 emissions",
+        "WilderHill Clean Energy Index",
+        "natural gas",
+        "crude oil",
+        "circular economy",
+        "green bonds",
+        "COVID-19"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已逐節核對 Emerald CC BY 4.0 的 21 頁正式 PDF，包括資料、QVAR／TVP-VAR、分位數表、頻率圖、結論與作者限制，並以 Crossref 核對 DOI、作者、卷期頁碼、授權及引用。此筆曾於 2026-09-11 核驗，後因資料重建遺失；本次依原搜尋日修復並升級為全文層級。",
+        "【研究問題與動機】碳排、再生與化石能源、循環經濟永續資產及綠債之間的風險傳導，如何隨時間、熊／正常／牛市狀態與短長投資期限改變？COVID-19 與俄烏戰爭期間是否放大系統連結？",
+        "【研究變數】全球 CO₂ 指數、WilderHill Clean Energy Index（ECO）、原油、天然氣、Global X Global Sustainability Leaders Index ETF 與 Green Bond Index 的調整收盤價及對數日報酬。",
+        "【資料／市場／樣本】全球碳、再生能源、化石能源與永續金融市場；Datastream 日資料，2018-11-07 至 2024-12-31。全文未集中報告對齊後有效樣本量，故填未報告。",
+        "【模型與估計】採 TVP-VAR 動態 connectedness、QVAR-GFEVD 在 τ=0.05／0.50／0.95 比較尾部，以及 1–5 日與 >5 日頻率分解，計算 TCI、TO、FROM、NET 與成對網絡。全文對先驗、遺忘因子、落後期與 horizon 的集中揭露不足。",
+        "【穩健性檢驗】以疫情前、COVID-19、俄烏戰爭三子樣本比較三個分位數，並檢查短／長頻帶方向性是否一致。此設計支持狀態與期限異質性，但全文沒有完整替代窗長、替代資產、分位數網格或超參數敏感度表。",
+        "【主要結果】中位數 TCI 為疫情前 17.12%、COVID-19 23.82%、俄烏 18.03%；下尾分別 75.19%、75.56%、73.55%。整體 connectedness 21.90，其中短期 17.38、長期 4.51。再生能源、循環經濟永續與 CO₂ 多為淨傳送者；綠債、天然氣多為淨接收者。",
+        "【作者提出的限制】作者指出資產集合有限，未含綠色加密貨幣、ESG 指數或農產品；未納入宏觀不確定性、地緣政治風險與投資人情緒；未深入地區異質性，未採多頻帶分解。",
+        "【其他限制】樣本只有六個聚合指數且始於 2018 年；事件子樣本與危機重疊不能識別因果。中位數 TCI 表格標題與文字敘述容易混淆，且方法段對 TVP-VAR、QVAR 與頻率實作的估計細節不足，複製前需向作者確認程式與設定。",
+        "【APA 7】Mellouli, D. (2026). Dynamic spillovers between climate risk, energy transition, and sustainable finance: Implications for financial markets. International Journal of Climate Change Strategies and Management, 18(2), 1–21. https://doi.org/10.1108/IJCCSM-11-2025-0433",
+        "【與美智研究的關聯】5/5。高度重疊氣候風險、再生／化石能源、綠債、QVAR 與頻率連結，可直接作為 CPU×綠色資產 time-frequency QVAR 的比較框架。可借鏡危機子樣本與短期主導；主要差異是未納入 CPU、TVP-VAR-SV 或明確多頻帶 BK，且作者把 CO₂ 指數視作氣候風險代理。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式全文核驗與歷史紀錄修復",
+          "evidence": "資料、方法、表格、頻率圖、結論與限制由 Emerald 21 頁 CC BY 4.0 正式 PDF 核對；保留 2026-09-11 原搜尋日。",
+          "confidence": "high",
+          "source": "Emerald 正式 PDF／Crossref／Git history",
+          "connections": []
+        },
+        {
+          "claim": "【尾部放大】下尾連結遠高於中位數",
+          "evidence": "三事件階段下尾 TCI 為 75.19%、75.56%、73.55%，中位數為 17.12%、23.82%、18.03%。",
+          "confidence": "high",
+          "source": "表 2／結果文字",
+          "connections": []
+        },
+        {
+          "claim": "【期限】短期傳導主導",
+          "evidence": "整體 connectedness 21.90 中，1–5 日占 17.38，>5 日占 4.51。",
+          "confidence": "high",
+          "source": "頻率分解結果",
+          "connections": []
+        },
+        {
+          "claim": "【傳送者】再生能源與循環經濟資產推動風險",
+          "evidence": "ECO 與循環經濟永續資產在多數分位數／頻帶為淨傳送者。",
+          "confidence": "high",
+          "source": "方向性結果／圖 3與圖 6",
+          "connections": []
+        },
+        {
+          "claim": "【接收者】綠債與天然氣多吸收衝擊",
+          "evidence": "兩資產在多數狀態與期限為淨接收者。",
+          "confidence": "high",
+          "source": "方向性結果／結論",
+          "connections": []
+        },
+        {
+          "claim": "【危機】COVID-19 的中位連結最高",
+          "evidence": "中位數 TCI 從疫情前 17.12% 升至 23.82%，俄烏期間回落至 18.03%。",
+          "confidence": "high",
+          "source": "表 2／結果文字",
+          "connections": []
+        },
+        {
+          "claim": "【資料】研究涵蓋六類全球資產",
+          "evidence": "Datastream 日資料從 2018-11-07 至 2024-12-31，包含 CO₂、ECO、油、氣、永續 ETF 與綠債。",
+          "confidence": "high",
+          "source": "資料節",
+          "connections": []
+        },
+        {
+          "claim": "【作者限制】資產、驅動因子與地區維度不足",
+          "evidence": "作者建議加入綠色加密、ESG、農產品、宏觀／地緣風險、情緒與地區異質性。",
+          "confidence": "high",
+          "source": "5.5 Limitations",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】危機期 connectedness 不識別外生效果",
+          "evidence": "TVP-VAR／QVAR／頻率分解描述條件依賴，沒有結構衝擊或反事實設計。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-13-hormuz-commodity-bk",
       "title": "When the Strait Stops: The 2026 Hormuz Crisis and the Frequency Analysis of Commodity Market Connectedness",
