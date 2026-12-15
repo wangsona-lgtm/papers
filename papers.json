@@ -1,6 +1,6 @@
 {
-  "total": 345,
-  "updated": "2026-12-14 20:15:15",
+  "total": 347,
+  "updated": "2026-12-15 20:12:32",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,243 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-15-green-transition-bk-wavelet",
+      "title": "Spillover risk in the green transition: time-frequency connectedness among four major Western economies, green assets, and macroeconomic indicator",
+      "search_date": "2026-12-15",
+      "authors": "Yong Tang; Mrs Faryal; Chin Man Chui; Ifran Khan",
+      "year": "2026",
+      "journal": "Applied Economics, advance online publication, 1–25",
+      "doi": "https://doi.org/10.1080/00036846.2026.2775099",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-15）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.tandfonline.com/doi/full/10.1080/00036846.2026.2775099",
+      "reading_level": "摘要層級",
+      "abstract": "本文檢視美國、加拿大、法國與德國股票市場，以及綠色債券、潔淨能源、傳統債券與美國公債殖利率之間的報酬外溢，採 Baruník–Křehlík 頻率連結與小波相干分析 2016 年 3 月至 2025 年 12 月日資料。總連結度為 63.33%；北美股票是主要淨傳送者，潔淨能源與綠色債券則持續為淨接收者。1–4 日短期成分占絕大多數連結，顯示傳導較接近暫時性情緒而非長期基本面。綠色債券與傳統債券的表現相近，未提供獨特分散效果；潔淨能源對股票衝擊則仍具一定分散價值。這些結果屬連結與共同變動證據，不等同結構因果效果。",
+      "tags": [
+        "Baruník–Křehlík",
+        "frequency connectedness",
+        "wavelet coherence",
+        "green bonds",
+        "clean energy",
+        "green transition"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "潔淨能源",
+        "金融市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "United States",
+        "Canada",
+        "France",
+        "Germany",
+        "conventional bonds",
+        "US Treasury yield",
+        "reciprocal tariffs",
+        "short-term spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；Crossref 已核對題名、作者、期刊、DOI、線上日期與頁碼，公開學術監測頁保存完整出版社摘要。Taylor & Francis 正文端點本次無法合法取得，未繞過存取控制；OpenAlex 於 2026-12-15 尚未解析此 DOI。",
+        "【研究問題與動機】綠色轉型下，主要西方股票、綠色債券、潔淨能源、傳統債券與利率之間的報酬衝擊如何跨市場與跨期間傳遞？綠債與潔淨能源能否提供不同於傳統資產的分散效果？",
+        "【研究變數】美國、加拿大、法國、德國股票市場；綠色債券、潔淨能源、傳統債券，以及美國公債殖利率。摘要未列指數名稱、代碼、到期期限與報酬轉換方式，故不自行補列。",
+        "【資料／市場／樣本】四個主要西方經濟體與全球綠色／傳統資產，日資料，2016 年 3 月至 2025 年 12 月。公開摘要未報告確切起訖日、資料庫、交易日對齊與有效樣本量。",
+        "【模型與估計】採 Baruník–Křehlík（2018）頻率連結框架分解跨資產報酬外溢，並以小波相干檢視時頻共同變動；摘要明示 1–4 日短期區間，但未報告其餘頻帶、VAR 落後期、預測期或滾動窗設定。",
+        "【穩健性檢驗】摘要以綠債對傳統債、綠色債務對綠色股票的方向比較，以及納入 2025 年對等關稅事件提供經濟對照；未公開替代頻帶、替代指數、視窗／預測期、交易時區或正式統計推論，需待全文核對。",
+        "【主要結果】總連結度為 63.33%。北美股票為主要淨傳送者，潔淨能源與綠債為持續淨接收者；1–4 日短期成分占絕大多數總連結。綠債與傳統債券相近，沒有獨特分散效果；潔淨能源相對股票衝擊仍提供分散作用。",
+        "【作者提出的限制】可取得摘要未列作者限制；全文可得後應核對指數選擇、頻帶定義、波動事件設定、統計推論、投資組合評估與限制段落。",
+        "【其他限制】研究沒有分位數或尾部狀態設計，不能直接回答熊市／牛市不對稱；美國公債殖利率與股票收盤時間不同，短期連結可能受時區影響。把短期占比解讀為情緒通道仍屬機制推論，非直接因果辨識。",
+        "【APA 7】Tang, Y., Faryal, M., Chui, C. M., & Khan, I. (2026). Spillover risk in the green transition: Time-frequency connectedness among four major Western economies, green assets, and macroeconomic indicator. Applied Economics, 1–25. Advance online publication. https://doi.org/10.1080/00036846.2026.2775099",
+        "【與美智研究的關聯】4/5。主題直接重疊綠色資產與跨市場風險傳遞，方法重疊 BK 時頻分解，可作為氣候政策不確定性×綠色資產研究的平均狀態基準。可借鏡綠債／潔淨能源角色差異與 1–4 日頻帶；主要差異是沒有 CPU、QVAR、TVP-VAR-SV 或尾部分位數。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式書目加出版社摘要",
+          "evidence": "Crossref 核對 DOI、作者、期刊、日期與頁碼；公開監測頁保存完整摘要，但未取得正文。",
+          "confidence": "high",
+          "source": "Crossref／公開出版社摘要索引",
+          "connections": []
+        },
+        {
+          "claim": "【系統整合】總連結度達 63.33%",
+          "evidence": "摘要直接報告跨股票、綠色與債券資產的 TCI 為 63.33%。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【方向】北美股票是主要淨傳送者",
+          "evidence": "摘要將北美股票辨識為網絡中的主要 net transmitters。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【綠色資產角色】潔淨能源與綠債持續接收衝擊",
+          "evidence": "兩類綠色資產在摘要中均被報告為 persistent net receivers。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【頻率】外溢主要集中於 1–4 日",
+          "evidence": "between-frequency decomposition 顯示短期區間占總連結絕大多數。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【分散】綠債未明顯優於傳統債",
+          "evidence": "摘要指出 green bonds mirror conventional bonds，未提供獨特分散。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【分散】潔淨能源可分散股票衝擊",
+          "evidence": "摘要報告 clean energy 對 equity shocks 仍提供 diversification。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】短期占比不直接證明情緒機制",
+          "evidence": "BK 與 wavelet 衡量預測性／共同變動；摘要未提供外生情緒衝擊識別。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        },
+        {
+          "claim": "【研究延伸】應加入 CPU 與分位數狀態",
+          "evidence": "現有平均頻率結果可作基準，再以 QVAR／TVP-VAR-SV 檢驗尾部與政策不確定性通道。",
+          "confidence": "medium",
+          "source": "研究延伸推論",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-15-sovereign-fiscal-tail-qvar",
+      "title": "Fiscal Risk in the Tails: Quantile Spillovers of Super-Long Sovereign Term Premia Across Major Bond Markets",
+      "search_date": "2026-12-15",
+      "authors": "Hela Mili",
+      "year": "2026",
+      "journal": "Economies, 14(12), Article 633",
+      "doi": "https://doi.org/10.3390/economies14120633",
+      "citations": "Crossref 0；OpenAlex 尚未解析（2026-12-15）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.mdpi.com/2227-7099/14/12/633",
+      "reading_level": "全文精讀",
+      "abstract": "本文研究一國財政風險是否透過超長期主權債券期限溢酬傳至其他先進經濟體，並比較常態與尾部市場狀態。作者將美國、加拿大、英國、德國、法國與日本 25 年期零息殖利率拆為預期短率與期限溢酬，再以 QVAR-GFEVD、24 個財政事件的分位數局部投影及異質變異識別分析。期限溢酬 TCI 由中位數的 51% 升至兩尾的 73–74%，且各分位數均高於預期短率網絡。財政惡化事件使他國期限溢酬兩日內在中位數上升約 2.1 個基點、在第 90 分位上升約 3.9 個基點；效果約兩週內消退。尾部放大方向明確，但因事件僅 16–20 個，上尾與中位數係數差異的正式檢定未達傳統顯著水準，故不宜過度宣稱。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "sovereign bonds",
+        "term premium",
+        "quantile local projections",
+        "identification through heteroskedasticity"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "fiscal risk",
+        "25-year zero-coupon yields",
+        "tail contagion",
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "Germany",
+        "France",
+        "Japan"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已閱讀 MDPI 25 頁 CC BY 4.0 正文，並以 Crossref 核對 DOI、作者、卷期、文章編號、摘要與被引次數。Crossref 未列更新／撤稿關係；OpenAlex 於 2026-12-15 尚未解析此 DOI。",
+        "【研究問題與動機】一國財政惡化是否提高其他主要主權債券的超長期借款成本？傳導是經由預期政策利率或期限溢酬，且在極端殖利率重定價時是否比正常週更強？",
+        "【研究變數】美國、加拿大、英國、德國、法國、日本 25 年期零息殖利率及 ACM affine term-structure model 拆出的預期短率與期限溢酬；另建置 24 個財政事件，依惡化、整頓或模糊方向編碼。",
+        "【資料／市場／樣本】共同日樣本為 2006-10-25 至 2026-06-15，共 5,033 個交易日；連結分析採 1,021 個週變動。殖利率來自六國央行／財政部，Euribor、OECD 與紐約聯準銀行資料用於模型與驗證；事件層包含 20 個財政惡化事件。",
+        "【模型與估計】先以 ACM 模型和五個殖利率主成分拆解 25 年殖利率，再估 QVAR(1) 於 τ=0.10、0.50、0.90，H=10 週 GFEVD、TCI／TO／FROM／NET；動態採 156 週窗。事件層以 pooled quantile local projections、moving-block bootstrap、placebo calendars 與 Rigobon–Sack 異質變異識別。",
+        "【穩健性檢驗】改用 H=5／20、QVAR(2)、排除日本、未拆解殖利率、10 年期、週一／週五取樣、2006–2021／2022–2026 子樣本、τ=0.05／0.95與日資料。另逐一刪除財政事件、排除 2022 英國 mini-budget、加入兩次法國降評，並用安慰劑事件日檢查。",
+        "【主要結果】期限溢酬 TCI 在 τ=0.50 為 51%，兩尾為 73–74%；上尾期限溢酬比預期短率網絡高 8 個百分點。上尾加拿大、美國、德國、法國為淨傳送者，日本 NET=-21.7；但排除日本後西方市場 NET 皆介於 -3.2 至 +1.5，較像共同全球衝擊。外國財政惡化兩日使接收國期限溢酬在 τ=0.50／0.90 上升 2.1／3.9 bp，10 日後不再顯著。",
+        "【作者提出的限制】日本在零利率與殖利率曲線控制期間的 ACM 拆解不可靠；日資料方向受非同步收盤影響，因此以週資料為主。事件數僅 16–20 個，上尾與中位事件係數差異的正式檢定未達傳統顯著水準，作者將尾部放大表述為強烈暗示而非確立。",
+        "【其他限制】樣本只涵蓋六個先進經濟體與單一 25 年期基準，外推至新興市場或較短天期有限。事件方向雖按財政內容而非市場反應編碼，仍可能與同日貨幣／政治消息重疊；row-normalized GFEVD 與接近理論上限的尾部 TCI 也會壓縮動態變異。",
+        "【APA 7】Mili, H. (2026). Fiscal risk in the tails: Quantile spillovers of super-long sovereign term premia across major bond markets. Economies, 14(12), Article 633. https://doi.org/10.3390/economies14120633",
+        "【與美智研究的關聯】3/5。方法重疊 QVAR-GFEVD、尾部角色翻轉與動態網絡，且以事件局部投影補上 connectedness 缺乏因果辨識的弱點；可借鏡 bootstrap、安慰劑日與異質變異識別。主要差異是主題為財政風險與主權期限溢酬，沒有氣候風險、綠色資產、TVP-VAR-SV 或 BK 頻率分解。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法全文精讀",
+          "evidence": "25 頁 CC BY 4.0 正文完整提供資料、模型、表格、穩健性與限制。",
+          "confidence": "high",
+          "source": "MDPI 正式全文／Crossref",
+          "connections": []
+        },
+        {
+          "claim": "【尾部放大】期限溢酬連結由 51% 升至 73–74%",
+          "evidence": "QVAR(1) 的期限溢酬 TCI 在中位數為 51%，第 10／90 分位接近 73–74%。",
+          "confidence": "high",
+          "source": "正文第 5 節",
+          "connections": []
+        },
+        {
+          "claim": "【傳導通道】期限溢酬比預期短率更關鍵",
+          "evidence": "各分位期限溢酬網絡都較預期短率網絡更連結，上尾差距為 8 個百分點。",
+          "confidence": "high",
+          "source": "正文表 2／第 5 節",
+          "connections": []
+        },
+        {
+          "claim": "【區域結構】正常時區域分群、尾部時全球整合",
+          "evidence": "美加與德法在中位數形成兩群，極端週則合併為近對稱全球網絡。",
+          "confidence": "high",
+          "source": "正文第 5.2 節",
+          "connections": []
+        },
+        {
+          "claim": "【日本角色】上尾最大淨接收者",
+          "evidence": "日本上尾 NET=-21.7，且各含日本規格皆維持接收者；作者同時警告其期限結構拆解限制。",
+          "confidence": "medium",
+          "source": "正文第 5.2、6 節",
+          "connections": []
+        },
+        {
+          "claim": "【事件反應】外國財政惡化提高接收國期限溢酬",
+          "evidence": "兩日 pooled quantile local projections 為 2.1 bp（中位）與 3.9 bp（第 90 分位），約十日後消退。",
+          "confidence": "high",
+          "source": "正文表 4／第 5.4 節",
+          "connections": []
+        },
+        {
+          "claim": "【識別】約五分之一來源國衝擊即時傳到各接收國",
+          "evidence": "排除日本後，異質變異識別的期限溢酬係數為 0.21，90% 區間 0.13–0.44。",
+          "confidence": "high",
+          "source": "正文第 5.4 節",
+          "connections": []
+        },
+        {
+          "claim": "【統計界線】事件尾部差異尚未正式確立",
+          "evidence": "上尾與中位事件係數差異因 16–20 個事件而未達傳統顯著水準。",
+          "confidence": "high",
+          "source": "正文第 5.4 節",
+          "connections": []
+        },
+        {
+          "claim": "【方法借鏡】connectedness 可疊加事件識別",
+          "evidence": "QVAR 網絡提供狀態依賴描述，局部投影、安慰劑日與異質變異識別補強機制與因果界線。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-14-food-fuel-quantile-connectedness",
       "title": "Shock Transmission and Systemic Risk in Agricultural Commodity Markets: A Quantile Connectedness Analysis of the Food-Fuel Nexus",
