@@ -1,6 +1,6 @@
 {
-  "total": 347,
-  "updated": "2026-12-15 20:12:32",
+  "total": 349,
+  "updated": "2026-12-16 20:08:30",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,240 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-16-energy-china-crisis-tvp-qvar",
+      "title": "Crisis-Driven Return Spillovers Between Global Energy Commodities and Chinese Sectoral Equities: A TVP-VAR and Quantile Connectedness Approach",
+      "search_date": "2026-12-16",
+      "authors": "Muhammad Munir; Mariem Mejri",
+      "year": "2026",
+      "journal": "Complexity, 2026(1), Article 1888216",
+      "doi": "https://doi.org/10.1155/cplx/1888216",
+      "citations": "Crossref 0；OpenAlex 0（2026-12-16）",
+      "openalex_id": "W7252449066",
+      "openalex_url": "https://openalex.org/W7252449066",
+      "fulltext_url": "https://onlinelibrary.wiley.com/doi/10.1155/cplx/1888216",
+      "reading_level": "摘要層級",
+      "abstract": "本文檢視全球能源與貴金屬商品報酬如何傳至中國能源、金融部門股票，並比較 COVID-19 與俄烏戰爭前後的狀態變化。作者以 2015 年 1 月至 2024 年 10 月日資料，結合 Antonakakis–Chatziantoniou–Gabauer TVP-VAR 與 QVAR connectedness。平均總連結度約 47%，2020 年 3 月短暫升至 66.7%；Brent 與 heating oil 為主要淨傳送者，貴金屬、天然氣及兩個中國部門股多為淨接收者。COVID 期間平均連結度與疫情前無統計差異，俄烏戰爭主要改變傳導方向而非持續推高總量；熊市尾部的能源對股票傳導增強，中國能源股吸收量約倍增。結果屬條件連結證據，不識別單一結構傳導通道。",
+      "tags": [
+        "TVP-VAR",
+        "QVAR",
+        "quantile connectedness",
+        "energy commodities",
+        "Chinese sectoral equities",
+        "moving-block bootstrap"
+      ],
+      "topics": [
+        "能源市場",
+        "金融市場",
+        "地緣政治/國防",
+        "原物料/商品"
+      ],
+      "keywords": [
+        "Brent crude",
+        "heating oil",
+        "natural gas",
+        "precious metals",
+        "COVID-19",
+        "Russia-Ukraine war",
+        "bearish tail"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；Crossref 出版社摘要已核對正式題名、兩位作者、DOI、方法、樣本與主要數值，OpenAlex W7252449066 顯示 gold OA、0 被引且非撤稿。Wiley 正文/XML 端點本次回傳 403，未繞過存取控制。",
+        "【研究問題與動機】全球能源與貴金屬商品衝擊如何傳至中國能源與金融部門股票？COVID-19 與俄烏戰爭是持續提高系統連結，還是只造成短暫尖峰與方向重組？熊市尾部是否放大能源對股票的傳導？",
+        "【研究變數】六個 S&P GSCI total-return 商品指數與兩個 Wind 中國部門股指數。摘要明示 Brent、heating oil、天然氣、貴金屬，以及中國能源與金融股；其餘商品名稱與代碼未逐一報告。",
+        "【資料／市場／樣本】全球能源／貴金屬商品與中國能源、金融部門股，日資料，2015 年 1 月至 2024 年 10 月。正式摘要未報告確切起訖日、資料供應商、交易日對齊及有效樣本量。",
+        "【模型與估計】採 Antonakakis–Chatziantoniou–Gabauer TVP-VAR connectedness，並加入 QVAR 延伸以檢查熊市尾部；以 TCI、TO、FROM、NET 與 pairwise connectedness 描述動態網絡。摘要未公開精確分位數、落後期、預測期與遺忘因子基準值。",
+        "【穩健性檢驗】以 moving-block bootstrap 建立角色信賴區間，並改變落後期、預測期、遺忘因子與原油基準；主要傳送／接收角色維持不變。另比較疫情前、COVID 與俄烏戰爭窗口。",
+        "【主要結果】平均 TCI 約 47%，2020 年 3 月崩跌時短暫升至 66.7%。Brent 與 heating oil 是主要淨傳送者，貴金屬、天然氣與中國兩部門股為淨接收者。COVID 窗口平均 TCI 與疫情前無統計差異；俄烏戰爭改變方向結構而未造成持續總量上升。熊市尾部能源對股票傳導加強，中國能源股吸收約倍增。",
+        "【作者提出的限制】可取得摘要未列獨立限制段落；作者明確提醒，部分市場分割的解釋只與結果一致，connectedness 設計不能識別單一因果通道。",
+        "【其他限制】正式文章與 SSRN 版本 10.2139/ssrn.5709610 在題名、作者集合、變數數量及是否含 QVAR 上均有實質差異，因此未用預印本正文補填正式版專屬欄位。摘要亦未提供頻率分解、氣候政策變數或結構能源衝擊識別。",
+        "【APA 7】Munir, M., & Mejri, M. (2026). Crisis-driven return spillovers between global energy commodities and Chinese sectoral equities: A TVP-VAR and quantile connectedness approach. Complexity, 2026(1), Article 1888216. https://doi.org/10.1155/cplx/1888216",
+        "【與美智研究的關聯】3/5。方法重疊 TVP-VAR、QVAR、尾部角色與危機窗口，可借鏡 bootstrap 推論及『總量未升但方向重組』的事件解讀。主要差異是沒有氣候政策不確定性、綠色資產、TVP-VAR-SV 或 BK 頻率分解。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式出版社摘要核驗",
+          "evidence": "Crossref 出版社摘要提供樣本、模型、數值、方向與穩健性；OpenAlex 核對正式 DOI、OA 與撤稿狀態。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex／Wiley",
+          "connections": []
+        },
+        {
+          "claim": "【系統整合】平均 TCI 約 47%",
+          "evidence": "正式摘要直接報告整體網絡平均總連結度約 47%。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【危機尖峰】2020 年 3 月升至 66.7%",
+          "evidence": "連結度在 COVID 崩跌時短暫尖峰，但非長期維持高檔。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【傳送者】Brent 與 heating oil 主導",
+          "evidence": "兩類石油市場在 bootstrap 信賴區間下仍為主要淨傳送者。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【接收者】中國部門股主要吸收外部衝擊",
+          "evidence": "中國能源與金融股與貴金屬、天然氣同為主要淨接收者。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【事件比較】危機未必持續抬升總量",
+          "evidence": "COVID 平均與疫情前無顯著差異，俄烏戰爭主要改變方向。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【尾部放大】熊市能源對股票傳導更強",
+          "evidence": "QVAR 摘要結果顯示中國能源股吸收量在 bearish states 約倍增。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【版本界線】SSRN 不可替代正式版正文",
+          "evidence": "預印本與正式版在作者、變數數量與方法上有實質差異。",
+          "confidence": "high",
+          "source": "版本關係核驗",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】connectedness 不識別單一通道",
+          "evidence": "研究衡量預測誤差傳導；摘要本身也避免將市場分割解讀為因果。",
+          "confidence": "high",
+          "source": "研究設計評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-16-natural-gas-clean-energy-r2-wavelet",
+      "title": "Time-Varying Connectedness of Decomposed Natural Gas Shocks and Clean Energy Markets: Evidence from R2 Connectedness and Wavelet Coherence Approach",
+      "search_date": "2026-12-16",
+      "authors": "Mohammad Enamul Hoque",
+      "year": "2026",
+      "journal": "Energy Sources, Part B: Economics, Planning, and Policy, 21(1), Article 2738424",
+      "doi": "https://doi.org/10.1080/15567249.2026.2738424",
+      "citations": "Crossref 0；OpenAlex 0（2026-12-16）",
+      "openalex_id": "W7215091955",
+      "openalex_url": "https://openalex.org/W7215091955",
+      "fulltext_url": "https://www.tandfonline.com/doi/full/10.1080/15567249.2026.2738424",
+      "reading_level": "摘要層級",
+      "abstract": "本文將天然氣市場變動拆成供給、需求與風險衝擊，並以 R2 connectedness 區分當期與落後傳導，再用小波相干檢查時頻共同變動。整體連結度屬中等，當期外溢高於落後效果。天然氣供給衝擊是傳至潔淨能源部門的主要來源；生質燃料與太陽能也常為淨傳送者，風能、地熱及天然氣需求／風險衝擊則多為淨接收者。連結度在重大經濟與地緣政治事件期間上升，危機窗口仍顯示供給衝擊與生質燃料持續傳送。這些發現是動態關聯與共同變動證據，不等同結構因果效果。",
+      "tags": [
+        "R2 connectedness",
+        "wavelet coherence",
+        "natural gas shocks",
+        "clean energy",
+        "contemporaneous connectedness",
+        "lagged connectedness"
+      ],
+      "topics": [
+        "能源市場",
+        "潔淨能源",
+        "地緣政治/國防",
+        "金融市場"
+      ],
+      "keywords": [
+        "natural gas supply shock",
+        "natural gas demand shock",
+        "natural gas risk shock",
+        "biofuel",
+        "solar",
+        "wind",
+        "geothermal"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；Crossref 與 Taylor & Francis 期刊目錄已核對題名、作者、DOI、卷期、文章編號與 2026-10-01 線上日期，OpenAlex W7215091955 顯示 0 被引且非撤稿。正式全文/XML 端點回傳 403，未繞過；主要結果以公開學術摘要核對。",
+        "【研究問題與動機】天然氣供給、需求與風險衝擊如何分別傳至潔淨能源部門？當期與落後外溢何者主導，且不同潔淨能源技術在危機期間扮演傳送者或接收者？",
+        "【研究變數】分解後的天然氣供給、需求與風險衝擊，以及生質燃料、太陽能、風能、地熱等潔淨能源市場。摘要未列明確指數、代碼、分解識別方式及報酬轉換。",
+        "【資料／市場／樣本】天然氣與全球潔淨能源金融市場；可取得摘要未報告資料庫、國家範圍、樣本起訖、頻率與有效樣本量，均標示未報告。",
+        "【模型與估計】採 Balli 類 R2 decomposed connectedness，分開 contemporaneous 與 lagged spillovers，並用 wavelet coherence 檢查不同時間尺度的共同變動。摘要未公開落後期、視窗、頻帶與 R2 正規化設定。",
+        "【穩健性檢驗】以危機／事件依賴分析檢查角色是否維持，並以小波相干提供跨方法佐證；可取得摘要未報告替代天然氣衝擊識別、替代指數、窗長或正式 bootstrap 推論。",
+        "【主要結果】整體連結度中等，當期外溢主導落後效果。天然氣供給衝擊是主要傳送來源，生質燃料與太陽能也常傳送衝擊；風能、地熱、天然氣需求與風險衝擊多為接收者。重大經濟與地緣政治事件時連結升高，供給衝擊與生質燃料在危機窗口仍維持傳送角色。",
+        "【作者提出的限制】可取得摘要未列作者限制；全文可得後需核對天然氣衝擊分解、樣本、指數、頻帶、估計參數、統計推論及限制段落。",
+        "【其他限制】沒有公開樣本期與數值 TCI，難以判斷經濟量級與事件外推性；R2 connectedness 與 wavelet coherence 都是條件關聯，天然氣供給衝擊若未由外生工具識別，不能視為結構供給因果。",
+        "【APA 7】Hoque, M. E. (2026). Time-varying connectedness of decomposed natural gas shocks and clean energy markets: Evidence from R2 connectedness and wavelet coherence approach. Energy Sources, Part B: Economics, Planning, and Policy, 21(1), Article 2738424. https://doi.org/10.1080/15567249.2026.2738424",
+        "【與美智研究的關聯】3/5。主題重疊能源轉型與潔淨能源市場，方法可補充 CPU×能源金融研究的當期／落後分解與小波時頻視角。主要差異是沒有 CPU、QVAR、TVP-VAR-SV、BK 頻率 GFEVD 或碳／綠債資產。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】書目與摘要交叉核驗",
+          "evidence": "Crossref、Taylor & Francis 目錄及 OpenAlex 核對正式書目；公開學術摘要提供方法與方向性結果。",
+          "confidence": "high",
+          "source": "Crossref／Taylor & Francis／OpenAlex／公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【總量】整體連結度屬中等",
+          "evidence": "摘要以 moderate overall connectedness 描述系統整合，未公開數值。",
+          "confidence": "medium",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【時序】當期外溢高於落後效果",
+          "evidence": "R2 分解結果直接指出 contemporaneous spillovers dominate lagged effects。",
+          "confidence": "high",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【天然氣通道】供給衝擊是主要傳送者",
+          "evidence": "天然氣供給衝擊向潔淨能源部門傳送最多，危機窗口角色仍維持。",
+          "confidence": "high",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【潔淨能源角色】生質燃料與太陽能偏向傳送",
+          "evidence": "兩類潔淨能源在摘要中經常被辨識為淨衝擊傳送者。",
+          "confidence": "high",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【接收者】風能與地熱主要吸收衝擊",
+          "evidence": "風能、地熱及天然氣需求／風險衝擊多為 net recipients。",
+          "confidence": "high",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【事件敏感】重大事件期間連結尖峰",
+          "evidence": "動態連結在主要經濟與地緣政治事件附近上升。",
+          "confidence": "high",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【跨方法】小波結果支持動態連結",
+          "evidence": "wavelet coherence 對天然氣衝擊與潔淨能源的共同變動提供互補佐證。",
+          "confidence": "medium",
+          "source": "公開學術摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資訊缺口】資料與設定尚未公開核驗",
+          "evidence": "摘要未提供樣本期、頻率、指數、衝擊識別、窗長、頻帶或數值 TCI。",
+          "confidence": "high",
+          "source": "可取得內容盤點",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-15-green-transition-bk-wavelet",
       "title": "Spillover risk in the green transition: time-frequency connectedness among four major Western economies, green assets, and macroeconomic indicator",
