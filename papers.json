@@ -1,6 +1,6 @@
 {
-  "total": 349,
-  "updated": "2026-12-16 20:08:30",
+  "total": 353,
+  "updated": "2026-12-17 20:11:18",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,473 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-17-cpu-green-assets-r2",
+      "title": "Spillover Effects of Climate Policy Uncertainty on Green Assets",
+      "search_date": "2026-12-17",
+      "authors": "Ahmed Bouteska; Le Thanh Ha",
+      "year": "2026",
+      "journal": "Operations Research Letters, 67, Article 107447",
+      "doi": "https://doi.org/10.1016/j.orl.2026.107447",
+      "citations": "Crossref 1；OpenAlex 1（2026-12-17）",
+      "openalex_id": "W7140304051",
+      "openalex_url": "https://openalex.org/W7140304051",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0167637726000441",
+      "reading_level": "摘要層級",
+      "abstract": "本文檢視氣候政策不確定性（CPU）與四類綠色資產的動態報酬連結，並將總連結拆成當期與落後部分。樣本為 2020 年 9 月至 2024 年 3 月月資料，涵蓋氣候債券、低碳能源 ETF、綠色債券 ETF 與藍色經濟 ESG ETF。平均總連結度為 89.07%，其中當期連結 58.89%、落後連結 30.17%；CPU 在當期網絡平均為淨接收者（NET=-11.83），但在 2021 年下半年及 2022 年第 4 季至 2023 年上半年轉為落後衝擊的淨傳送者。結果顯示 CPU 的傳導具有時間延遲與資產異質性，但 R2 連結度衡量的是條件關聯，不能視為結構因果。",
+      "tags": [
+        "climate policy uncertainty",
+        "R2 decomposed connectedness",
+        "contemporaneous connectedness",
+        "lagged connectedness",
+        "green assets",
+        "green bonds"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "潔淨能源",
+        "金融市場"
+      ],
+      "keywords": [
+        "CPU",
+        "PCEBX",
+        "SMOG",
+        "GRNB",
+        "BLUE",
+        "policy lag",
+        "green finance"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；Crossref、OpenAlex W7140304051 與 Elsevier 正式頁面已核對題名、作者、DOI、卷頁、樣本、變數、方法及公開結果。OpenAlex 顯示 1 被引、非撤稿且無合法 OA 全文；未繞過付費牆。",
+        "【研究問題與動機】CPU 如何與綠色資產報酬互相傳導？市場同步反應與延遲反應是否呈現不同方向，且 CPU 對不同綠色資產的風險影響是否具有異質性？",
+        "【研究變數】新聞式 CPU 指數，以及 PIMCO Climate Bond A（PCEBX）、VanEck Low-carbon Energy ETF（SMOG）、VanEck Green Bond ETF（GRNB）與 BNP Paribas Easy ECPI Global ESG Blue Economy ETF（BLUE）的報酬。",
+        "【資料／市場／樣本】涵蓋氣候債券、低碳能源、綠債與藍色經濟 ESG 基金；月資料，2020 年 9 月至 2024 年 3 月。公開摘要與段落未報告資料供應商、確切有效樣本量及缺值處理。",
+        "【模型與估計】採 R2 decomposed connectedness／joint linkage 架構，將總連結度拆成 contemporaneous 與 lagged components，並以 TCI、TO、FROM、NET 描述方向與時間變化。公開內容未列落後期、滾動窗與推論程序。",
+        "【穩健性檢驗】可取得摘要與公開段落未報告替代窗長、替代 CPU、替代基金或 bootstrap／顯著性檢驗，故不推定正文存在未公開的穩健性設計。",
+        "【主要結果】平均 TCI=89.07%，當期 TCI=58.89%，落後 TCI=30.17%，顯示同步共同變動主導總連結。CPU 在當期網絡平均為淨接收者（NET=-11.83），但在 2021 年下半年及 2022Q4–2023H1 為落後連結的淨傳送者；不同綠色資產反應並不一致。",
+        "【作者提出的限制】可取得公開內容未列獨立限制段落；全文可得後仍需核對估計參數、顯著性、各資產完整方向結果與作者自陳限制。",
+        "【其他限制】月頻期間約三年半且僅四檔特定基金，外推至整體綠色資產市場需審慎；高 TCI 主要由當期共同變動構成，可能包含共同因子，R2 連結度不識別外生政策衝擊。",
+        "【APA 7】Bouteska, A., & Ha, L. T. (2026). Spillover effects of climate policy uncertainty on green assets. Operations Research Letters, 67, Article 107447. https://doi.org/10.1016/j.orl.2026.107447",
+        "【與美智研究的關聯】5/5。主題直接重疊 CPU×綠色資產，且當期／落後分解可補充 TVP-VAR-SV＋BK＋QVAR 的傳導時序判讀。主要差異是本文沒有分位數、BK 頻帶或 TVP-VAR-SV，且樣本是四檔基金。可追蹤其 CPU 角色由同步接收轉為延遲傳送的機制。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式書目與出版社公開內容核驗",
+          "evidence": "Crossref、OpenAlex 與 Elsevier 正式頁面一致；OpenAlex 顯示非撤稿，分析未使用付費牆內文。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex／Elsevier",
+          "connections": []
+        },
+        {
+          "claim": "【系統整合】平均 TCI 達 89.07%",
+          "evidence": "出版社公開結果直接報告近九成預測變異來自跨變數連結。",
+          "confidence": "high",
+          "source": "Elsevier 公開結果段落",
+          "connections": []
+        },
+        {
+          "claim": "【時序分解】當期連結高於落後連結",
+          "evidence": "當期 TCI 58.89%，落後 TCI 30.17%，同步共同變動占主要部分。",
+          "confidence": "high",
+          "source": "Elsevier 公開結果段落",
+          "connections": []
+        },
+        {
+          "claim": "【角色反轉】CPU 同步接收、延遲傳送",
+          "evidence": "CPU 當期 NET=-11.83，但在指定 2021 與 2022–2023 窗口成為落後衝擊傳送者。",
+          "confidence": "high",
+          "source": "出版社摘要與 highlights",
+          "connections": []
+        },
+        {
+          "claim": "【資產異質性】CPU 影響不是均一的",
+          "evidence": "四檔氣候債、低碳能源、綠債及藍色經濟基金呈現不同風險反應。",
+          "confidence": "high",
+          "source": "出版社摘要",
+          "connections": []
+        },
+        {
+          "claim": "【樣本邊界】僅涵蓋四檔基金",
+          "evidence": "資產集合為 PCEBX、SMOG、GRNB 與 BLUE，並非完整綠色資產市場。",
+          "confidence": "high",
+          "source": "Elsevier 資料段落",
+          "connections": []
+        },
+        {
+          "claim": "【政策訊號】延遲效果值得獨立建模",
+          "evidence": "CPU 的傳送角色集中於特定落後窗口，若只看同步連結會遺漏方向變化。",
+          "confidence": "medium",
+          "source": "基於公開結果的研究設計判讀",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】R2 連結度不等同外生政策效果",
+          "evidence": "模型分解共同變動與預測連結，未見外生工具或結構衝擊識別。",
+          "confidence": "high",
+          "source": "方法評估",
+          "connections": []
+        },
+        {
+          "claim": "【研究銜接】可作為 CPU×綠色資產的時序基準",
+          "evidence": "與美智研究共享 CPU 與綠色資產核心問題，但可由 QVAR／BK 進一步辨識尾部與頻帶。",
+          "confidence": "high",
+          "source": "研究關聯評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-17-green-sector-qvar",
+      "title": "Connectedness Among Green Sectoral Equities Under Extreme and Normal Market Conditions: Evidence from a Quantile VAR Approach",
+      "search_date": "2026-12-17",
+      "authors": "Nasir Nadeem; Imran Abbas Jadoon; Faheem Aslam; Paulo Ferreira",
+      "year": "2026",
+      "journal": "Portuguese Economic Journal, 25(3), 387–413",
+      "doi": "https://doi.org/10.1007/s10258-026-00293-4",
+      "citations": "Crossref 0；OpenAlex 0（2026-12-17）",
+      "openalex_id": "W7171374720",
+      "openalex_url": "https://openalex.org/W7171374720",
+      "fulltext_url": "https://link.springer.com/content/pdf/10.1007/s10258-026-00293-4.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以 12 個 NASDAQ OMX 綠色經濟部門指數的日報酬，評估正常、熊市與牛市狀態下的分位數連結。樣本涵蓋 2010 年 10 月 15 日至 2023 年 9 月 30 日；QVAR 使用 τ=0.05、0.50、0.95、AIC 選定一階落後、20 日預測期與 200 日滾動窗。靜態 TCI 在中位數為 77.44%，下尾為 89.39%，上尾為 88.89%，顯示兩端顯著高於正常狀態且下尾略強。正常與上尾由能源效率、水與回收偏向傳送；下尾則由能源效率、綠色運輸與照明主導。生質／潔淨燃料、自然資源與健康生活在各狀態多為接收者。結果經 150／250 日窗與 0.10／0.90 分位數敏感度檢查維持。",
+      "tags": [
+        "QVAR",
+        "quantile connectedness",
+        "green sector equities",
+        "tail risk",
+        "rolling window",
+        "relative tail dependence"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "潔淨能源",
+        "氣候風險/政策",
+        "金融市場"
+      ],
+      "keywords": [
+        "NASDAQ OMX Green Economy",
+        "energy efficiency",
+        "green transportation",
+        "bio/clean fuels",
+        "water",
+        "recycling",
+        "bearish tail"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已核讀 Springer 27 頁正式 OA PDF，並以 Crossref 與 OpenAlex W7171374720 核對書目。OpenAlex 顯示 hybrid OA、0 被引、非撤稿；PDF 為出版社合法公開版本。",
+        "【研究問題與動機】12 個綠色經濟部門股票在正常、極端下跌與極端上漲狀態的風險連結是否不同？哪些部門在各狀態傳送或吸收衝擊，危機又如何改變動態 TCI？",
+        "【研究變數】NASDAQ OMX 12 個綠色經濟部門指數：先進材料、能源效率、生質／潔淨燃料、綠建築、照明、綠色運輸、健康生活、自然資源、污染減量、再生能源發電、回收與水。以美元日收盤價取對數差分報酬。",
+        "【資料／市場／樣本】Investing.com 公開日資料，2010-10-15 至 2023-09-30；12 個指數具一致期間且採 point-in-time 成分以降低存續偏誤。原文未報告確切有效樣本量。",
+        "【模型與估計】Chatziantoniou 類 QVAR connectedness；τ=0.05、0.50、0.95，一階落後由 AIC 選定，20 日預測期。動態分析基準為 200 日滾動窗，計算 TCI、TO、FROM、NET、pairwise 與上下尾 TCI 差。",
+        "【穩健性檢驗】ADF 與 VAR eigenvalue stability 支持平穩與穩定；將滾動窗改為 150 與 250 日、極端分位數改為 0.10 與 0.90，主要連結型態及尾部結論維持。",
+        "【主要結果】TCI 在 τ=0.50、0.05、0.95 分別為 77.44%、89.39%、88.89%，呈 U 形且下尾略高。正常／上尾的主要淨傳送者是能源效率、水與回收；下尾為能源效率、綠色運輸與照明。生質／潔淨燃料、自然資源與健康生活跨狀態多為接收者。COVID-19 後中位數 TCI 一度回升至約 94%。",
+        "【作者提出的限制】只用 NASDAQ OMX 綠色部門股；未納入 S&P／MSCI ESG、綠債等其他綠色資產；沒有正式因果分析，亦未獨立估計結構轉折。作者建議擴充資產類別、因果與結構轉折設計。",
+        "【其他限制】滾動 QVAR 對窗長與危機重疊仍敏感；事件與 TCI 同步只能解讀為相符而非事件造成。研究沒有 CPU、碳價、頻率分解或 TVP-VAR-SV，部門指數亦可能共享市場與政策共同因子。",
+        "【APA 7】Nadeem, N., Jadoon, I. A., Aslam, F., & Ferreira, P. (2026). Connectedness among green sectoral equities under extreme and normal market conditions: Evidence from a quantile VAR approach. Portuguese Economic Journal, 25(3), 387–413. https://doi.org/10.1007/s10258-026-00293-4",
+        "【與美智研究的關聯】4/5。直接重疊綠色資產、QVAR、尾部角色與危機動態，可借鏡 0.05／0.95 分位數、relative tail dependence 及窗長敏感度。主要差異是沒有 CPU、BK 時頻、TVP-VAR-SV 或跨資產網絡；可作為綠色資產內部網絡的比較組。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式 OA 全文核驗",
+          "evidence": "27 頁 Springer 正式 PDF 提供資料、模型、表格、穩健性與限制；Crossref／OpenAlex 核對書目及撤稿狀態。",
+          "confidence": "high",
+          "source": "Springer PDF／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【尾部放大】兩端 TCI 均高於中位數",
+          "evidence": "TCI 為 77.44%（0.50）、89.39%（0.05）、88.89%（0.95）。",
+          "confidence": "high",
+          "source": "正式全文 Tables 1–3",
+          "connections": []
+        },
+        {
+          "claim": "【不對稱】熊市尾部略強於牛市尾部",
+          "evidence": "下尾 TCI 比上尾高 0.50 個百分點，動態上下尾差也多在壓力期偏向下尾。",
+          "confidence": "high",
+          "source": "正式全文 Fig. 2–4",
+          "connections": []
+        },
+        {
+          "claim": "【狀態角色】綠色運輸與照明在下尾轉為傳送者",
+          "evidence": "兩部門由正常狀態的接收角色轉為熊市主要傳送者，顯示方向依狀態改變。",
+          "confidence": "high",
+          "source": "正式全文 Tables 1–3",
+          "connections": []
+        },
+        {
+          "claim": "【穩定傳送】能源效率跨狀態具系統重要性",
+          "evidence": "能源效率在正常、上尾與下尾皆位居主要正 NET／高 TO 部門。",
+          "confidence": "high",
+          "source": "正式全文",
+          "connections": []
+        },
+        {
+          "claim": "【穩定接收】三類部門提供相對分散潛力",
+          "evidence": "生質／潔淨燃料、自然資源與健康生活在三種狀態均是低連結淨接收者。",
+          "confidence": "high",
+          "source": "正式全文",
+          "connections": []
+        },
+        {
+          "claim": "【危機動態】COVID-19 時中位數 TCI 約 94%",
+          "evidence": "2020 年 3 月後正常狀態 TCI 快速回升並在年內維持高位。",
+          "confidence": "high",
+          "source": "正式全文 Fig. 3",
+          "connections": []
+        },
+        {
+          "claim": "【穩健性】窗長與尾部分位數替代不改主結論",
+          "evidence": "150／250 日窗及 0.10／0.90 分位數敏感度分析維持相似型態。",
+          "confidence": "high",
+          "source": "正式全文 Section 4.4",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】事件敘事不是結構識別",
+          "evidence": "作者明列未做正式因果與結構轉折分析，因此危機對應應視為描述性證據。",
+          "confidence": "high",
+          "source": "正式全文限制段落",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-17-higher-moment-energy-carbon-stock",
+      "title": "Risk Beyond Volatility: Probing Spillovers and Investment Strategy in the Energy-Carbon-Stock System",
+      "search_date": "2026-12-17",
+      "authors": "Jinxin Cui; Mohammad Zoynul Abedin; Aktham Maghyereh",
+      "year": "2026",
+      "journal": "Journal of Commodity Markets, 43, Article 100574",
+      "doi": "https://doi.org/10.1016/j.jcomm.2026.100574",
+      "citations": "Crossref 3；OpenAlex 5（2026-12-17）",
+      "openalex_id": "W7171644213",
+      "openalex_url": "https://openalex.org/W7171644213",
+      "fulltext_url": "https://cronfa.swansea.ac.uk/Record/cronfa72575/Download/72575__37497__6c919d1c40b044f9ad09a53e37ce987a.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以能源、EU 碳權與 G7 股市的日資料，將風險連結從波動擴充至偏態與峰度，並評估最小連結投資組合與 CPU、GPR、EPU 的影響。樣本為 2013 年 1 月 2 日至 2024 年 2 月 9 日、每列 2,740 筆。TVP-VAR extended joint connectedness 的總波動、偏態與峰度連結分別為 67.15%、51.59%、48.01%；EUA、再生能源、WTI 與天然氣多為接收者，法國與美國股市則主導不同風險矩的傳送。CPU 對總波動連結的 GARCH-MIDAS 係數為 0.7166（5% 顯著），對總峰度連結的係數 26.067，且峰度影響強於波動與偏態。最小峰度連結組合的整體避險效果最佳。這些 CPU 結果屬混頻長期關聯與預測因果，不是外生政策衝擊的結構識別。",
+      "tags": [
+        "TVP-VAR extended joint connectedness",
+        "higher moments",
+        "GARCH-MIDAS-Uncertainty",
+        "causality-in-quantiles",
+        "minimum connectedness portfolio",
+        "climate policy uncertainty"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "能源市場",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "CPU",
+        "GPR",
+        "EPU",
+        "EUA futures",
+        "G7 equities",
+        "skewness spillover",
+        "kurtosis spillover"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；已核讀 Swansea University 60 頁合法 CC BY 作者接受稿，並以 Crossref、OpenAlex W7171644213 與正式 DOI 核對。OpenAlex 顯示 green OA、5 被引、非撤稿；Crossref 被引 3。",
+        "【研究問題與動機】能源—碳—G7 股市的波動、偏態與峰度如何互相傳導？危機是否改變高階矩連結與投資組合效果？GPR、CPU 與各國 EPU 是否預測總連結？",
+        "【研究變數】WTI、ICE Dutch TTF 天然氣、Rotterdam coal、S&P Global Clean Energy、S&P Renewable Energy and Clean Technology、EUA futures，以及加拿大、法國、德國、義大利、日本、英國、美國 MSCI 股指；另含 GPR、CPU、全球與 G7 EPU。",
+        "【資料／市場／樣本】S&P Global、Investing.com 與 Choice Financial Database 日資料，2013-01-02 至 2024-02-09；每列 2,740 筆。涵蓋 2014 油價、2018 美中貿易、COVID-19、俄烏戰爭與 2023 以哈戰爭。",
+        "【模型與估計】以 ex-post 波動、偏態、峰度建立 TVP-VAR extended joint connectedness；建構雙變量與多變量 minimum connectedness portfolios；以 nonparametric causality-in-quantiles 檢查 GPR，以 GARCH-MIDAS-Uncertainty（36 個月權重窗）估計 CPU／EPU 對總連結的混頻長期關聯。",
+        "【穩健性檢驗】ADF 與 PP 顯示各報酬平穩，TVP-VAR 同時比較三個風險矩、靜態與動態方向；投資組合以雙變量與多變量、不同風險矩交叉檢查。接受稿未見獨立的替代窗長、替代 CPU 或樣本分割敏感度章節。",
+        "【主要結果】總波動、偏態、峰度 TCI 分別為 67.15%、51.59%、48.01%。EUA、再生能源、WTI 與天然氣多為接收者；美國主導波動傳送，法國主導高階矩傳送。CPU 對總波動係數 0.7166（5% 顯著），對峰度係數 26.067 且影響最強；最小峰度連結組合整體避險最佳。",
+        "【作者提出的限制】作者僅在結尾提出後續方向：應把高階矩連結擴展至不同時間／頻譜尺度與正常／極端市場狀態；未另列完整限制清單。",
+        "【其他限制】CPU／EPU 的 GARCH-MIDAS 係數與 causality-in-quantiles 屬預測關聯，沒有外生工具或政策事件識別；多市場採不同資料源，且 36 個月權重窗及 ex-post 高階矩估計可能影響結果。作者接受稿亦可能與出版社排版版有非實質差異。",
+        "【APA 7】Cui, J., Abedin, M. Z., & Maghyereh, A. (2026). Risk beyond volatility: Probing spillovers and investment strategy in the energy-carbon-stock system. Journal of Commodity Markets, 43, Article 100574. https://doi.org/10.1016/j.jcomm.2026.100574",
+        "【與美智研究的關聯】4/5。直接含 CPU、TVP-VAR connectedness、能源／碳／綠能與 G7 股票，且把尾部風險延伸到偏態與峰度。可借鏡 CPU 混頻驅動模型、危機比較及高階矩投組；主要差異是未採 QVAR、BK 頻率 GFEVD 或 TVP-VAR-SV，CPU 也不是網絡內生節點。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】合法作者接受稿全文核驗",
+          "evidence": "Swansea CC BY 60 頁 AAM 提供完整方法、資料、表格與結論；正式 DOI、作者及卷頁經 Crossref／OpenAlex 核對。",
+          "confidence": "high",
+          "source": "Swansea AAM／Crossref／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "【風險矩差異】波動連結高於偏態與峰度",
+          "evidence": "TCI 分別為 67.15%、51.59% 與 48.01%，顯示不同風險矩不應合併解讀。",
+          "confidence": "high",
+          "source": "全文 Tables 2–4",
+          "connections": []
+        },
+        {
+          "claim": "【傳送核心】美國傳波動、法國傳高階矩",
+          "evidence": "美國在波動網絡居首，法國在偏態與峰度網絡為主要淨傳送者。",
+          "confidence": "high",
+          "source": "全文",
+          "connections": []
+        },
+        {
+          "claim": "【接收角色】EUA 與多數能源資產吸收風險",
+          "evidence": "EUA、再生能源、WTI 與天然氣在三類風險矩多為淨接收者。",
+          "confidence": "high",
+          "source": "全文 Tables 2–4",
+          "connections": []
+        },
+        {
+          "claim": "【CPU 關聯】CPU 正向對應總波動連結",
+          "evidence": "GARCH-MIDAS-Uncertainty 的 CPU 係數 0.7166，於 5% 水準顯著。",
+          "confidence": "high",
+          "source": "全文 Table 8",
+          "connections": []
+        },
+        {
+          "claim": "【尾部風險】CPU 對峰度連結影響最強",
+          "evidence": "CPU 對總峰度連結係數 26.067，明顯高於其波動與偏態結果。",
+          "confidence": "high",
+          "source": "全文 Table 10",
+          "connections": []
+        },
+        {
+          "claim": "【投組效果】最小峰度連結組合整體最佳",
+          "evidence": "多變量比較顯示 minimum kurtosis connectedness 對多數資產的避險改善最大。",
+          "confidence": "high",
+          "source": "全文 portfolio analysis",
+          "connections": []
+        },
+        {
+          "claim": "【事件異質性】不同危機作用於不同風險矩",
+          "evidence": "COVID-19 主要推動波動連結，Brexit 與俄烏戰爭對高階矩更明顯。",
+          "confidence": "high",
+          "source": "全文動態分析",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】預測因果不等於政策外生識別",
+          "evidence": "causality-in-quantiles 與 GARCH-MIDAS 沒有工具變數或外生事件設計。",
+          "confidence": "high",
+          "source": "方法評估",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-17-energy-security-cpu-transition-risk",
+      "title": "Energy Security, Climate Policy Uncertainty, and Climate Transition Risk: A Mixed-Frequency Multi-Dimensional Spillover Analysis",
+      "search_date": "2026-12-17",
+      "authors": "Xinfei Ge; Dequn Zhou; Liangpeng Wu; Qingyuan Zhu",
+      "year": "2026",
+      "journal": "Energy Policy, 211, Article 115091",
+      "doi": "https://doi.org/10.1016/j.enpol.2026.115091",
+      "citations": "Crossref 7；OpenAlex 8（2026-12-17）",
+      "openalex_id": "W7124939707",
+      "openalex_url": "https://openalex.org/W7124939707",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S030142152600025X",
+      "reading_level": "摘要層級",
+      "abstract": "本文研究能源安全、氣候政策不確定性（CPU）與氣候轉型風險之間的多維度、混頻外溢。作者先以 mixed-frequency dynamic factor model 建構或整合能源安全資訊，再進行靜態與動態的多維混頻 spillover 分析。公開摘要顯示，中國能源安全在 2009–2020 年明顯波動，並以 CSI 能源指數作比較；CPU 為系統淨傳送者，能源安全與氣候轉型風險則為淨接收者。短期外溢有限，中期互動轉強；轉型風險雖受政策驅動，其作用較即時政策衝擊滯後且持續較久。結果支持政策不確定性在系統中居主導角色，但公開摘要未提供 TCI 數值、完整頻帶界線與結構因果識別。",
+      "tags": [
+        "climate policy uncertainty",
+        "climate transition risk",
+        "energy security",
+        "mixed-frequency dynamic factor model",
+        "multi-dimensional spillover",
+        "time horizon"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "CPU",
+        "CTRI",
+        "China energy security",
+        "CSI energy index",
+        "mixed frequency",
+        "medium-term spillover"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；Crossref、OpenAlex W7124939707 與 Elsevier 正式摘要已核對題名、四位作者、DOI、卷頁、方法及方向性結果。OpenAlex 顯示 8 被引、非撤稿且 closed OA；未繞過付費牆。",
+        "【研究問題與動機】能源安全、CPU 與氣候轉型風險如何互相傳導？其主導角色與傳導路徑是否隨時間尺度改變，政策衝擊與轉型風險是否存在不同延遲？",
+        "【研究變數】中國能源安全綜合指標、CPU 與 climate transition risk index（CTRI）；另以 CSI 能源指數比較能源安全指標的變動。公開摘要未列各子指標及精確定義。",
+        "【資料／市場／樣本】研究聚焦中國能源安全與全球／政策型氣候風險；摘要明示能源安全在 2009–2020 年的波動分析，但未完整報告 CPU／CTRI 起訖、原始資料庫、各序列頻率與有效樣本量。",
+        "【模型與估計】結合 mixed-frequency dynamic factor model 與 multi-dimensional、mixed-frequency spillover analysis，進行靜態、動態與不同時間尺度的方向連結比較。公開摘要未列落後期、窗長、頻帶界線與 TCI 正規化細節。",
+        "【穩健性檢驗】以 CSI energy index 對中國能源安全波動作比較驗證；可取得摘要未報告替代 CPU／CTRI、替代混頻設定、bootstrap 或樣本外檢查。",
+        "【主要結果】CPU 是系統淨傳送者，能源安全與 CTRI 是淨接收者；短期外溢較有限，中期連結轉強。轉型風險的影響相對政策即時效果更慢，但延續時間更長，顯示政策不確定性與轉型風險具有不同時序。",
+        "【作者提出的限制】可取得摘要未列作者限制；全文可得後需核對能源安全指標建構、頻帶、混頻對齊、數值 TCI、推論與限制段落。",
+        "【其他限制】摘要只明示中國能源安全的 2009–2020 期間，其他變數的完整樣本資訊不足；沒有可核對的數值 TCI、分位數或資產層級角色。多維 spillover 描述預測關聯，不能直接證成 CPU 對能源安全的結構因果。",
+        "【APA 7】Ge, X., Zhou, D., Wu, L., & Zhu, Q. (2026). Energy security, climate policy uncertainty, and climate transition risk: A mixed-frequency multi-dimensional spillover analysis. Energy Policy, 211, Article 115091. https://doi.org/10.1016/j.enpol.2026.115091",
+        "【與美智研究的關聯】4/5。直接重疊 CPU、動態外溢與時間尺度，可借鏡『短期有限、中期增強、轉型風險延遲』的機制假說。主要差異是研究對象為能源安全／轉型風險而非綠色資產，亦未採 QVAR、BK、TVP-VAR-SV 或尾部連結。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式摘要交叉核驗",
+          "evidence": "Crossref、OpenAlex 與 Elsevier 正式摘要一致；OpenAlex 顯示非撤稿，正文受付費牆限制。",
+          "confidence": "high",
+          "source": "Crossref／OpenAlex／Elsevier",
+          "connections": []
+        },
+        {
+          "claim": "【網絡角色】CPU 是淨傳送者",
+          "evidence": "正式摘要將 CPU 描述為主導系統波動的淨衝擊傳送來源。",
+          "confidence": "high",
+          "source": "Elsevier 摘要",
+          "connections": []
+        },
+        {
+          "claim": "【接收角色】能源安全與轉型風險吸收衝擊",
+          "evidence": "兩項變數在公開摘要中被辨識為淨接收者。",
+          "confidence": "high",
+          "source": "Elsevier 摘要",
+          "connections": []
+        },
+        {
+          "claim": "【時間尺度】中期外溢強於短期",
+          "evidence": "摘要指出短期傳導有限，互動在中期逐步增強。",
+          "confidence": "high",
+          "source": "Elsevier 摘要",
+          "connections": []
+        },
+        {
+          "claim": "【延遲機制】轉型風險反應較慢但持續較久",
+          "evidence": "轉型風險雖由政策驅動，影響落後於即時政策效果並延續更長。",
+          "confidence": "high",
+          "source": "Elsevier 摘要",
+          "connections": []
+        },
+        {
+          "claim": "【比較驗證】能源安全指標與 CSI 能源指數對照",
+          "evidence": "作者以 CSI energy index 比較中國能源安全在 2009–2020 年的波動。",
+          "confidence": "high",
+          "source": "Elsevier 摘要",
+          "connections": []
+        },
+        {
+          "claim": "【資訊缺口】摘要未提供數值 TCI",
+          "evidence": "公開內容只有方向與時間尺度結論，沒有可核對的連結量級。",
+          "confidence": "high",
+          "source": "可得內容審核",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】多維 spillover 不是外生政策識別",
+          "evidence": "可得方法描述未見工具變數、自然實驗或結構政策衝擊。",
+          "confidence": "high",
+          "source": "方法評估",
+          "connections": []
+        },
+        {
+          "claim": "【研究銜接】可形成 CPU 傳導的期限假說",
+          "evidence": "短期、中期與延遲轉型風險結果可供 BK／QVAR 設計檢驗，但不能直接移植其量級。",
+          "confidence": "medium",
+          "source": "研究關聯評估",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-16-energy-china-crisis-tvp-qvar",
       "title": "Crisis-Driven Return Spillovers Between Global Energy Commodities and Chinese Sectoral Equities: A TVP-VAR and Quantile Connectedness Approach",
