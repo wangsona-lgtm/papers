@@ -1,6 +1,6 @@
 {
-  "total": 357,
-  "updated": "2026-12-19 20:05:21",
+  "total": 360,
+  "updated": "2026-12-20 20:40:04",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,355 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-20-factor-adjusted-green-finance",
+      "title": "Spillovers or Common Shocks? Factor-Adjusted Evidence on the Systemic Role of Green Finance",
+      "search_date": "2026-12-20",
+      "authors": "Zhihui Lv; Xin He; Wing-Keung Wong",
+      "year": "2026",
+      "journal": "Research in International Business and Finance, 92, Article 103697",
+      "doi": "https://doi.org/10.1016/j.ribaf.2026.103697",
+      "citations": "OpenAlex 0；Crossref 精確查詢受 429 限流（2026-12-20）",
+      "openalex_id": "W7225623262",
+      "openalex_url": "https://openalex.org/W7225623262",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0275531926004277",
+      "reading_level": "摘要層級",
+      "abstract": "本文重新檢驗綠色金融資產在國際多資產系統中的風險角色，核心問題是原始報酬連結究竟反映跨市場溢出，還是可觀測與潛在共同因子。作者先移除共同曝險，再以正負報酬分解與 QVAR 比較尾部狀態，並用可解釋提升機（EBM）辨識淨溢出的非線性宏觀條件。官方摘要與重點顯示，共同因子解釋相當部分連結，但殘差溢出仍存在；因子調整會重新配置若干資產的傳送／接收角色，負向報酬與上下尾均放大連結，能源價格與貿易條件是淨溢出的重要非線性預測因子。因未取得合法完整全文，樣本期間、頻率、資產清單與數值結果均不超出公開資訊推斷。",
+      "tags": [
+        "QVAR",
+        "factor-adjusted connectedness",
+        "positive-negative decomposition",
+        "Explainable Boosting Machine",
+        "green finance",
+        "common shocks"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "潔淨能源",
+        "金融市場"
+      ],
+      "keywords": [
+        "green bonds",
+        "clean energy equities",
+        "sustainability indices",
+        "energy-carbon markets",
+        "latent factors",
+        "SHAP",
+        "PDP"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 DOI 內容協商、ScienceDirect 公開摘要／重點與 OpenAlex 核驗。OpenAlex W7225623262 顯示 0 被引、is_retracted=false、closed access；Crossref REST 在本次執行持續回傳 429，故不虛構 Crossref 被引數。",
+        "【研究問題與動機】綠債、潔淨能源與永續指數的高連結究竟是資產間資訊傳遞，還是共同市場曝險？移除可觀測與潛在因子後，綠色資產的淨傳送／接收角色與尾部連結是否仍成立？",
+        "【研究變數】公開摘要列出綠債、潔淨能源股票、永續投資指數、傳統金融資產、能源與碳市場；另以能源價格、貿易條件等宏觀金融條件解釋淨溢出。完整指標名稱與定義未公開，填未報告。",
+        "【資料／市場／樣本】國際多資產市場；樣本期間、頻率、國家／市場細目與樣本量在可存取摘要中均未報告，故不由題名或引用文獻推測。",
+        "【模型與估計】先以可觀測因子與潛在因子分離共同成分與殘差報酬，再比較原始／因子調整連結；結合正負報酬分解與 QVAR 檢查方向不對稱及上下尾狀態，並以 EBM 解釋淨溢出的非線性條件。",
+        "【穩健性檢驗】公開資訊明確提到以替代機器學習模型的 SHAP 與 PDP 驗證 EBM 形狀與交互作用；其他因子數、QVAR 分位數、視窗、預測期或替代資產檢查未報告。",
+        "【主要結果】共同因子解釋大部分但非全部連結；移除潛在共同成分會實質改變若干資產的淨風險角色。負向報酬與上下尾均放大連結，而能源價格與貿易條件是淨溢出的主要非線性預測因子。摘要未提供 TCI、NET 或顯著性數值。",
+        "【作者提出的限制】可存取摘要未列作者限制，填未報告；本文將綠債、潔淨能源與以 ESG 篩選的永續指數共同置於廣義綠色金融框架，但也承認這些資產的經濟功能不同。",
+        "【其他限制】潛在因子的數目與旋轉、可觀測因子選擇及殘差化順序都可能改變剩餘連結；EBM／SHAP／PDP 是預測與解釋工具，不能把非線性關聯寫成因果。缺乏全文也使本筆記不能判斷樣本外與交易成本檢驗。",
+        "【APA 7】Lv, Z., He, X., & Wong, W.-K. (2026). Spillovers or common shocks? Factor-adjusted evidence on the systemic role of green finance. Research in International Business and Finance, 92, Article 103697. https://doi.org/10.1016/j.ribaf.2026.103697",
+        "【與美智研究的關聯】5/5。本文直接提醒 CPU×綠色資產 QVAR／BK 研究必須區分共同氣候—市場因子與殘差傳導。可借鏡原始與因子調整連結的並列、正負報酬分解、尾部比較及可解釋 ML；主要差異是公開摘要未顯示 CPU、TVP-VAR-SV 或 BK 頻帶。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級核驗",
+          "evidence": "DOI 書目、ScienceDirect 公開摘要／重點與 OpenAlex 題名作者一致，但未取得合法全文。",
+          "confidence": "mid",
+          "source": "ScienceDirect／DOI／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "共同因子解釋相當部分表面連結",
+          "evidence": "官方重點指出 common factors explain much of connectedness，但殘差溢出仍存在。",
+          "confidence": "mid",
+          "source": "官方摘要與重點",
+          "connections": []
+        },
+        {
+          "claim": "因子調整會改變部分資產風險角色",
+          "evidence": "潛在因子過濾後若干資產的淨傳送／接收配置被重新分配。",
+          "confidence": "mid",
+          "source": "官方重點",
+          "connections": []
+        },
+        {
+          "claim": "殘差跨市場依賴仍未消失",
+          "evidence": "共同曝險被分離後仍保留 residual cross-market dependence。",
+          "confidence": "mid",
+          "source": "官方摘要",
+          "connections": []
+        },
+        {
+          "claim": "負向報酬與兩端尾部均放大連結",
+          "evidence": "官方重點同時區分 return-direction asymmetry 與 tail-state dependence。",
+          "confidence": "mid",
+          "source": "官方摘要與重點",
+          "connections": []
+        },
+        {
+          "claim": "能源價格與貿易條件具有非線性預測力",
+          "evidence": "EBM 結果把兩者列為綠色金融淨溢出的關鍵非線性條件。",
+          "confidence": "mid",
+          "source": "官方重點",
+          "connections": []
+        },
+        {
+          "claim": "綠色金融資產不是同質類別",
+          "evidence": "研究分開討論綠債、潔淨能源與永續指數的融資及資產定價功能。",
+          "confidence": "mid",
+          "source": "官方公開導論",
+          "connections": []
+        },
+        {
+          "claim": "SHAP 與 PDP 僅屬模型驗證工具",
+          "evidence": "兩者用來對照替代 ML 模型，不能建立宏觀變數到 NET 的結構因果。",
+          "confidence": "mid",
+          "source": "官方摘要／方法敘述",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】調整後 connectedness 仍是預測依賴",
+          "evidence": "因子過濾降低共同衝擊混淆，但沒有外生識別，不能直接稱為真正傳染或因果溢出。",
+          "confidence": "mid",
+          "source": "方法設計的可辨識範圍",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-20-china-monetary-policy-qvar-bk",
+      "title": "Quantitative Measure and Dynamic Linkage of Financial Risk Spillover in the Real Estate and Municipal Bond Market: Examining the Impact of Monetary Policy Shocks",
+      "search_date": "2026-12-20",
+      "authors": "Li Wang; Zhan Fa; Minghui Wang; Yamin Li",
+      "year": "2026",
+      "journal": "Research in International Business and Finance, 92, Article 103652",
+      "doi": "https://doi.org/10.1016/j.ribaf.2026.103652",
+      "citations": "OpenAlex 0；Crossref 精確查詢受 429 限流（2026-12-20）",
+      "openalex_id": "W7220747734",
+      "openalex_url": "https://openalex.org/W7220747734",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S027553192600382X",
+      "reading_level": "摘要層級",
+      "abstract": "本文以中國日資料建構房地產、城投債、銀行、保險與資本市場風險系統，結合 TVP-VAR、QVAR 與 Baruník–Křehlík 頻率分解，並以高頻異質變異識別檢驗貨幣政策公告。2014 年 1 月至 2023 年 6 月的公開摘要顯示，系統平均 TCI 為 20.99%；房地產與城投債是重要風險來源，房地產對銀行的長期溢出尤其明顯。極端正向狀態放大連結，極端負向狀態下銀行主要吸收風險。貨幣政策衝擊提高銀行短期吸收的風險，長期吸收隨衝擊規模增加，但樣本無法識別長期方向效果。本文為 TVP-VAR-SV＋BK＋QVAR 的政策衝擊應用提供直接可比較模板。",
+      "tags": [
+        "TVP-VAR",
+        "QVAR",
+        "Barunik-Krehlik",
+        "monetary policy shocks",
+        "systemic risk",
+        "China"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "方法論"
+      ],
+      "keywords": [
+        "real estate",
+        "municipal bonds",
+        "banking risk",
+        "LGFV spreads",
+        "frequency connectedness",
+        "heteroskedasticity identification"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 DOI 正式書目、ScienceDirect 公開摘要／重點與 OpenAlex 核驗。OpenAlex W7220747734 顯示 0 被引、is_retracted=false、closed access；未繞過全文存取控制。",
+        "【研究問題與動機】房地產與地方政府融資平台債券如何把風險傳到銀行、保險與資本市場？傳導是否隨時間、經濟循環、分位數與頻率改變？貨幣政策公告是否改變銀行吸收的短長期風險？",
+        "【研究變數】房地產、銀行、保險及資本市場指數報酬對 CSI 300 殘差的 GARCH(1,1) 條件波動；城投債相對同期限國債的動態加權利差；政策事件含基準存貸款利率、存款準備率與 LPR 調整。",
+        "【資料／市場／樣本】中國日資料，2014-01-01 至 2023-06-30；涵蓋房地產、城投債、銀行、保險與資本市場。公開摘要未報告有效交易日數與各指標供應商，故樣本量填未報告。",
+        "【模型與估計】先以殘差 GARCH 建構四個產業風險，城投債使用加權信用利差；再估 TVP-VAR-DY、QVAR 及 BK 頻率連結，短期定義為 1–5 個交易日、長期為 5 日以上；政策衝擊採高頻金融資料的異質變異識別。",
+        "【穩健性檢驗】公開摘要與片段未完整列出替代落後期、視窗、頻帶或風險指標檢查，填未報告。研究同時比較時間變動、不同經濟循環、分位數與頻帶，但這些屬核心設計而非全部穩健性清單。",
+        "【主要結果】平均 TCI 為 20.99%。房地產與城投債是主要風險來源，房地產對銀行的長期傳導較顯著；宏觀事件期間兩市場的輸出增加。上尾正向衝擊放大連結，下尾時銀行偏向風險吸收者；貨幣政策衝擊提高短期吸收，長期吸收隨衝擊規模增加，但長期方向效果未被識別。",
+        "【作者提出的限制】公開摘要未列專門限制段落，填未報告；作者明確表示樣本中無法識別貨幣政策衝擊的長期方向效果。",
+        "【其他限制】產業風險先對 CSI 300 殘差化再做 GARCH，結果依賴基準市場與波動模型；政策公告同時可能包含資訊效果，異質變異識別仍需排除同期衝擊。日資料頻帶不可直接等同長期結構效果。",
+        "【APA 7】Wang, L., Fa, Z., Wang, M., & Li, Y. (2026). Quantitative measure and dynamic linkage of financial risk spillover in the real estate and municipal bond market: Examining the impact of monetary policy shocks. Research in International Business and Finance, 92, Article 103652. https://doi.org/10.1016/j.ribaf.2026.103652",
+        "【與美智研究的關聯】4/5。本文提供政策衝擊×金融市場的 TVP-VAR＋QVAR＋BK 直接模板，可借鏡風險變數建構、短長頻帶、事件識別與『長期方向未識別』的保守敘述。主要差異是中國房地產／城投債與貨幣政策，而非 CPU×綠色資產或 TVP-VAR-SV。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級核驗",
+          "evidence": "DOI、ScienceDirect 公開摘要／重點與 OpenAlex 書目一致；完整付費正文未讀。",
+          "confidence": "mid",
+          "source": "ScienceDirect／DOI／OpenAlex",
+          "connections": []
+        },
+        {
+          "claim": "系統平均連結度約為兩成",
+          "evidence": "公開表格片段報告 TVP-VAR-BK 全系統 TCI 為 20.99%。",
+          "confidence": "mid",
+          "source": "官方公開結果片段",
+          "connections": []
+        },
+        {
+          "claim": "房地產與城投債是重要風險來源",
+          "evidence": "官方摘要指出兩市場對銀行等金融部門存在顯著輸出，宏觀事件期間更強。",
+          "confidence": "mid",
+          "source": "官方摘要",
+          "connections": []
+        },
+        {
+          "claim": "房地產到銀行的連結偏長期",
+          "evidence": "摘要明確指出 long-term real estate volatility spillover to banks 更顯著。",
+          "confidence": "mid",
+          "source": "官方摘要",
+          "connections": []
+        },
+        {
+          "claim": "極端正向狀態放大系統連結",
+          "evidence": "官方重點將 upper-tail shocks 與更高 spillovers 相連。",
+          "confidence": "mid",
+          "source": "官方重點",
+          "connections": []
+        },
+        {
+          "claim": "極端負向狀態下銀行偏向吸收風險",
+          "evidence": "QVAR 結果把銀行描述為 lower-tail risk absorber。",
+          "confidence": "mid",
+          "source": "官方重點",
+          "connections": []
+        },
+        {
+          "claim": "貨幣政策衝擊提高銀行短期風險吸收",
+          "evidence": "摘要指出政策衝擊顯著增加銀行短期吸收的風險並降低短期穩定。",
+          "confidence": "mid",
+          "source": "官方摘要",
+          "connections": []
+        },
+        {
+          "claim": "長期吸收增加但方向未被識別",
+          "evidence": "長期吸收量隨衝擊規模上升，然而樣本不支持方向性的長期效果。",
+          "confidence": "mid",
+          "source": "官方摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】連結度本身不是政策因果效果",
+          "evidence": "TVP-VAR／QVAR／BK 描述預測變異歸屬；只有政策衝擊識別部分接近外生分析，且長期方向仍未識別。",
+          "confidence": "mid",
+          "source": "模型與公開限制",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-20-higher-moment-energy-resilience",
+      "title": "Higher-Moment Risk Spillovers and Network Resilience in a Global Energy-Related Financial System: A Multi-Layer Network Analysis",
+      "search_date": "2026-12-20",
+      "authors": "Qian Chen; Seong-Min Yoon",
+      "year": "2026",
+      "journal": "Systems, 14(12), Article 1578",
+      "doi": "https://doi.org/10.3390/systems14121578",
+      "citations": "Crossref 被引數暫不可得（429）；OpenAlex 尚無可解析紀錄（2026-12-20）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.mdpi.com/2079-8954/14/12/1578",
+      "reading_level": "全文精讀",
+      "abstract": "本文將化石能源、潔淨能源股票與能源金屬的條件波動、偏態與峰度分別建成 TVP-VAR extended-joint connectedness 網絡，再以單層／多層節點與邊移除檢驗結構韌性。2017 年 2 月至 2026 年 9 月的 2,357 筆日資料顯示，全樣本峰度層 TCI 最高（71.11%），高於波動（54.80%）與偏態（38.83%）；但高 NET 傳送者不一定是刪除後造成最大效率損失的關鍵資產。2025 美國關稅窗口在針對性節點與邊移除下的多層韌性都低於全樣本，損失分別約 8.6% 與 15.5%。研究提醒，連結強度、傳送者排名與結構關鍵性是不同概念，監測不宜只看 TCI 或 NET。",
+      "tags": [
+        "GJRSK",
+        "TVP-VAR extended joint connectedness",
+        "higher moments",
+        "multi-layer networks",
+        "network resilience",
+        "energy transition"
+      ],
+      "topics": [
+        "能源市場",
+        "潔淨能源",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "volatility",
+        "skewness",
+        "kurtosis",
+        "fossil energy",
+        "clean energy equities",
+        "energy metals",
+        "targeted removal"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀；MDPI 38 頁 CC BY 4.0 HTML 正式全文與 DOI 書目已核對。Crossref REST 在本次執行受 429 限流，OpenAlex 以 DOI 與完整標題均未找到紀錄，故不虛構被引數或 ID。",
+        "【研究問題與動機】波動、偏態與峰度的傳送網絡是否呈現不同關鍵資產？高 NET 傳送者是否等同維持網絡效率的結構關鍵節點？COVID-19、俄烏戰爭與 2025 美國關稅窗口下，資產或連結被移除時的韌性如何改變？",
+        "【研究變數】12 項日報酬：Brent、鹿特丹煤、汽油、天然氣；S&P Global Clean Energy、MAC Global Solar、PBW、ISE Global Wind；鋁、銅、鎳、銀。GJRSK 估計條件波動、偏態、峰度，再計算 TCI、TO、FROM、NET、NPDC 與保留加權效率。",
+        "【資料／市場／樣本】全球能源相關金融曝險，2017-02-08 至 2026-09-21，日資料 2,357 筆共同觀察；S&P Global 提供 GCE／Solar，其餘來自 Investing.com。三個事件窗口各 30 個共同交易觀察並配對前 30 日。",
+        "【模型與估計】各資產先估 GJRSK(1) 條件動差；每一動差層以 TVP-VAR(1)、H=20、係數／共變異數 forgetting factor 0.99、Minnesota prior 0.10 估 extended-joint connectedness。再以 NPDC 正向邊建單層與三層耦合網絡，做隨機及針對性節點／邊移除。",
+        "【穩健性檢驗】H=10／15／20／25／30、VAR(2)、gross 與 NPDC 網絡、耦合權重 0／0.5／1／1.5／2、平均／中位層尺度、保留 50–100% 邊、20／30／40 日事件窗、配對前窗、靜態／自適應刪除、500 次輸入擾動與 2,000 次隨機邊基準。",
+        "【主要結果】全樣本波動／偏態／峰度 TCI 為 54.80%／38.83%／71.11%。主要 NET 傳送者依動差與事件切換，例如全樣本波動為 Wind、偏態與峰度為 Coal；多層關鍵性全樣本前三為 Coal、Silver、Wind。關稅窗口針對性 actor／edge AUC 為 0.226／0.325，相對全樣本韌性損失約 8.6%／15.5%。",
+        "【作者提出的限制】事件窗口含其他同期擾動，僅描述估計結構而非事件因果；層間 identity links、耦合權重、刪除規則與韌性定義都是研究假設；投資組合績效、實際市場復原、流動性與財務損失需另行評估。",
+        "【其他限制】Investing.com 期貨歷史資料未自訂換月或回溯調整，供應商符號也不完整界定連續合約；S&P 原始資料受授權限制。GJRSK 動差網絡不是 QVAR 尾部狀態，30 日事件窗的高 NET 數值可能受極端觀察與估計誤差影響。",
+        "【APA 7】Chen, Q., & Yoon, S.-M. (2026). Higher-moment risk spillovers and network resilience in a global energy-related financial system: A multi-layer network analysis. Systems, 14(12), Article 1578. https://doi.org/10.3390/systems14121578",
+        "【與美智研究的關聯】4/5。本文為 CPU×綠色資產研究補上『連結度≠結構關鍵性』與高階動差層，可借鏡 extended-joint、節點／邊移除、事件配對窗及排名穩定性。主要差異是沒有 CPU、QVAR、BK 或 TVP-VAR-SV，研究的是條件動差與韌性。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】正式開放全文核驗",
+          "evidence": "38 頁 CC BY 4.0 HTML 全文、DOI 與官方表格可逐項核對。",
+          "confidence": "high",
+          "source": "MDPI／DOI",
+          "connections": []
+        },
+        {
+          "claim": "峰度是全樣本最連結的風險層",
+          "evidence": "全樣本峰度 TCI 71.11%，高於波動 54.80% 與偏態 38.83%。",
+          "confidence": "high",
+          "source": "正文表 3",
+          "connections": []
+        },
+        {
+          "claim": "主要傳送者會隨動差與事件改變",
+          "evidence": "全樣本、COVID、俄烏與關稅窗口的波動／偏態／峰度 top NET sender 不同。",
+          "confidence": "high",
+          "source": "正文表 4",
+          "connections": []
+        },
+        {
+          "claim": "高 NET 不等同結構關鍵性",
+          "evidence": "多層刪除後的效率損失排名與各單層傳送者排名不完全一致。",
+          "confidence": "high",
+          "source": "正文第 4.5–7 節／表 A2",
+          "connections": []
+        },
+        {
+          "claim": "關稅窗口的多層韌性較低",
+          "evidence": "針對性 actor／edge 移除相對全樣本損失約 8.6%／15.5%，配對前窗與替代規則方向一致。",
+          "confidence": "high",
+          "source": "正文表 9／附錄表 A7–A9",
+          "connections": []
+        },
+        {
+          "claim": "刪資產與刪連結衡量不同依賴",
+          "evidence": "COVID 與俄烏窗口的 actor 與 edge 韌性變化方向可不同。",
+          "confidence": "high",
+          "source": "正文第 4.5、7 節",
+          "connections": []
+        },
+        {
+          "claim": "主要排名對多項設定具有穩定性",
+          "evidence": "不同 H、lag、耦合權重與輸入擾動下，主要 TCI 動態及 top-three inclusion 多數維持。",
+          "confidence": "high",
+          "source": "附錄 A3–A10／E",
+          "connections": []
+        },
+        {
+          "claim": "事件比較不能視為因果",
+          "evidence": "作者明確指出窗口包含同期擾動，完整樣本也包含事件期。",
+          "confidence": "high",
+          "source": "正文第 4.5、6 節",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】NPDC 是預測變異不平衡",
+          "evidence": "正文明定 NPDC 為 forecast-error contribution imbalance，而非 causal effect。",
+          "confidence": "high",
+          "source": "正文第 3.2 節",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-19-directional-connectedness-audit",
       "title": "When Synchronization Creates Apparent Direction: A Measurement Audit of Directional Connectedness and Regulatory Blind Spots in Systemic Risk Monitoring",
