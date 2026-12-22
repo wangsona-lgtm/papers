@@ -1,6 +1,6 @@
 {
-  "total": 360,
-  "updated": "2026-12-20 20:40:04",
+  "total": 361,
+  "updated": "2026-12-22 20:08:15",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,122 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-22-china-cpu-industry-time-frequency",
+      "title": "Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry",
+      "search_date": "2026-12-22",
+      "authors": "Wei Xu; Chenyang Liu; Feng Wang",
+      "year": "2027",
+      "journal": "International Review of Economics & Finance, 113, Article 106188",
+      "doi": "https://doi.org/10.1016/j.iref.2026.106188",
+      "citations": "Crossref 0；OpenAlex 尚無可解析紀錄（2026-12-22）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026013031",
+      "reading_level": "摘要層級",
+      "abstract": "本文以 2010–2023 年中國日資料，檢驗中國氣候政策不確定性（CCPU）與高碳產業—環保產業波動外溢之間的時間—頻率關係。摘要顯示，產業系統具強而持續的連結，且長期（超過 22 個交易日）貢獻最大；全頻帶下基礎化學為最大淨傳送者、煤炭為最大淨接收者，但替代設定中角色會轉向石油與石化及環保產業。環保產業在多數政策分期是淨接收者，但在高波動壓力下轉為淨傳送者。CCPU 與外溢的關係依頻帶、時期與方向而異；落後 CCPU 對外溢動態含有增量預測資訊，但不等於已識別的政策因果效果。",
+      "tags": [
+        "climate policy uncertainty",
+        "time-frequency connectedness",
+        "volatility spillovers",
+        "frequency decomposition",
+        "wavelet coherence",
+        "China"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "潔淨能源",
+        "金融市場"
+      ],
+      "keywords": [
+        "Chinese climate policy uncertainty",
+        "high-carbon industries",
+        "environmental protection industry",
+        "long-horizon spillovers",
+        "dual-carbon policy",
+        "net transmitter"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級；以 Crossref 正式書目、ScienceDirect 出版者頁面連結與可存取完整摘要交叉核對。Crossref 顯示 0 被引且無更新／撤稿關係；OpenAlex 以精確 DOI 查詢尚無可解析工作，故不虛構 ID 或被引數。",
+        "【研究問題與動機】中國氣候政策不確定性如何與高碳產業和環保產業的波動外溢共同演化？這種關係是否因投資期限、政策階段、外溢方向與市場壓力而改變？",
+        "【研究變數】核心變數是中國 CCPU、高碳產業與環保產業波動外溢；摘要明確提及基礎化學、煤炭、石油與石化及環保產業。波動指標、CCPU 建構與其他產業的完整定義未報告。",
+        "【資料／市場／樣本】中國產業與政策不確定性日資料，2010–2023 年。可存取摘要未報告精確起迄日、有效交易日數、指數供應商與所有產業清單，樣本量填未報告。",
+        "【模型與估計】摘要可核實的分析包含全頻帶及短、中、長期外溢分解、方向連結網路、不同政策階段比較、CCPU—外溢的時頻同調性與滾動增量預測方向檢驗；可存取摘要未公開 VAR 形式、頻率分解估計式或檢定名稱，故不由題名推測 TVP-VAR-SV、BK 或 QVAR。",
+        "【穩健性檢驗】摘要明確報告替代設定會將最大淨傳送／接收者轉為石油與石化／環保產業，並另比較政策分期與高波動壓力。具體替代變數、視窗、落後期、頻帶邊界與顯著性檢定未報告。",
+        "【主要結果】長期（>22 交易日）是外溢的最大來源；全頻帶基礎化學為最大淨傳送者、煤炭為最大淨接收者。環保產業多數時期接收風險，卻在高波動壓力下轉為淨傳送者；CCPU → 外溢在滾動視窗中顯著的比例高於反向，尤以總外溢及環保 → 高碳外溢為然。",
+        "【作者提出的限制】可存取摘要未列專門限制段落，填未報告。摘要將結果表述為增量預測資訊與同調方向，並未宣稱已識別氣候政策的結構因果效果。",
+        "【其他限制】凈方向角色會因替代設定而改變，顯示排名不完全穩定；廣義頻率外溢與時頻同調只能支持預測關聯。日資料長頻帶不等於長期結構效果，而 2010–2023 年單一國家樣本的外部效度有限。",
+        "【APA 7】Xu, W., Liu, C., & Wang, F. (2027). Climate policy uncertainty and cross-industry volatility spillovers in China: Time–frequency evidence from high-carbon industries and the environmental protection industry. International Review of Economics & Finance, 113, Article 106188. https://doi.org/10.1016/j.iref.2026.106188",
+        "【與美智研究的關聯】5/5。本文直接對應氣候政策不確定性、產業波動外溢、頻率期限、方向性與壓力狀態。可借鏡 >22 交易日的長頻帶界定、環保產業角色翻轉、CCPU 與外溢的雙向預測比較；主要差異是摘要未顯示 QVAR、TVP-VAR-SV 或 BK 的精確規格，且標的為中國產業而非綠色資產組合。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "【證據層級】摘要層級核驗",
+          "evidence": "Crossref 正式書目、ScienceDirect 出版者頁面與完整摘要的題名、作者、DOI 相符；未取得可完整閱讀正文。",
+          "confidence": "mid",
+          "source": "Crossref／ScienceDirect／公開摘要",
+          "connections": []
+        },
+        {
+          "claim": "長期頻帶支配產業波動外溢",
+          "evidence": "摘要明確指出 >22 個交易日的組成占最大份額。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "基礎化學與煤炭佔據基準網路兩端",
+          "evidence": "全頻帶下基礎化學是最大淨傳送者，煤炭是最大淨接收者。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "淨方向排名對設定敏感",
+          "evidence": "替代規格中最大傳送／接收角色改為石油與石化／環保產業。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "環保產業在平常與壓力狀態的角色翻轉",
+          "evidence": "政策分期網路中多為淨接收者，但高波動壓力下轉為淨傳送者。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "CCPU—外溢連結依頻帶與時期而異",
+          "evidence": "短期同調頻繁但相位不穩，中長期同調更依賴特定時期與方向。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "落後 CCPU 對外溢具增量預測資訊",
+          "evidence": "CCPU → 外溢顯著的滾動視窗份額高於反向，特別是總外溢與環保 → 高碳外溢。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "雙碳時期強化環保產業的長期連結",
+          "evidence": "分期結果指向雙碳政策階段中 EPI 與高碳產業的長期連結上升。",
+          "confidence": "mid",
+          "source": "正式論文摘要",
+          "connections": []
+        },
+        {
+          "claim": "【因果界線】預測方向不是政策因果效果",
+          "evidence": "摘要僅支持落後 CCPU 的增量預測資訊和時頻同調，未報告外生政策衝擊識別。",
+          "confidence": "mid",
+          "source": "可存取方法與摘要的可識別範圍",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-20-factor-adjusted-green-finance",
       "title": "Spillovers or Common Shocks? Factor-Adjusted Evidence on the Systemic Role of Green Finance",
