@@ -1,6 +1,6 @@
 {
-  "total": 361,
-  "updated": "2026-12-22 20:08:15",
+  "total": 366,
+  "updated": "2026-12-24 20:09:55",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,436 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-24-global-cpu-energy-carbon-frequency",
+      "title": "Dynamic Spillover Effects of Climate Policy Uncertainty on Energy and Carbon Markets",
+      "search_date": "2026-12-24",
+      "authors": "Ying Fu; Hua Liao",
+      "year": "2026",
+      "journal": "International Journal of Finance & Economics, 31(3), 3643–3662",
+      "doi": "https://doi.org/10.1002/ijfe.70111",
+      "citations": "OpenAlex 9；Crossref 7（2026-12-24）",
+      "openalex_id": "W7108333809",
+      "openalex_url": "https://openalex.org/W7108333809",
+      "fulltext_url": "https://onlinelibrary.wiley.com/doi/10.1002/ijfe.70111",
+      "reading_level": "摘要層級",
+      "abstract": "研究以 2012–2023 年月資料，分別追蹤全球氣候政策不確定性與煤、石油、天然氣、潔淨能源及碳期貨的報酬與波動外溢。總外溢指數約在 20% 至 55% 間變動。報酬連結相對平穩，波動連結在重大地緣政治及政策事件附近明顯上升。動盪情境下，全球氣候政策不確定性傾向向碳與天然氣輸出外溢，平靜期則偏向接收。化石能源仍是主要樞紐，潔淨能源向碳市場的外溢則有增強跡象。",
+      "tags": [
+        "time-frequency connectedness",
+        "dynamic spillovers",
+        "network analysis",
+        "climate policy uncertainty"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "潔淨能源",
+        "碳市場/碳交易"
+      ],
+      "keywords": [
+        "global climate policy uncertainty",
+        "carbon futures",
+        "clean energy",
+        "fossil energy",
+        "return spillovers",
+        "volatility spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Wiley 正式期刊書目、摘要與資料可用性聲明、RePEc、Crossref 及 OpenAlex。Wiley 首次線上發布為 2025 年 12 月，引用採 2026 年正式卷期。補收原因是氣候政策不確定性與能源、碳市場的時頻關係直接符合研究主題。 OpenAlex W7108333809 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】全球氣候政策不確定性在不同市場狀態與頻率期限下，如何與能源、碳市場的報酬和波動傳遞互動？區分報酬與波動，有助判斷外溢是否集中在壓力事件周邊。",
+        "【研究變數】以全球氣候政策不確定性（GCPU）為政策風險代理，與煤、石油、天然氣、潔淨能源及碳期貨價格組成系統。公開摘要未報告各系列代號、GCPU 建構公式及完整轉換方式。",
+        "【資料／市場／樣本】2012–2023 年月資料，涵蓋國際能源與碳市場。出版者資料聲明列 Wind、Bloomberg 與 ISETS Energy Finance Network 氣候風險資料庫。各變數與來源逐項對應、完整交易地及有效樣本量未報告。",
+        "【模型與估計】對報酬與波動分別估計時間–頻率外溢並輔以網路分析。可讀材料未交代 VAR 規格、頻帶邊界、分位數或估計參數。",
+        "【穩健性檢驗】公開摘要報告報酬與波動網路比較，但替代指標、樣本期間、預測期限及統計檢定等正式穩健性規格未報告。",
+        "【主要結果】總外溢約 20%–55%。GCPU 在動盪期傾向把風險傳至碳及天然氣，平靜時傾向是淨接收端。化石能源仍是主要樞紐，潔淨能源向碳市場的外溢有增強跡象。波動外溢在重大事件附近的變動比報酬更銳利。",
+        "【作者提出的限制】可存取摘要未報告作者的正式限制段。資料聲明列明 Wind 與 Bloomberg 原始資料受授權限制，完整資料復現需要資料庫存取。",
+        "【其他限制】月資料易平滑日內及短期尖峰。分期、風險代理與共同因素如何影響方向，需用正文或另行檢驗判斷。網路結果屬模型內的外溢關係。",
+        "【APA 7】Fu, Y., & Liao, H. (2026). Dynamic spillover effects of climate policy uncertainty on energy and carbon markets. International Journal of Finance & Economics, 31(3), 3643–3662. https://doi.org/10.1002/ijfe.70111",
+        "【與美智研究的關聯】5/5。直接重疊 GCPU、潔淨／傳統能源、碳市場與時間–頻率外溢。可將報酬和波動分開估計，並核對 GCPU 淨方向是否隨壓力時期翻轉。本文以月資料為主，公開摘要無法確認 TVP-VAR-SV、BK 或 QVAR 設定。可與 He 等人（2025）的 QVAR-DY／QVAR-BK 對讀，https://doi.org/10.1016/j.iref.2025.104428。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2012–2023 年月資料，涵蓋國際能源與碳市場。出版者資料聲明列 Wind、Bloomberg 與 ISETS Energy Finance Network 氣候風險資料庫。各變數與來源逐項對應、完整交易地及有效樣本量未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "對報酬與波動分別估計時間–頻率外溢並輔以網路分析。可讀材料未交代 VAR 規格、頻帶邊界、分位數或估計參數。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要報告報酬與波動網路比較，但替代指標、樣本期間、預測期限及統計檢定等正式穩健性規格未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "總外溢約 20%–55%。GCPU 在動盪期傾向把風險傳至碳及天然氣，平靜時傾向是淨接收端。化石能源仍是主要樞紐，潔淨能源向碳市場的外溢有增強跡象。波動外溢在重大事件附近的變動比報酬更銳利。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "月資料易平滑日內及短期尖峰。分期、風險代理與共同因素如何影響方向，需用正文或另行檢驗判斷。網路結果屬模型內的外溢關係。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-24-ai-gpr-sparse-tail-frequency",
+      "title": "Can AI-Based Geopolitical Risk Improve Climate-Transition Financial Monitoring? Evidence from Sparse Tail-Frequency Energy Networks",
+      "search_date": "2026-12-24",
+      "authors": "Yawei Dong; He Jiang",
+      "year": "2026",
+      "journal": "Computational Economics, advance online publication",
+      "doi": "https://doi.org/10.1007/s10614-026-11507-4",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-24）",
+      "openalex_id": "W7241996864",
+      "openalex_url": "https://openalex.org/W7241996864",
+      "fulltext_url": "https://link.springer.com/article/10.1007/s10614-026-11507-4",
+      "reading_level": "摘要層級",
+      "abstract": "本文以同一報紙語料建構的 AI 與關鍵字地緣政治風險指標，對照它們在八檔傳統與潔淨能源 ETF 網路中的作用。2008 年 7 月至 2026 年 7 月共 4,546 個交易日，總報酬連結約 63%，其中約 79%–84% 集中在五個交易日內。換入 AI 指標後，部分狀態下風險節點淨接收程度降低，能源資產間的主要連結相近。依預先設定的驗證準則，AI 指標及其新增語意資訊未呈現穩定的增量解釋或樣本外預測表現。",
+      "tags": [
+        "sparse quantile-frequency connectedness",
+        "geopolitical risk",
+        "local projections",
+        "out-of-sample forecasting",
+        "system stability"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "氣候風險/政策",
+        "潔淨能源",
+        "能源市場",
+        "AI/科技"
+      ],
+      "keywords": [
+        "AI-GPR",
+        "keyword GPR",
+        "energy ETFs",
+        "incremental prediction",
+        "frequency decomposition"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Springer DOI、Crossref 的線上優先書目、OpenAlex 及 DeepDyve 公開呈現的出版者摘要。Springer 完整正文未能取得。公開摘要 https://www.deepdyve.com/lp/springer-journals/can-ai-based-geopolitical-risk-improve-climate-transition-financial-Dfvn7AlElc OpenAlex W7241996864 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】AI 新聞地緣政治風險指標是否能在既有關鍵字指標之上，提供足以改善氣候轉型金融監測的增量資訊？",
+        "【研究變數】同一報紙語料的 AI-GPR、關鍵字 GPR、AI 語意增量，以及四檔傳統能源 ETF 與四檔潔淨能源 ETF 的報酬。ETF 代號、語料與模型訓練細節未報告。",
+        "【資料／市場／樣本】2008 年 7 月至 2026 年 7 月，4,546 個交易日，使用能源 ETF 日資料及報紙文字資料。摘要未報告 ETF 掛牌地、供應商、精確起迄日與報紙清單。",
+        "【模型與估計】採穩定性驗證的自適應稀疏分位數–頻率連結法（SVAS–QFC），納入依時間順序調參、稀疏估計、系統穩定性限制及頻率分解，並比較等維度網路、局部投影、狀態與機制檢驗及遞迴預測。具體分位網格和頻譜規格未報告。",
+        "【穩健性檢驗】摘要說明使用預先設定的多重比較、bootstrap、穩定性及子樣本準則檢驗增量解釋與預測能力。完整門檻及參數未報告。",
+        "【主要結果】總報酬連結約 63%，其中約 79%–84% 在五個交易日內。換用 AI 指標後，在部分狀態下風險節點從能源資產吸收的外溢變少，淨值較不負，能源資產主要網路關係相近。AI-GPR 及其語意增量均未通過穩定增量解釋或樣本外預測的驗證準則。",
+        "【作者提出的限制】公開摘要未列明作者的正式限制。作者將結論限定於所用驗證準則與上述指標比較。",
+        "【其他限制】八檔 ETF 與同源新聞語料形成有目的的樣本。其他風險代理、綠債或碳市場須獨立驗證，估計網路的方向也無法單獨識別結構衝擊。",
+        "【APA 7】Dong, Y., & Jiang, H. (2026). Can AI-based geopolitical risk improve climate-transition financial monitoring? Evidence from sparse tail-frequency energy networks. Computational Economics. Advance online publication. https://doi.org/10.1007/s10614-026-11507-4",
+        "【與美智研究的關聯】5/5。與潔淨能源及分位數頻率連結高度重疊。可借鏡等維度替換風險代理、依時間調參、比較樣本外績效與短頻帶占比。研究以 GPR 為核心，對 CPU 或 TVP-VAR-SV 的推論需要另驗。可與同樣切分短期和長期的 He 等人（2025）對讀，https://doi.org/10.1016/j.iref.2025.104428。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2008 年 7 月至 2026 年 7 月，4,546 個交易日，使用能源 ETF 日資料及報紙文字資料。摘要未報告 ETF 掛牌地、供應商、精確起迄日與報紙清單。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採穩定性驗證的自適應稀疏分位數–頻率連結法（SVAS–QFC），納入依時間順序調參、稀疏估計、系統穩定性限制及頻率分解，並比較等維度網路、局部投影、狀態與機制檢驗及遞迴預測。具體分位網格和頻譜規格未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要說明使用預先設定的多重比較、bootstrap、穩定性及子樣本準則檢驗增量解釋與預測能力。完整門檻及參數未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "總報酬連結約 63%，其中約 79%–84% 在五個交易日內。換用 AI 指標後，在部分狀態下風險節點從能源資產吸收的外溢變少，淨值較不負，能源資產主要網路關係相近。AI-GPR 及其語意增量均未通過穩定增量解釋或樣本外預測的驗證準則。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "八檔 ETF 與同源新聞語料形成有目的的樣本。其他風險代理、綠債或碳市場須獨立驗證，估計網路的方向也無法單獨識別結構衝擊。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-24-eua-cross-asset-anticipated-shocks",
+      "title": "European carbon market connectedness across asset classes: Return and volatility spillover dynamics",
+      "search_date": "2026-12-24",
+      "authors": "Carlos Arcila Barrera; Emre Usenmez",
+      "year": "2027",
+      "journal": "International Review of Economics & Finance, 113, Article 106210",
+      "doi": "https://doi.org/10.1016/j.iref.2026.106210",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-24）",
+      "openalex_id": "W7250329444",
+      "openalex_url": "https://openalex.org/W7250329444",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S1059056026013250/pdf",
+      "reading_level": "摘要層級",
+      "abstract": "研究比較 2013 年 1 月至 2025 年 12 月歐盟排放許可（EUA）與八個金融、能源和商品市場的報酬及波動外溢。EUA 約 88% 的報酬變異來自碳市場自身，在系統中是淨接收者，與天然氣的連結最強。十二個事件的隨機化檢驗顯示，未預期事件後的系統連結增幅約為可預期政策事件的三倍。可預期事件在公告或生效日的結果與普通交易日無法顯著區別；事件效果持續性也無顯著差異。",
+      "tags": [
+        "TVP-VAR",
+        "Diebold–Yilmaz connectedness",
+        "event randomization",
+        "EUA",
+        "rolling-window sensitivity"
+      ],
+      "topics": [
+        "碳市場/碳交易",
+        "氣候風險/政策",
+        "能源市場",
+        "金融市場"
+      ],
+      "keywords": [
+        "EU ETS",
+        "anticipated policy",
+        "unanticipated shocks",
+        "carbon futures",
+        "natural gas",
+        "return and volatility spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。Crossref 與 OpenAlex 核對正式卷期，DataCite 所載劍橋典藏摘要核對內容。OpenAlex 標記出版者 PDF 為開放取用，但本次出版者回傳 403、典藏回傳 503，正文未能閱讀。典藏後設資料 https://api.datacite.org/dois/10.17863/cam.138051 OpenAlex W7250329444 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】歐盟碳市場在多資產外溢網路中有多重要？市場有時間預期的政策調整，與突發危機或消息，是否對外溢強度及持續性有不同關聯？",
+        "【研究變數】核心是歐盟排放許可（EUA）及另外八個金融、能源與商品市場的報酬與波動。摘要具體指出天然氣與煤炭，其餘六個市場、合約代號與波動定義未報告。",
+        "【資料／市場／樣本】2013 年 1 月至 2025 年 12 月，涵蓋 EU ETS 第 III 與第 IV 階段；十二事件試驗另對照普通交易日。摘要未報告完整資料頻率、交易所、供應商及有效樣本數。",
+        "【模型與估計】使用靜態 Diebold–Yilmaz 連結度及時變參數 VAR，估計報酬與波動，並以十二事件的隨機化檢驗比較預期與未預期事件。落後期、分位數、預測期及隨機化實作細節未報告。",
+        "【穩健性檢驗】作者比較報酬和波動的事件結果，並示範滾動視窗在大衝擊退出樣本時會機械性出現連結下跌。其他替代模型規格未報告。",
+        "【主要結果】EUA 約 88% 報酬變異來自碳市場自身，整體淨接收外溢。天然氣連結最強，第四階段較強，但於 2022 能源危機一度近零。未預期事件的系統連結增幅約為可預期事件三倍，持續性差異不顯著，波動證據較弱。",
+        "【作者提出的限制】作者在摘要明確指出波動結果較不可靠，且大型衝擊退出滾動視窗可能產生看似與政策協議同步的下降。",
+        "【其他限制】十二事件樣本有限，分類可能與事件規模或同期總體震盪重疊。可見證據主要支持樣本內外溢與事件關聯，無法評估是否具有分位數異質性。",
+        "【APA 7】Arcila Barrera, C., & Usenmez, E. (2027). European carbon market connectedness across asset classes: Return and volatility spillover dynamics. International Review of Economics & Finance, 113, Article 106210. https://doi.org/10.1016/j.iref.2026.106210",
+        "【與美智研究的關聯】4/5。可借鏡碳市場衝擊研究中預期公告／生效與突發事件的分組、安慰劑交易日及大衝擊離開滾動視窗的檢查。本文以歐盟碳市場為核心，未處理航運運價或摘要可核實的尾部分位。可與氣候政策不確定性跨產業文獻對照，https://doi.org/10.1016/j.iref.2026.106188。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2013 年 1 月至 2025 年 12 月，涵蓋 EU ETS 第 III 與第 IV 階段；十二事件試驗另對照普通交易日。摘要未報告完整資料頻率、交易所、供應商及有效樣本數。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "使用靜態 Diebold–Yilmaz 連結度及時變參數 VAR，估計報酬與波動，並以十二事件的隨機化檢驗比較預期與未預期事件。落後期、分位數、預測期及隨機化實作細節未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "作者比較報酬和波動的事件結果，並示範滾動視窗在大衝擊退出樣本時會機械性出現連結下跌。其他替代模型規格未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "EUA 約 88% 報酬變異來自碳市場自身，整體淨接收外溢。天然氣連結最強，第四階段較強，但於 2022 能源危機一度近零。未預期事件的系統連結增幅約為可預期事件三倍，持續性差異不顯著，波動證據較弱。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "十二事件樣本有限，分類可能與事件規模或同期總體震盪重疊。可見證據主要支持樣本內外溢與事件關聯，無法評估是否具有分位數異質性。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-24-higher-moment-traditional-digital-green",
+      "title": "Higher-Moment Risk Connectedness and Network Resilience in a Complex Financial System: Evidence from Global Traditional, Digital, and Green Assets",
+      "search_date": "2026-12-24",
+      "authors": "Qian Chen; Seong-Min Yoon",
+      "year": "2026",
+      "journal": "Mathematics, 14(24), Article 4684",
+      "doi": "https://doi.org/10.3390/math14244684",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-24）",
+      "openalex_id": "W7252872826",
+      "openalex_url": "https://openalex.org/W7252872826",
+      "fulltext_url": "https://www.mdpi.com/2227-7390/14/24/4684",
+      "reading_level": "全文精讀",
+      "abstract": "研究以 14 項傳統金融、數位與潔淨能源資產估計條件波動、偏態及峰度的時變外溢網路，再以節點或連結移除後保留的加權效率衡量網路韌性。基準總連結度依序為峰度 76.25%、波動 67.20%、偏態 59.22%。不同條件動差的主要淨傳送者不同，兩檔潔淨能源 ETF 在峰度網路合計偏淨接收。三個事件窗中，偏態網路的針對性節點與連結韌性降幅最大。",
+      "tags": [
+        "GJRSK",
+        "TVP-VAR",
+        "extended joint connectedness",
+        "network resilience",
+        "bootstrap"
+      ],
+      "topics": [
+        "方法論",
+        "潔淨能源",
+        "加密貨幣/數位金融",
+        "金融市場"
+      ],
+      "keywords": [
+        "conditional moments",
+        "weighted global efficiency",
+        "targeted removal",
+        "digital assets",
+        "clean-energy ETFs"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。閱讀 MDPI 開放取用正文之資料、方法、結果、穩健性與結論，並核對附錄的預測期敏感度、條件不確定性和資料代號。Crossref 與 OpenAlex 書目一致。 OpenAlex W7252872826 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】波動、偏態及峰度網路是否具有不同的傳遞角色？移除重要資產或外溢路徑時，連結度較高的網路能保留多少加權效率？",
+        "【研究變數】以 14 項日對數報酬推估條件波動、偏態與峰度。傳統標的為 S&P 500、美國 10 年期公債期貨、美元指數、金、WTI、銅；數位為 BTC、ETH、LINK、MKR、MANA、ENJ；潔淨能源為 ICLN、TAN。網路結果採 TCI、NET、加權效率及移除曲線面積。",
+        "【資料／市場／樣本】FRED、Investing.com 及 CoinMarketCap，對齊 2017-11-20 至 2026-07-23 的共同交易日，1,865 筆報酬。逐日對齊後刪除缺值日；COVID-19、俄烏戰爭和 SVB 各取事件後 30 筆保留觀察。",
+        "【模型與估計】以極大概似估計 GJRSK 條件動差，分別套用一階 TVP-VAR 及延伸聯合連結法，基準預測期 H=20。由方向淨成對連結建立加權圖，比較隨機與針對性的節點和邊移除；隨機節點組合採精確枚舉，隨機邊採 2,000 次排列。",
+        "【穩健性檢驗】檢查 H=15／20／25／30、事件窗 25／30／35 筆、替代節點與邊移除規則，並以條件 bootstrap 量化不確定性。峰度 TCI 排序在測試的 H 值均居首。",
+        "【主要結果】H=20 時波動、偏態、峰度 TCI 為 67.20%、59.22%、76.25%。對應的主要淨傳送者是 LINK、BTC、MKR；公債期貨由波動及偏態的接收者轉為主要峰度傳送者。在 12 個動差／期間網路中，針對性移除的保留效率皆低於隨機；偏態的針對性節點韌性在俄烏窗減少 25.5%。",
+        "【作者提出的限制】作者指出結論適用於所選 14 項工具，並建議擴大資產覆蓋、允許存續關係在移除後調整。移除實驗按既有網路權重計算。",
+        "【其他限制】保留共同日期使數位資產的部分週末異動無法獨立觀察。條件動差估計及方向連結依模型設定，節點移除下的加權效率反映靜態圖壓力測試。",
+        "【APA 7】Chen, Q., & Yoon, S.-M. (2026). Higher-moment risk connectedness and network resilience in a complex financial system: Evidence from global traditional, digital, and green assets. Mathematics, 14(24), Article 4684. https://doi.org/10.3390/math14244684",
+        "【與美智研究的關聯】4/5。可將事件窗內的連結量與網路韌性一併呈現，避免從某個綠色資產的 NET 排名推斷其結構重要性。本文用條件動差和 TVP-VAR，與 CPU 節點及 QVAR/BK 的尾部頻帶設計不同。同作者另以化石能源、潔淨能源與金屬資產檢驗類似方法，https://doi.org/10.3390/systems14121578。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "FRED、Investing.com 及 CoinMarketCap，對齊 2017-11-20 至 2026-07-23 的共同交易日，1,865 筆報酬。逐日對齊後刪除缺值日；COVID-19、俄烏戰爭和 SVB 各取事件後 30 筆保留觀察。",
+          "confidence": "high",
+          "source": "出版者開放全文",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以極大概似估計 GJRSK 條件動差，分別套用一階 TVP-VAR 及延伸聯合連結法，基準預測期 H=20。由方向淨成對連結建立加權圖，比較隨機與針對性的節點和邊移除；隨機節點組合採精確枚舉，隨機邊採 2,000 次排列。",
+          "confidence": "high",
+          "source": "出版者開放全文",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "檢查 H=15／20／25／30、事件窗 25／30／35 筆、替代節點與邊移除規則，並以條件 bootstrap 量化不確定性。峰度 TCI 排序在測試的 H 值均居首。",
+          "confidence": "high",
+          "source": "出版者開放全文",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "H=20 時波動、偏態、峰度 TCI 為 67.20%、59.22%、76.25%。對應的主要淨傳送者是 LINK、BTC、MKR；公債期貨由波動及偏態的接收者轉為主要峰度傳送者。在 12 個動差／期間網路中，針對性移除的保留效率皆低於隨機；偏態的針對性節點韌性在俄烏窗減少 25.5%。",
+          "confidence": "high",
+          "source": "出版者開放全文",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "保留共同日期使數位資產的部分週末異動無法獨立觀察。條件動差估計及方向連結依模型設定，節點移除下的加權效率反映靜態圖壓力測試。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-24-defi-brics-quantile-hedging",
+      "title": "Uncertainty and tail spillovers: Dynamic connectedness between DeFi tokens and BRICS equity markets",
+      "search_date": "2026-12-24",
+      "authors": "Weiping Li; Ziying Lian; Junbo Wang; Wenhao Wang",
+      "year": "2027",
+      "journal": "Pacific-Basin Finance Journal, 101, Article 103405",
+      "doi": "https://doi.org/10.1016/j.pacfin.2026.103405",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-24）",
+      "openalex_id": "W7221523225",
+      "openalex_url": "https://openalex.org/W7221523225",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0927538X26003525",
+      "reading_level": "摘要層級",
+      "abstract": "研究以 QVAR 檢視 LINK、MKR、SNX、BAT 與金磚五國股市的分位數外溢，以 DCC-MGARCH 比較動態避險。極端分位連結明顯高於中位附近，出版者摘要重點指危機期間極端分位總連結超過 80%。SNX 由中位淨接收轉為尾部淨傳送，中國與印度各狀態均為淨接收。避險表現具市場差異，巴西、俄羅斯及南非在危機期間改善，中國有限且有時為負。",
+      "tags": [
+        "QVAR",
+        "tail spillovers",
+        "DCC-MGARCH",
+        "dynamic hedging"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "金融市場",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "decentralized finance",
+        "BRICS equities",
+        "extreme quantiles",
+        "crisis",
+        "heterogeneous hedge ratios"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 ScienceDirect 公開摘要與摘要重點、香港城市大學研究入口、Crossref、OpenAlex。2026 年線上刊登，使用 2027 年正式卷年。公開摘要 https://scholars.cityu.edu.hk/en/publications/uncertainty-and-tail-spillovers-dynamic-connectedness-between-def/ OpenAlex W7221523225 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】DeFi 代幣與金磚股市之間的風險網路是否在分布尾端及危機時期重組？相同的市場組合是否也呈現不同避險價值？",
+        "【研究變數】四檔代幣 LINK、MKR、SNX、BAT 與巴西、俄羅斯、印度、中國、南非五個股市的報酬，並估計時變避險比率及避險效果。股價指數代碼和報酬轉換方式未報告。",
+        "【資料／市場／樣本】2018-03-15 至 2023-06-30，涵蓋疫前、COVID-19 與俄烏戰爭。市場為金磚五國股市及跨境代幣交易。摘要未報告頻率、交易日對齊規則、來源或有效樣本量。",
+        "【模型與估計】以分位數向量自迴歸估計報酬尾部外溢，另用 DCC-MGARCH 建構時變避險。摘要未報告波動模型參數、QVAR 落後期、分位點及預測期限。",
+        "【穩健性檢驗】摘要說明有危機分期和跨分位比較，正式替代視窗、模型或市場代理敏感度檢驗未報告。",
+        "【主要結果】LINK、MKR、BAT 持續偏淨傳送，SNX 在中位附近為接收者、尾端為傳送者。中國與印度持續接收，巴西、俄羅斯、南非角色隨狀態變化。極端分位危機連結超過 80%。危機時巴西、俄羅斯及南非避險效果較佳，中國的避險效益有限且偶為負。",
+        "【作者提出的限制】可存取摘要未列作者的正式限制。作者把避險價值限定於特定市場及情境。",
+        "【其他限制】四檔代幣和五個股市的結果受市場覆蓋限制。摘要無法核對交易成本、樣本外績效或不同交易時鐘的處理，危機分期也無法單獨識別事件因果效果。",
+        "【APA 7】Li, W., Lian, Z., Wang, J., & Wang, W. (2027). Uncertainty and tail spillovers: Dynamic connectedness between DeFi tokens and BRICS equity markets. Pacific-Basin Finance Journal, 101, Article 103405. https://doi.org/10.1016/j.pacfin.2026.103405",
+        "【與美智研究的關聯】4/5。可借鏡同時追蹤 QVAR 中位與尾部的淨方向翻轉，以及分市場比較避險效益。本文研究 DeFi 與股票，研究對象無 CPU、碳價或綠色分類。與氣候關注與綠色加密貨幣的分位數研究對讀，可辨別題材差異，https://doi.org/10.1016/j.najef.2026.102711。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2018-03-15 至 2023-06-30，涵蓋疫前、COVID-19 與俄烏戰爭。市場為金磚五國股市及跨境代幣交易。摘要未報告頻率、交易日對齊規則、來源或有效樣本量。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以分位數向量自迴歸估計報酬尾部外溢，另用 DCC-MGARCH 建構時變避險。摘要未報告波動模型參數、QVAR 落後期、分位點及預測期限。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要說明有危機分期和跨分位比較，正式替代視窗、模型或市場代理敏感度檢驗未報告。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "LINK、MKR、BAT 持續偏淨傳送，SNX 在中位附近為接收者、尾端為傳送者。中國與印度持續接收，巴西、俄羅斯、南非角色隨狀態變化。極端分位危機連結超過 80%。危機時巴西、俄羅斯及南非避險效果較佳，中國的避險效益有限且偶為負。",
+          "confidence": "mid",
+          "source": "正式論文摘要或公開機構書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "四檔代幣和五個股市的結果受市場覆蓋限制。摘要無法核對交易成本、樣本外績效或不同交易時鐘的處理，危機分期也無法單獨識別事件因果效果。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-22-china-cpu-industry-time-frequency",
       "title": "Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry",
