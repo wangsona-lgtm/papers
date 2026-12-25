@@ -1,6 +1,6 @@
 {
-  "total": 366,
-  "updated": "2026-12-24 20:09:55",
+  "total": 373,
+  "updated": "2026-12-25 20:11:11",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,788 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-25-crypto-electricity-energy-transition",
+      "title": "Crypto Energy Consumption and energy-transition spillovers: A quantile frequency analysis",
+      "search_date": "2026-12-25",
+      "authors": "Omar Akram Abusamra；Zheng Chunmei",
+      "year": "2026",
+      "journal": "Energy Sources, Part B: Economics, Planning, and Policy, 21(1), Article 2768962",
+      "doi": "https://doi.org/10.1080/15567249.2026.2768962",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-25）",
+      "openalex_id": "W7242648390",
+      "openalex_url": "https://openalex.org/W7242648390",
+      "fulltext_url": "https://www.tandfonline.com/doi/full/10.1080/15567249.2026.2768962",
+      "reading_level": "摘要層級",
+      "abstract": "研究以劍橋比特幣電力消耗指數衡量挖礦用電條件，檢視其與潔淨能源股、綠債、碳配額、石油及綠色基礎建設間的外溢。用電指標在基準中位數小幅淨輸出，在上下尾皆淨接收。五個事件窗內則均為淨輸出，以疫情期間的平均淨輸出最大。改用週資料後，中位數方向翻轉，雙尾淨接收仍成立。",
+      "tags": [
+        "rolling VAR",
+        "quantile connectedness",
+        "frequency connectedness",
+        "event windows"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "碳市場/碳交易",
+        "綠債/ESG",
+        "加密貨幣/數位金融",
+        "能源市場"
+      ],
+      "keywords": [
+        "CBECI",
+        "Bitcoin mining electricity",
+        "green bonds",
+        "carbon allowances",
+        "green infrastructure",
+        "clean energy equities"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Taylor & Francis 公開摘要、Crossref、OpenAlex W7242648390 及期刊書目。出版者直接存取全文端點回傳 403。依同一作者的其他論文核對 Zheng 為姓。OpenAlex 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】比特幣挖礦耗電在能源轉型資產系統中何時是外溢來源，何時主要接收外溢？分開檢視分布狀態、事件期間和頻帶，可避免把三種結果混為一談。",
+        "【研究變數】CEC 採劍橋比特幣電力消耗指數（CBECI），為七日平滑的比特幣挖礦用電估計值。其餘節點是潔淨能源股、綠債、碳配額、石油和綠色基礎建設。各金融序列代號與轉換方式未報告。",
+        "【資料／市場／樣本】2015-03-31 至 2025-04-01 營業日資料。用電序列來自 CBECI。其他序列供應商、個別市場或交易所與有效樣本量未報告。 出版者資料聲明指出資料可向通訊作者合理請求。",
+        "【模型與估計】採滾動窗 VAR 連結度，輔以分位數、頻域和事件窗估計。窗長、滯後、頻帶數值邊界與尾部分位數未報告。",
+        "【穩健性檢驗】排除 CEC 連續不變觀測後，基準分位數方向維持。改用週資料仍呈雙尾淨接收，但中位數改為微弱淨接收。",
+        "【主要結果】基準中位數 CEC 小幅淨輸出、兩尾淨接收，與原方向假說不符。五個事件窗重估皆為淨輸出，COVID-19 期間平均淨外溢最大。三個預設危機窗均在較短頻帶有較大的淨輸出。",
+        "【作者提出的限制】摘要指出尾部接收在已報告的敏感度檢驗中維持，對齊方式或取樣選擇可能影響估計，且無法建立結構因果。",
+        "【其他限制】CBECI 衡量電力使用估計，缺少發電結構和實際碳排資訊。七日平滑與交易日對齊可能改變高頻動態，事件窗的方向亦取決於事件定義。",
+        "【APA 7】Abusamra, O. A., & Zheng, C. (2026). Crypto energy consumption and energy-transition spillovers: A quantile frequency analysis. Energy Sources, Part B: Economics, Planning, and Policy, 21(1), Article 2768962. https://doi.org/10.1080/15567249.2026.2768962",
+        "【與美智研究的關聯】5/5。與比特幣能源負荷、綠債、碳價及分位數時頻外溢直接重疊。可借鏡雙尾與事件窗分開估計，以及週頻對齊檢驗。研究未辨認幣種的漂綠聲稱，也未納入氣候政策不確定性。可與本次 Wang 等人（2026）的政策不確定性結果對讀，https://doi.org/10.1016/j.eneco.2026.109464。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "比特幣挖礦耗電在能源轉型資產系統中何時是外溢來源，何時主要接收外溢？分開檢視分布狀態、事件期間和頻帶，可避免把三種結果混為一談。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "CEC 採劍橋比特幣電力消耗指數（CBECI），為七日平滑的比特幣挖礦用電估計值。其餘節點是潔淨能源股、綠債、碳配額、石油和綠色基礎建設。各金融序列代號與轉換方式未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2015-03-31 至 2025-04-01 營業日資料。用電序列來自 CBECI。其他序列供應商、個別市場或交易所與有效樣本量未報告。 出版者資料聲明指出資料可向通訊作者合理請求。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採滾動窗 VAR 連結度，輔以分位數、頻域和事件窗估計。窗長、滯後、頻帶數值邊界與尾部分位數未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "排除 CEC 連續不變觀測後，基準分位數方向維持。改用週資料仍呈雙尾淨接收，但中位數改為微弱淨接收。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "基準中位數 CEC 小幅淨輸出、兩尾淨接收，與原方向假說不符。五個事件窗重估皆為淨輸出，COVID-19 期間平均淨外溢最大。三個預設危機窗均在較短頻帶有較大的淨輸出。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "摘要指出尾部接收在已報告的敏感度檢驗中維持，對齊方式或取樣選擇可能影響估計，且無法建立結構因果。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "CBECI 衡量電力使用估計，缺少發電結構和實際碳排資訊。七日平滑與交易日對齊可能改變高頻動態，事件窗的方向亦取決於事件定義。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與比特幣能源負荷、綠債、碳價及分位數時頻外溢直接重疊。可借鏡雙尾與事件窗分開估計，以及週頻對齊檢驗。研究未辨認幣種的漂綠聲稱，也未納入氣候政策不確定性。可與本次 Wang 等人（2026）的政策不確定性結果對讀，https://doi.org/10.1016/j.eneco.2026.109464。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-crude-oil-esg-quantile-frequency",
+      "title": "Quantile-Time Frequency Connectedness Insights from Crude oil and ESG Nexus: Evidence from Global Market Return",
+      "search_date": "2026-12-25",
+      "authors": "Saqib Gulzar；Rashida Bibi",
+      "year": "2026",
+      "journal": "Global Business Review（線上優先，卷期及頁碼未報告）",
+      "doi": "https://doi.org/10.1177/09721509261492135",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-25）",
+      "openalex_id": "W7254349719",
+      "openalex_url": "https://openalex.org/W7254349719",
+      "fulltext_url": "https://journals.sagepub.com/doi/10.1177/09721509261492135",
+      "reading_level": "摘要層級",
+      "abstract": "研究以 2011–2024 年日資料比較原油與四個全球 ESG 指數的分位數時頻外溢。原油為淨接收者，治理指數短期淨輸出、長期淨接收。社會構面在網路中的影響強於治理與環境構面，總連結度在極端分位較高。更換能源市場指標後仍得到相近結果。",
+      "tags": [
+        "quantile connectedness",
+        "frequency connectedness",
+        "dynamic spillovers"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "能源市場",
+        "金融市場"
+      ],
+      "keywords": [
+        "crude oil",
+        "ESG leaders",
+        "environmental leaders",
+        "social leaders",
+        "governance leaders"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。讀取 Crossref 收錄的出版者摘要並與 OpenAlex W7254349719 核對。SAGE 頁面回傳 403。2026-12-23 線上優先，正式卷期未報告。OpenAlex 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】原油與全球 ESG 股票指數的外溢方向及強度，如何隨市場狀態和期限改變？拆開 ESG 三構面可看出總指數掩蓋的差異。",
+        "【研究變數】原油及四個全球 ESG 指數，分別為 ESG 領導者總指數（ESG）、環境（ESGE）、社會（ESGS）和治理（ESGG）。原油合約、指數供應商與報酬公式未報告。",
+        "【資料／市場／樣本】2011-04-04 至 2024-12-31 日資料，全球 ESG 指數及原油市場。價格資料來源、原油交易地與有效樣本量未報告。",
+        "【模型與估計】比較相同頻帶跨分位數及相同分位數跨頻帶的動態連結度。摘要未報告具體 QVAR、BK、預測期、分位點或頻帶邊界。",
+        "【穩健性檢驗】作者更換能源市場指標後得到相近結果。替代指標名稱及其他檢驗規格未報告。",
+        "【主要結果】原油為淨接收者。ESG、ESGE 和 ESGS 為淨輸出者，ESGG 短期淨輸出、長期淨接收。社會構面的網路影響最強，其次為治理。極端分位的動態總連結較高。",
+        "【作者提出的限制】公開摘要未報告作者正式限制。",
+        "【其他限制】ESG 總指數與構面指數可能共享成分，宜檢查即使分開估計是否仍得到相同方向。摘要沒有說明是否控制全球股票共同因子，淨方向屬模型內的預測外溢。",
+        "【APA 7】Gulzar, S., & Bibi, R. (2026). Quantile-time frequency connectedness insights from crude oil and ESG nexus: Evidence from global market return. Global Business Review. Advance online publication. https://doi.org/10.1177/09721509261492135",
+        "【與美智研究的關聯】5/5。直接對應綠色資產與能源的分位數時頻分析。可借鏡拆分 ESG 三構面，並檢查治理外溢是否跨期限翻轉。該文公開摘要以原油與 ESG 指數為主，未列氣候風險或政策指數。可與 Fu 與 Liao（2026）的全球氣候政策不確定性研究對讀，https://doi.org/10.1002/ijfe.70111。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "原油與全球 ESG 股票指數的外溢方向及強度，如何隨市場狀態和期限改變？拆開 ESG 三構面可看出總指數掩蓋的差異。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "原油及四個全球 ESG 指數，分別為 ESG 領導者總指數（ESG）、環境（ESGE）、社會（ESGS）和治理（ESGG）。原油合約、指數供應商與報酬公式未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2011-04-04 至 2024-12-31 日資料，全球 ESG 指數及原油市場。價格資料來源、原油交易地與有效樣本量未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "比較相同頻帶跨分位數及相同分位數跨頻帶的動態連結度。摘要未報告具體 QVAR、BK、預測期、分位點或頻帶邊界。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "作者更換能源市場指標後得到相近結果。替代指標名稱及其他檢驗規格未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "原油為淨接收者。ESG、ESGE 和 ESGS 為淨輸出者，ESGG 短期淨輸出、長期淨接收。社會構面的網路影響最強，其次為治理。極端分位的動態總連結較高。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "公開摘要未報告作者正式限制。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "ESG 總指數與構面指數可能共享成分，宜檢查即使分開估計是否仍得到相同方向。摘要沒有說明是否控制全球股票共同因子，淨方向屬模型內的預測外溢。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。直接對應綠色資產與能源的分位數時頻分析。可借鏡拆分 ESG 三構面，並檢查治理外溢是否跨期限翻轉。該文公開摘要以原油與 ESG 指數為主，未列氣候風險或政策指數。可與 Fu 與 Liao（2026）的全球氣候政策不確定性研究對讀，https://doi.org/10.1002/ijfe.70111。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-green-crypto-energy-cpu-higher-moments",
+      "title": "Higher-order moment connectedness between green cryptocurrencies and energy markets: The role of climate policy uncertainty",
+      "search_date": "2026-12-25",
+      "authors": "HaiFeng Wang；Qin Long；Xi Deng；Bangzhu Zhu；DengDeng Xiao",
+      "year": "2026",
+      "journal": "Energy Economics, 161, Article 109464",
+      "doi": "https://doi.org/10.1016/j.eneco.2026.109464",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-25）",
+      "openalex_id": "W7167237633",
+      "openalex_url": "https://openalex.org/W7167237633",
+      "fulltext_url": "https://www.sciencedirect.com/science/article/pii/S0140988326003439",
+      "reading_level": "摘要層級",
+      "abstract": "作者以 R² 分解追蹤綠色加密貨幣與能源市場的波動、偏態與峰態外溢，再用時變 Granger 檢驗及馬可夫狀態轉換評估氣候政策不確定性。偏態外溢最強，其次為峰態與波動。疫情及俄烏戰爭期間的高階動差連結較高，氣候政策不確定性與成對淨外溢的關聯在高階動差尤其明顯。",
+      "tags": [
+        "R² decomposed connectedness",
+        "TVP-VAR",
+        "time-varying Granger causality",
+        "Markov regime switching"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "加密貨幣/數位金融",
+        "潔淨能源",
+        "能源市場"
+      ],
+      "keywords": [
+        "green cryptocurrencies",
+        "climate policy uncertainty",
+        "skewness",
+        "kurtosis",
+        "energy markets"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。以 Elsevier 公開摘要、方法摘錄與 RePEc、Crossref、OpenAlex W7167237633 交叉核對。期刊全文需訂閱。OpenAlex 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】氣候政策不確定性與綠色加密貨幣和能源市場間的高階動差外溢有何關聯？連結是否在壓力狀態更強？",
+        "【研究變數】觀察綠色加密貨幣及能源市場的波動、偏態與峰態，以 CPU 衡量氣候政策不確定性。可讀段落未完整列出幣種、能源定義及代理指數建構方式。",
+        "【資料／市場／樣本】資產涵蓋綠色加密貨幣與能源商品。公開摘要未報告資料庫、完整市場範圍、樣本期間、頻率與有效樣本量。",
+        "【模型與估計】以 R² 分解衡量靜態與動態外溢。用時變 Granger 預測關係檢驗和馬可夫狀態轉換評估 CPU 與成對外溢的關聯。期刊方法摘錄提及 TVP-VAR，具體設定未報告。",
+        "【穩健性檢驗】出版者摘錄報告 DCC-GARCH 的靜態連結結果與 TVP-VAR 相近，另列替代 CPU 代理指標。替代代理的完整定義與各項結果未報告。",
+        "【主要結果】偏態外溢大於峰態與波動，綠色加密貨幣是重要輸出來源。COVID-19 與俄烏戰爭期間高階動差連結達高點。CPU 與成對淨外溢有顯著關聯，且與市場狀態有關。",
+        "【作者提出的限制】公開摘要未報告作者的正式限制段。",
+        "【其他限制】高階動差估計對極端值與樣本窗敏感。以綠色加密貨幣分類作分組仍需另行核對實際能耗與碳排，才能評估漂綠。Granger 檢驗反映預測關係。",
+        "【APA 7】Wang, H., Long, Q., Deng, X., Zhu, B., & Xiao, D. (2026). Higher-order moment connectedness between green cryptocurrencies and energy markets: The role of climate policy uncertainty. Energy Economics, 161, Article 109464. https://doi.org/10.1016/j.eneco.2026.109464",
+        "【與美智研究的關聯】5/5。直接重疊 CPU、綠色加密貨幣與能源金融市場。可借鏡比較偏態和峰態在壓力期的差異，再以用電或碳足跡檢查幣種分類。此文用 R² 分解和狀態轉換，與 QVAR-BK 的預測誤差變異分解不同。可與 Abusamra 與 Zheng的用電時頻設計對讀，https://doi.org/10.1080/15567249.2026.2768962。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "氣候政策不確定性與綠色加密貨幣和能源市場間的高階動差外溢有何關聯？連結是否在壓力狀態更強？",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "觀察綠色加密貨幣及能源市場的波動、偏態與峰態，以 CPU 衡量氣候政策不確定性。可讀段落未完整列出幣種、能源定義及代理指數建構方式。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "資產涵蓋綠色加密貨幣與能源商品。公開摘要未報告資料庫、完整市場範圍、樣本期間、頻率與有效樣本量。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以 R² 分解衡量靜態與動態外溢。用時變 Granger 預測關係檢驗和馬可夫狀態轉換評估 CPU 與成對外溢的關聯。期刊方法摘錄提及 TVP-VAR，具體設定未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "出版者摘錄報告 DCC-GARCH 的靜態連結結果與 TVP-VAR 相近，另列替代 CPU 代理指標。替代代理的完整定義與各項結果未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "偏態外溢大於峰態與波動，綠色加密貨幣是重要輸出來源。COVID-19 與俄烏戰爭期間高階動差連結達高點。CPU 與成對淨外溢有顯著關聯，且與市場狀態有關。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "公開摘要未報告作者的正式限制段。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "高階動差估計對極端值與樣本窗敏感。以綠色加密貨幣分類作分組仍需另行核對實際能耗與碳排，才能評估漂綠。Granger 檢驗反映預測關係。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。直接重疊 CPU、綠色加密貨幣與能源金融市場。可借鏡比較偏態和峰態在壓力期的差異，再以用電或碳足跡檢查幣種分類。此文用 R² 分解和狀態轉換，與 QVAR-BK 的預測誤差變異分解不同。可與 Abusamra 與 Zheng的用電時頻設計對讀，https://doi.org/10.1080/15567249.2026.2768962。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-fourier-energy-agriculture-tail-spillovers",
+      "title": "Cycles Versus Shocks in Energy-to-Agriculture Spillovers: A Fourier-Adjusted Quantile Connectedness Approach",
+      "search_date": "2026-12-25",
+      "authors": "Leyla Akgün；Cemal Öztürk",
+      "year": "2027",
+      "journal": "Energies, 20(1), Article 80",
+      "doi": "https://doi.org/10.3390/en0004769669",
+      "citations": "OpenAlex 未收錄；Crossref 0（2026-12-25）",
+      "openalex_id": "",
+      "openalex_url": "",
+      "fulltext_url": "https://www.mdpi.com/1996-1073/20/1/80",
+      "reading_level": "摘要層級",
+      "abstract": "以三項能源及九項農產品期貨比較日報酬、傅立葉循環偏離及週實現波動三層的分位數外溢。循環偏離層的能源對農業外溢占系統預測誤差變異比重在下尾為 4.9%、上尾為 2.3%，日報酬層未呈現這項差距。波動連結在兩尾上升。疫情前後的變化經 Holm 校正後未達顯著。",
+      "tags": [
+        "quantile connectedness",
+        "Fourier decomposition",
+        "centred quantile residuals",
+        "bootstrap"
+      ],
+      "topics": [
+        "能源市場",
+        "原物料/商品",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "energy futures",
+        "agricultural futures",
+        "realised volatility",
+        "energy-to-food spillovers"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 MDPI 早期公開頁和 Crossref。DOI 已能解析至同一篇，OpenAlex 以 DOI 查無作品，因此 ID、連結與引用數未取得。期刊 PDF 端點回傳 403。2026-12-24 首次線上發布，正式卷期列 2027 年。Crossref 未列撤稿更新。",
+        "【研究問題與動機】能源至農產品的下尾外溢，是否在日報酬中被掩蓋，並在較慢的價格偏離或波動中出現？",
+        "【研究變數】三種能源與九種農產品期貨。由對數價格分解循環並取得偏離，再比較日報酬、循環偏離和週實現波動。個別合約及定義細節未報告。",
+        "【資料／市場／樣本】2007 年 7 月至 2026 年 10 月，採日報酬與週實現波動。交易所、資料商與各層有效樣本量未報告。",
+        "【模型與估計】以單頻傅立葉分解區分價格週期與偏離，分層估計分位數外溢並置中分位數殘差。尾部分位點、濾波參數與預測期未報告。",
+        "【穩健性檢驗】每次 bootstrap 重新估計分解，89% 重抽樣的上下尾差距為正。多數替代濾波、美元控制、剔除單一商品或危機的結果維持。疫情前後差異經 Holm 校正後不顯著。",
+        "【主要結果】報酬層各分位的連結近乎持平。循環偏離層的能源對農業外溢占比下尾 4.9%、上尾 2.3%。週波動層雙尾連結較高。",
+        "【作者提出的限制】作者指出下尾差距估計不精確，較長期偏離較容易看見差距。外溢量是模型的預測誤差變異比重。",
+        "【其他限制】單頻循環假設的適用性取決於樣本和商品規格。期貨連結也不足以推論特定國家的零售糧價或家庭通膨。",
+        "【APA 7】Akgün, L., & Öztürk, C. (2027). Cycles versus shocks in energy-to-agriculture spillovers: A Fourier-adjusted quantile connectedness approach. Energies, 20(1), Article 80. https://doi.org/10.3390/en0004769669",
+        "【與美智研究的關聯】4/5。與能源至糧食市場的尾部傳遞和時頻區分重疊。可借鏡分別檢查日報酬、慢週期與波動，並在重抽樣時重做分解。本文沒有荷莫茲事件識別或埃及資料。可與 Hadjira 等人（2026）在能源出口國的油價與通膨分位數研究對讀，https://doi.org/10.1007/s12197-026-09800-x。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "能源至農產品的下尾外溢，是否在日報酬中被掩蓋，並在較慢的價格偏離或波動中出現？",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "三種能源與九種農產品期貨。由對數價格分解循環並取得偏離，再比較日報酬、循環偏離和週實現波動。個別合約及定義細節未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2007 年 7 月至 2026 年 10 月，採日報酬與週實現波動。交易所、資料商與各層有效樣本量未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以單頻傅立葉分解區分價格週期與偏離，分層估計分位數外溢並置中分位數殘差。尾部分位點、濾波參數與預測期未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "每次 bootstrap 重新估計分解，89% 重抽樣的上下尾差距為正。多數替代濾波、美元控制、剔除單一商品或危機的結果維持。疫情前後差異經 Holm 校正後不顯著。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "報酬層各分位的連結近乎持平。循環偏離層的能源對農業外溢占比下尾 4.9%、上尾 2.3%。週波動層雙尾連結較高。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出下尾差距估計不精確，較長期偏離較容易看見差距。外溢量是模型的預測誤差變異比重。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "單頻循環假設的適用性取決於樣本和商品規格。期貨連結也不足以推論特定國家的零售糧價或家庭通膨。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與能源至糧食市場的尾部傳遞和時頻區分重疊。可借鏡分別檢查日報酬、慢週期與波動，並在重抽樣時重做分解。本文沒有荷莫茲事件識別或埃及資料。可與 Hadjira 等人（2026）在能源出口國的油價與通膨分位數研究對讀，https://doi.org/10.1007/s12197-026-09800-x。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-geopolitical-risk-monetary-tail-synchronization",
+      "title": "Geopolitical risk and the pseudo-synchronization of monetary policy in emerging markets: connectedness in the tails",
+      "search_date": "2026-12-25",
+      "authors": "Alejandro Perez-y-Soto-Dominguez；Juan Manuel Candelo-Viafara；Diana Marcela Rueda-Duarte",
+      "year": "2027",
+      "journal": "International Economics and Economic Policy, 24(1), Article 17",
+      "doi": "https://doi.org/10.1007/s10368-026-00830-8",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-25）",
+      "openalex_id": "W7240065655",
+      "openalex_url": "https://openalex.org/W7240065655",
+      "fulltext_url": "https://ideas.repec.org/a/kap/iecepo/v24y2027i1d10.1007_s10368-026-00830-8.html",
+      "reading_level": "摘要層級",
+      "abstract": "研究以九個新興經濟體的月短期利率衡量貨幣政策網路，檢視地緣政治風險與連結度變動的分位數關係。兩者在條件下尾負相關、中位附近不顯著、上尾正相關。地緣風險和連結度變動同在上尾時，正向關聯最強。跨國利率偶有同方向調整。",
+      "tags": [
+        "TVP-VAR connectedness",
+        "quantile regression",
+        "quantile-on-quantile regression",
+        "quantile-on-quantile connectedness"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "geopolitical risk",
+        "emerging markets",
+        "short-term interest rates",
+        "monetary policy synchronization",
+        "global financial cycle"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。讀取 RePEc 收錄的 Springer 摘要，並與 Crossref 及 OpenAlex W7240065655 核對。Crossref 正式卷期為 2027 年 2 月、文章編號 17，2026-11-27 先行上線。OpenAlex 未標記撤稿，Crossref 未列撤稿更新。",
+        "【研究問題與動機】地緣政治風險是否與新興經濟體貨幣政策的表觀同步有關？連結度下降、平穩和上升時的關聯是否不同？",
+        "【研究變數】使用短期利率衡量貨幣條件，分析貨幣政策連結度變動（ΔMPCI）與地緣政治風險（GPR）。另以利率調整方向衡量同步。指標詳細公式未報告。",
+        "【資料／市場／樣本】九個新興經濟體的平衡月資料，2000 年 7 月至 2025 年 10 月。完整國家名單、原始資料來源與有效估計樣本量未報告。",
+        "【模型與估計】結合 TVP-VAR 連結度、分位數迴歸、分位對分位迴歸及連結度，另以同方向利率變動衡量表觀同步。摘要未列滯後、頻帶或隨機波動設定。",
+        "【穩健性檢驗】控制美國貨幣條件、Brent 原油報酬及全球金融不確定性後，主要分位數關係大致維持。各控制變數完整代理與額外檢驗未報告。",
+        "【主要結果】GPR 與 ΔMPCI 在下尾負相關、中位附近不顯著、上尾正相關。雙上尾的正向關聯最強。GPR 與網路重組幅度的關聯，比與單一方向變化的關聯更一致。",
+        "【作者提出的限制】公開摘要未報告正式限制段。作者以表觀同步描述偶發的同方向利率調整。",
+        "【其他限制】短期利率的共同調整可能來自全球因子，月資料也可能掩蓋政策公布的先後。可讀證據無法判定各國是否主動協調。",
+        "【APA 7】Perez-y-Soto-Dominguez, A., Candelo-Viafara, J. M., & Rueda-Duarte, D. M. (2027). Geopolitical risk and the pseudo-synchronization of monetary policy in emerging markets: Connectedness in the tails. International Economics and Economic Policy, 24(1), Article 17. https://doi.org/10.1007/s10368-026-00830-8",
+        "【與美智研究的關聯】4/5。可把 GPR 拆解為如何影響網路重組幅度與方向，作為研究 CPU 外溢的設計參照。本文研究利率、採月頻，且摘要未確認 BK 或 TVP-VAR-SV。其分位組合可和 Gabauer 與 Stenfors（2024）的美債殖利率曲線範例對讀，https://doi.org/10.1016/j.frl.2023.104852。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "地緣政治風險是否與新興經濟體貨幣政策的表觀同步有關？連結度下降、平穩和上升時的關聯是否不同？",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "使用短期利率衡量貨幣條件，分析貨幣政策連結度變動（ΔMPCI）與地緣政治風險（GPR）。另以利率調整方向衡量同步。指標詳細公式未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "九個新興經濟體的平衡月資料，2000 年 7 月至 2025 年 10 月。完整國家名單、原始資料來源與有效估計樣本量未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "結合 TVP-VAR 連結度、分位數迴歸、分位對分位迴歸及連結度，另以同方向利率變動衡量表觀同步。摘要未列滯後、頻帶或隨機波動設定。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "控制美國貨幣條件、Brent 原油報酬及全球金融不確定性後，主要分位數關係大致維持。各控制變數完整代理與額外檢驗未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "GPR 與 ΔMPCI 在下尾負相關、中位附近不顯著、上尾正相關。雙上尾的正向關聯最強。GPR 與網路重組幅度的關聯，比與單一方向變化的關聯更一致。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "公開摘要未報告正式限制段。作者以表觀同步描述偶發的同方向利率調整。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "短期利率的共同調整可能來自全球因子，月資料也可能掩蓋政策公布的先後。可讀證據無法判定各國是否主動協調。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可把 GPR 拆解為如何影響網路重組幅度與方向，作為研究 CPU 外溢的設計參照。本文研究利率、採月頻，且摘要未確認 BK 或 TVP-VAR-SV。其分位組合可和 Gabauer 與 Stenfors（2024）的美債殖利率曲線範例對讀，https://doi.org/10.1016/j.frl.2023.104852。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-algeria-oil-fx-inflation-qq-connectedness",
+      "title": "Nonlinear and asymmetric spillovers from oil prices and exchange rates to inflation: evidence from Algeria using quantile-on-quantile connectedness",
+      "search_date": "2026-12-25",
+      "authors": "Abdelmounaim Hadjira；Abdelmounaim Rezki；Bouchelaghem Amirouche；Lounnas Soufyane",
+      "year": "2026",
+      "journal": "Journal of Economics and Finance, 50(1), Article 61",
+      "doi": "https://doi.org/10.1007/s12197-026-09800-x",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-25）",
+      "openalex_id": "W7240266290",
+      "openalex_url": "https://openalex.org/W7240266290",
+      "fulltext_url": "https://link.springer.com/article/10.1007/s12197-026-09800-x",
+      "reading_level": "摘要層級",
+      "abstract": "以阿爾及利亞月度資料估計通膨與實質油價、實質有效匯率變動的分位對分位連結。極端組合的總連結普遍強於聯合中位數。匯率與通膨之間，同方向分位的連結在樣本期間持續高於反向分位。油價與通膨則大致從 2018 年末才形成相近模式。方向和幅度對模型選擇有敏感度。",
+      "tags": [
+        "quantile-on-quantile connectedness",
+        "quantile regression",
+        "identification sensitivity"
+      ],
+      "topics": [
+        "宏觀總體",
+        "能源市場"
+      ],
+      "keywords": [
+        "Algeria",
+        "inflation",
+        "real oil prices",
+        "real effective exchange rate",
+        "tail dependence"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Springer 公開摘要與資料聲明、RePEc、Crossref 及 OpenAlex W7240266290。出版者正文需訂閱。OpenAlex 未標記撤稿，Crossref 未列撤稿更新。 後兩位作者的姓氏依校方資料與其其他著作核對。",
+        "【研究問題與動機】阿爾及利亞的通膨、實質油價和實質有效匯率關係，是否因衝擊落在同側尾部或相反尾部而改變？",
+        "【研究變數】通膨、實質油價變動和實質有效匯率變動。資料預覽未交代完整指標基期與轉換公式。",
+        "【資料／市場／樣本】阿爾及利亞月資料，2006 年 1 月至 2025 年 8 月。出版者資料聲明列 IMF、EIA 和 FRED，個別序列代碼及有效估計樣本量未報告。",
+        "【模型與估計】依 Gabauer 與 Stenfors 的分位對分位連結架構，分別估計油價與通膨、匯率與通膨的分布及動態關係。公開預覽未完整交代基準規格。",
+        "【穩健性檢驗】替代規格維持主要分布型態，連結幅度及淨輸出方向對模型與識別設定有敏感度。出版者公開圖表列三、六、十二期滯後的比較。",
+        "【主要結果】極端分位組合連結普遍高於聯合中位數。匯率與通膨的同向分位連結持續高於反向，油價與通膨約自 2018 年末才呈現同向分位主導。淨輸出角色隨狀態而變。",
+        "【作者提出的限制】作者指出連結度幅度及方向對模型設定與識別選項敏感，並將結果界定為預測外溢。",
+        "【其他限制】油氣出口國的油價與匯率環境不一定適用於依賴進口的經濟體。月資料也可能平滑地緣事件後的短期價格調整。",
+        "【APA 7】Hadjira, A., Rezki, A., Bouchelaghem, A., & Lounnas, S. (2026). Nonlinear and asymmetric spillovers from oil prices and exchange rates to inflation: Evidence from Algeria using quantile-on-quantile connectedness. Journal of Economics and Finance, 50(1), Article 61. https://doi.org/10.1007/s12197-026-09800-x",
+        "【與美智研究的關聯】4/5。與能源價格至通膨的尾部傳遞高度重疊。可借鏡同向與反向分位的對照，以及油價和匯率分開建模。阿爾及利亞的全項通膨與油氣出口結構不同於埃及糧食通膨。可與 Gabauer 與 Stenfors（2024）的原始 QQ 方法對讀，https://doi.org/10.1016/j.frl.2023.104852。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "阿爾及利亞的通膨、實質油價和實質有效匯率關係，是否因衝擊落在同側尾部或相反尾部而改變？",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "通膨、實質油價變動和實質有效匯率變動。資料預覽未交代完整指標基期與轉換公式。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "阿爾及利亞月資料，2006 年 1 月至 2025 年 8 月。出版者資料聲明列 IMF、EIA 和 FRED，個別序列代碼及有效估計樣本量未報告。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "依 Gabauer 與 Stenfors 的分位對分位連結架構，分別估計油價與通膨、匯率與通膨的分布及動態關係。公開預覽未完整交代基準規格。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "替代規格維持主要分布型態，連結幅度及淨輸出方向對模型與識別設定有敏感度。出版者公開圖表列三、六、十二期滯後的比較。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "極端分位組合連結普遍高於聯合中位數。匯率與通膨的同向分位連結持續高於反向，油價與通膨約自 2018 年末才呈現同向分位主導。淨輸出角色隨狀態而變。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出連結度幅度及方向對模型設定與識別選項敏感，並將結果界定為預測外溢。",
+          "confidence": "mid",
+          "source": "公開摘要及可核對的出版者書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "油氣出口國的油價與匯率環境不一定適用於依賴進口的經濟體。月資料也可能平滑地緣事件後的短期價格調整。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與能源價格至通膨的尾部傳遞高度重疊。可借鏡同向與反向分位的對照，以及油價和匯率分開建模。阿爾及利亞的全項通膨與油氣出口結構不同於埃及糧食通膨。可與 Gabauer 與 Stenfors（2024）的原始 QQ 方法對讀，https://doi.org/10.1016/j.frl.2023.104852。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-25-two-way-grouped-quantile-network-var",
+      "title": "Two-Way Homogeneity Pursuit for Quantile Network Vector Autoregression",
+      "search_date": "2026-12-25",
+      "authors": "Wenyang Liu；Ganggang Xu；Jianqing Fan；Xuening Zhu",
+      "year": "2026",
+      "journal": "Journal of the American Statistical Association（線上優先，出版者暫列 1–17 頁）",
+      "doi": "https://doi.org/10.1080/01621459.2026.2732273",
+      "citations": "OpenAlex 7；Crossref 0（2026-12-25）",
+      "openalex_id": "W4396570253",
+      "openalex_url": "https://openalex.org/W4396570253",
+      "fulltext_url": "https://arxiv.org/html/2404.18732v2",
+      "reading_level": "全文精讀",
+      "abstract": "提出雙向分組網路分位數自迴歸，分別估計節點的接收及輸出群組，以刻畫有方向性的異質互動。在理論條件下，群數高估時仍可一致估計，正確選取群數時參數具有漸近常態性。模擬顯示在資料確有雙向群組時，參數估計可優於單群組模型。修訂版以 355 個新浪微博帳號示範，最後採四個接收群與三個輸出群。",
+      "tags": [
+        "network QVAR",
+        "two-way grouped network quantile autoregression",
+        "latent groups",
+        "quantile information criterion"
+      ],
+      "topics": [
+        "方法論"
+      ],
+      "keywords": [
+        "directional network",
+        "node clustering",
+        "heterogeneous effects",
+        "quantile inference",
+        "TGNQ"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。採合法公開的 arXiv 2404.18732v2，2026-09-11 修訂版。期刊 DOI 與正式書目由 Crossref 核對。OpenAlex W4396570253 將預印本及期刊版本合併計引，七次為作品層級。期刊正文端點回傳 403。",
+        "【研究問題與動機】高維有向網路中，同一節點的傳遞力和接收敏感度可以不同，如何用分位數模型估計兩種群組並保留參數可解讀性？",
+        "【研究變數】反應變數為每日發文數加一後取對數。鄰接關係由追蹤網路給定。控制週末、國定假日及七項帳號特徵，包括帳號年資、地區與認證等。",
+        "【資料／市場／樣本】中國新浪微博 355 個活躍帳號，2014-01-01 至 2014-03-19，連續 78 天。前 71 天訓練，最後一週作驗證，再用全樣本重估。",
+        "【模型與估計】以共享於各分位的兩套潛在分組限制動態係數。用座標下降和群組精修估計，並以分位數資訊準則選群。理論給出群數高估時的一致性及正確分群時的漸近常態。",
+        "【穩健性檢驗】以區塊模型與冪律網路進行模擬，檢查高估、低估和錯設分組，並與單向分組 QGNAR 比較。實證以最後一週比較輸出群數。",
+        "【主要結果】在雙向結構的模擬中，TGNQ 的網路係數估計誤差較 QGNAR 小。微博的資訊準則選四個接收和四個輸出群，採留出週的預測損失選三個輸出群後重估。部分大眾媒體帳號所在的輸出群在高分位具有較強、主要為正的網路係數。",
+        "【作者提出的限制】作者指出拓展至時變網路、網路結構不確定下的推論、增加共變量與更大型網路的計算效率仍待研究。",
+        "【其他限制】群組跨分位固定，若金融市場節點在危機期重新分群，需額外驗證。實證採社群發文資料，無法直接判斷資產外溢網路的分群效果。",
+        "【APA 7】Liu, W., Xu, G., Fan, J., & Zhu, X. (2026). Two-way homogeneity pursuit for quantile network vector autoregression. Journal of the American Statistical Association. Advance online publication. https://doi.org/10.1080/01621459.2026.2732273",
+        "【與美智研究的關聯】4/5。與高維 QVAR 及尾部網路方向重疊。可用雙向分組比較金融市場的傳遞者與接收者，再檢查事件前後的群組穩定性。本文的預先給定網路和分組係數與 jQIRF、jQFEVD 或 BK 外溢量不同。可與 Ando 等人（2022）比較，https://doi.org/10.1287/mnsc.2021.3984。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "高維有向網路中，同一節點的傳遞力和接收敏感度可以不同，如何用分位數模型估計兩種群組並保留參數可解讀性？",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "反應變數為每日發文數加一後取對數。鄰接關係由追蹤網路給定。控制週末、國定假日及七項帳號特徵，包括帳號年資、地區與認證等。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國新浪微博 355 個活躍帳號，2014-01-01 至 2014-03-19，連續 78 天。前 71 天訓練，最後一週作驗證，再用全樣本重估。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以共享於各分位的兩套潛在分組限制動態係數。用座標下降和群組精修估計，並以分位數資訊準則選群。理論給出群數高估時的一致性及正確分群時的漸近常態。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以區塊模型與冪律網路進行模擬，檢查高估、低估和錯設分組，並與單向分組 QGNAR 比較。實證以最後一週比較輸出群數。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "在雙向結構的模擬中，TGNQ 的網路係數估計誤差較 QGNAR 小。微博的資訊準則選四個接收和四個輸出群，採留出週的預測損失選三個輸出群後重估。部分大眾媒體帳號所在的輸出群在高分位具有較強、主要為正的網路係數。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出拓展至時變網路、網路結構不確定下的推論、增加共變量與更大型網路的計算效率仍待研究。",
+          "confidence": "mid",
+          "source": "arXiv 2404.18732v2 全文",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "群組跨分位固定，若金融市場節點在危機期重新分群，需額外驗證。實證採社群發文資料，無法直接判斷資產外溢網路的分群效果。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與高維 QVAR 及尾部網路方向重疊。可用雙向分組比較金融市場的傳遞者與接收者，再檢查事件前後的群組穩定性。本文的預先給定網路和分組係數與 jQIRF、jQFEVD 或 BK 外溢量不同。可與 Ando 等人（2022）比較，https://doi.org/10.1287/mnsc.2021.3984。",
+          "confidence": "mid",
+          "source": "依可核驗資料判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-24-global-cpu-energy-carbon-frequency",
       "title": "Dynamic Spillover Effects of Climate Policy Uncertainty on Energy and Carbon Markets",
