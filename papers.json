@@ -1,6 +1,6 @@
 {
-  "total": 373,
-  "updated": "2026-12-25 20:11:11",
+  "total": 377,
+  "updated": "2026-12-26 20:08:30",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,457 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-26-china-green-bonds-epu-gpr-lng",
+      "title": "Economic Policy Uncertainty, Geopolitical Dynamics, Energy Prices and Green Bond Returns",
+      "search_date": "2026-12-26",
+      "authors": "Xiaohui Qu；Chaokai Xue；Mahmood Ahmad；Qun Gao；Yuxi Wu",
+      "year": "2026",
+      "journal": "Politická ekonomie, 74(6), 1034–1063",
+      "doi": "https://doi.org/10.18267/j.polek.1517",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-26）",
+      "openalex_id": "W7127995688",
+      "openalex_url": "https://openalex.org/W7127995688",
+      "fulltext_url": "https://polek.vse.cz/pdfs/pol/2026/06/01.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "本文以中國綠債與四項風險指標的月資料，估計不同分位的雙變量關聯與時間頻率共振。中國經濟政策不確定性與綠債在低分位呈負向，中高分位轉正。地緣威脅與實際事件的對應結果不同，進口 LNG 價格則在綠債較高分位出現負向關聯。多組分位 Granger 檢定顯示雙向預測關係。",
+      "tags": [
+        "quantile-on-quantile regression",
+        "quantile Granger causality",
+        "wavelet coherence",
+        "quantile cointegration"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "地緣政治/國防",
+        "能源市場"
+      ],
+      "keywords": [
+        "China Bond green bond index",
+        "economic policy uncertainty",
+        "geopolitical threats",
+        "geopolitical acts",
+        "imported LNG"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。採期刊正式 PDF 的第 1034–1063 頁。PDF 首頁引用欄的末頁 1065 與正式期目、Crossref 及 PDF 最末頁不一致，採 1063。",
+        "【研究問題與動機】檢驗中國綠債與景氣政策不確定性、地緣情勢與天然氣價格間的關聯，尤其關注平均估計是否掩蓋尾部的符號變化，以及市場共振是否因期間與頻率而異。見第 1041–1043 頁。",
+        "【研究變數】GB 是 Wind 的 China Bond 綠債指數，EPU 為 Davis 等人的中國經濟政策不確定性指數，GPRT 與 GPRA 分別衡量 Caldara–Iacoviello 的地緣威脅新聞與事件新聞，LNG 採中國進口液化天然氣平均價格作代理。表 1 及 §3.1 稱對所有序列取對數，綠債資料列為指數。",
+        "【資料／市場／樣本】中國，2012 年 8 月至 2022 年 7 月，月頻。來源為 Wind、Davis 等人（2019）、Caldara 與 Iacoviello（2022）及 Wang 等人（2024）。日期涵蓋 120 個月，實際納入樣本量與缺值處理未報告。",
+        "【模型與估計】採 Sim–Zhou 雙分位迴歸，核帶寬 0.05，搭配 Troster 分位 Granger 檢定與小波相干。表 4–5 檢查分位單根與共整合，表 6 檢驗預測方向，圖 6 顯示局部共振及相位。方法以雙變量配對為主。",
+        "【穩健性檢驗】第 1054–1055 頁圖 5 將各雙分位係數沿解釋變數分位平均後，對照一般分位迴歸係數，兩者走勢相近。表 6 在多個分位檢出雙向預測關係，作為另一種關聯證據。",
+        "【主要結果】圖 1 顯示 EPU 與綠債低分位同處時斜率為負，中高分位轉正。圖 2 顯示綠債 0.80–0.95 與威脅 0.30–0.45 組合為正。地緣事件多呈負向。圖 4 顯示 LNG 與較高綠債分位（0.70–0.90）具負向關聯，圖 6 顯示 2020 年後 LNG 與綠債在中高頻多呈負向。",
+        "【作者提出的限制】第 1057 頁指出樣本限於中國綠債及有限風險變數。作者建議比較歐美市場，並納入監管變化、技術進步與投資人情緒。",
+        "【其他限制】資料表的綠債指數對數與標題中的報酬用語存在區別，引用時應交代資料轉換。雙變量估計可能混入共同因子，小波同動與 Granger 預測方向亦不足以識別政策或能源價格的結構因果。",
+        "【APA 7】Qu, X., Xue, C., Ahmad, M., Gao, Q., & Wu, Y. (2026). Economic policy uncertainty, geopolitical dynamics, energy prices and green bond returns. Politická ekonomie, 74(6), 1034–1063. https://doi.org/10.18267/j.polek.1517",
+        "【與美智研究的關聯】4/5。與美智研究重疊於綠債、能源與不確定性的尾部分位及跨頻率結果。可用 GPRT 與 GPRA 分拆作敏感度檢查，再在 QVAR 網路檢視方向是否一致。此研究聚焦中國、用 EPU 與雙變量工具。可並讀同站的氣候政策不確定性 × 綠債研究，https://doi.org/10.15295/bmij.v14i1.2728。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗中國綠債與景氣政策不確定性、地緣情勢與天然氣價格間的關聯，尤其關注平均估計是否掩蓋尾部的符號變化，以及市場共振是否因期間與頻率而異。見第 1041–1043 頁。",
+          "confidence": "mid",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "GB 是 Wind 的 China Bond 綠債指數，EPU 為 Davis 等人的中國經濟政策不確定性指數，GPRT 與 GPRA 分別衡量 Caldara–Iacoviello 的地緣威脅新聞與事件新聞，LNG 採中國進口液化天然氣平均價格作代理。表 1 及 §3.1 稱對所有序列取對數，綠債資料列為指數。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國，2012 年 8 月至 2022 年 7 月，月頻。來源為 Wind、Davis 等人（2019）、Caldara 與 Iacoviello（2022）及 Wang 等人（2024）。日期涵蓋 120 個月，實際納入樣本量與缺值處理未報告。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採 Sim–Zhou 雙分位迴歸，核帶寬 0.05，搭配 Troster 分位 Granger 檢定與小波相干。表 4–5 檢查分位單根與共整合，表 6 檢驗預測方向，圖 6 顯示局部共振及相位。方法以雙變量配對為主。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "第 1054–1055 頁圖 5 將各雙分位係數沿解釋變數分位平均後，對照一般分位迴歸係數，兩者走勢相近。表 6 在多個分位檢出雙向預測關係，作為另一種關聯證據。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "圖 1 顯示 EPU 與綠債低分位同處時斜率為負，中高分位轉正。圖 2 顯示綠債 0.80–0.95 與威脅 0.30–0.45 組合為正。地緣事件多呈負向。圖 4 顯示 LNG 與較高綠債分位（0.70–0.90）具負向關聯，圖 6 顯示 2020 年後 LNG 與綠債在中高頻多呈負向。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "第 1057 頁指出樣本限於中國綠債及有限風險變數。作者建議比較歐美市場，並納入監管變化、技術進步與投資人情緒。",
+          "confidence": "high",
+          "source": "期刊正式全文，第 1042–1057 頁，表 1、4–6 與圖 1–6",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "資料表的綠債指數對數與標題中的報酬用語存在區別，引用時應交代資料轉換。雙變量估計可能混入共同因子，小波同動與 Granger 預測方向亦不足以識別政策或能源價格的結構因果。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與美智研究重疊於綠債、能源與不確定性的尾部分位及跨頻率結果。可用 GPRT 與 GPRA 分拆作敏感度檢查，再在 QVAR 網路檢視方向是否一致。此研究聚焦中國、用 EPU 與雙變量工具。可並讀同站的氣候政策不確定性 × 綠債研究，https://doi.org/10.15295/bmij.v14i1.2728。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-26-climate-risk-green-finance-shipping",
+      "title": "Quantile time–frequency connectedness between green finance and shipping markets: The role of climate transition and physical risks",
+      "search_date": "2026-12-26",
+      "authors": "Ailing Feng；Yanhui Chen",
+      "year": "2025",
+      "journal": "International Review of Economics & Finance, 104, Article 104704",
+      "doi": "https://doi.org/10.1016/j.iref.2025.104704",
+      "citations": "OpenAlex 10；Crossref 9（2026-12-26）",
+      "openalex_id": "W4415390795",
+      "openalex_url": "https://openalex.org/W4415390795",
+      "fulltext_url": "",
+      "reading_level": "摘要層級",
+      "abstract": "研究將綠色金融與航運置於分位數與時間尺度框架中。極端狀態下外溢更強且更持久，下尾綠色金融居主導，上尾則由航運外溢主導，短期以散裝航運較突出，長期油輪航運更強。轉型風險對極端外溢有長期預測關係，地緣事件期間該關係較易變動。",
+      "tags": [
+        "quantile time–frequency connectedness",
+        "time-varying Granger causality",
+        "extreme risk spillovers"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "green finance",
+        "dry bulk shipping",
+        "tanker shipping",
+        "physical climate risk",
+        "transition climate risk"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Elsevier 與 RePEc 公開摘要及正式卷次。出版社將文章標為開放取用，直接 PDF 入口回應 403，本次未取得全文。",
+        "【研究問題與動機】檢驗綠色金融和航運在極端行情如何相互傳遞風險，以及氣候物理風險與轉型風險對極端外溢的預測關係是否隨事件與時間尺度改變。",
+        "【研究變數】包括綠色金融資產、散裝航運、油輪航運，以及氣候物理風險和轉型風險。各資產價格指數、氣候指數構造和變數轉換未報告。",
+        "【資料／市場／樣本】公開摘要未報告資料供應商、各標的國家或市場地域、樣本起迄、頻率及樣本量。",
+        "【模型與估計】估計分位時頻極端風險外溢，另以時變 Granger 檢驗評估氣候風險對極端外溢的預測內容。具體分位、頻帶界線、滯後數和變異數分解設定未報告。",
+        "【穩健性檢驗】公開摘要未報告替代指數、頻帶或窗口的敏感度檢查。摘要報告重大事件下的預測關係變動，可用於設計事件比較。",
+        "【主要結果】極端行情的外溢強度與持續性均上升。下尾由綠色金融主導，上尾由航運主導，其中散裝航運在短期較突出，油輪航運的長期影響更強。轉型與物理風險均呈 Granger 預測關係，轉型風險有長期預測關係，且在地緣衝突期間的變化較大。公開摘要未提供外溢數值。",
+        "【作者提出的限制】未能由公開摘要核實作者自述的限制。",
+        "【其他限制】氣候風險與溢出可能共同反映政策、能源價格或航運需求變動。時變 Granger 提供預測的方向，評估因果效應需要額外識別。無法由公開摘錄核對尾部分位的不確定性。",
+        "【APA 7】Feng, A., & Chen, Y. (2025). Quantile time–frequency connectedness between green finance and shipping markets: The role of climate transition and physical risks. International Review of Economics & Finance, 104, Article 104704. https://doi.org/10.1016/j.iref.2025.104704",
+        "【與美智研究的關聯】5/5。對美智的氣候風險 × 綠色資產與航運尾部研究，直接提供分離轉型與物理風險、分開散裝與油輪市場，以及上下尾比較的設計。此篇沒有在摘要確認 CPU、TVP-VAR-SV 或 BK 的具體設定。可和站上碳市場 × 航運研究 https://doi.org/10.1016/j.retrec.2026.101827 及 https://doi.org/10.1016/j.frl.2026.109720 對照。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗綠色金融和航運在極端行情如何相互傳遞風險，以及氣候物理風險與轉型風險對極端外溢的預測關係是否隨事件與時間尺度改變。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "包括綠色金融資產、散裝航運、油輪航運，以及氣候物理風險和轉型風險。各資產價格指數、氣候指數構造和變數轉換未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "公開摘要未報告資料供應商、各標的國家或市場地域、樣本起迄、頻率及樣本量。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "估計分位時頻極端風險外溢，另以時變 Granger 檢驗評估氣候風險對極端外溢的預測內容。具體分位、頻帶界線、滯後數和變異數分解設定未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要未報告替代指數、頻帶或窗口的敏感度檢查。摘要報告重大事件下的預測關係變動，可用於設計事件比較。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "極端行情的外溢強度與持續性均上升。下尾由綠色金融主導，上尾由航運主導，其中散裝航運在短期較突出，油輪航運的長期影響更強。轉型與物理風險均呈 Granger 預測關係，轉型風險有長期預測關係，且在地緣衝突期間的變化較大。公開摘要未提供外溢數值。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "未能由公開摘要核實作者自述的限制。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與 RePEc 公開書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "氣候風險與溢出可能共同反映政策、能源價格或航運需求變動。時變 Granger 提供預測的方向，評估因果效應需要額外識別。無法由公開摘錄核對尾部分位的不確定性。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。對美智的氣候風險 × 綠色資產與航運尾部研究，直接提供分離轉型與物理風險、分開散裝與油輪市場，以及上下尾比較的設計。此篇沒有在摘要確認 CPU、TVP-VAR-SV 或 BK 的具體設定。可和站上碳市場 × 航運研究 https://doi.org/10.1016/j.retrec.2026.101827 及 https://doi.org/10.1016/j.frl.2026.109720 對照。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-26-green-conventional-crypto-qqvar",
+      "title": "Asymmetric risk spillovers between green and conventional cryptocurrencies: Evidence from a quantile-on-quantile VAR with geopolitical and financial risks",
+      "search_date": "2026-12-26",
+      "authors": "Hayfa Kazouz；Mohamed Yousfi",
+      "year": "2026",
+      "journal": "Development and Sustainability in Economics and Finance, 9, Article 100110",
+      "doi": "https://doi.org/10.1016/j.dsef.2025.100110",
+      "citations": "OpenAlex 6；Crossref 3（2026-12-26）",
+      "openalex_id": "W7117367477",
+      "openalex_url": "https://openalex.org/W7117367477",
+      "fulltext_url": "",
+      "reading_level": "摘要層級",
+      "abstract": "研究用雙分位 VAR 追蹤節能與高耗能加密資產、地緣政治風險及金融壓力的風險傳遞。金融壓力情境的連結度接近完全連結，比特幣與以太幣為主要波動來源，Power Ledger 在多頭情境的淨外溢角色較突出。",
+      "tags": [
+        "quantile-on-quantile VAR",
+        "quantile-on-quantile connectedness",
+        "cryptocurrency risk spillovers"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "潔淨能源",
+        "地緣政治/國防",
+        "金融市場"
+      ],
+      "keywords": [
+        "proof of work",
+        "proof of stake",
+        "Bitcoin",
+        "Ethereum",
+        "Power Ledger",
+        "financial stress",
+        "geopolitical risk"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對 Elsevier 公開摘要、正式卷次與 Crossref、OpenAlex。出版社全文入口回應 403，資料與估計細節限於可見摘要。",
+        "【研究問題與動機】研究不同共識機制的加密資產在極端市場下如何互傳風險，以及地緣政治事件與金融壓力是否伴隨傳遞重心或方向改變。",
+        "【研究變數】研究區分 Proof of Stake 節能型與 Proof of Work 高能耗型資產，公開摘要點名 Bitcoin、Ethereum、Power Ledger，另納入地緣政治風險指數和金融壓力指數。各指數版本、完整幣別、報酬或波動代理定義未報告。",
+        "【資料／市場／樣本】2021 年 9 月至 2025 年 7 月的日資料，標的為加密市場及金融與地緣風險指標。各序列資料供應商、納入的國家或交易所、共同交易日清理方式及有效樣本量未報告。出版社列資料可應要求取得。",
+        "【模型與估計】採用雙分位向量自迴歸描繪極端情境的風險連結，並追蹤傳遞方向隨時間變動。分位點、滯後階數、視窗及預測期設定未報告。",
+        "【穩健性檢驗】公開摘要未報告替代分位、不同樣本期、替代分類、標準誤或其他穩健性檢驗。",
+        "【主要結果】金融壓力期間加密資產的估計連結度接近完全，Bitcoin、Ethereum 為波動的重要來源，Power Ledger 在多頭狀態是重要的淨傳遞者。摘要指出回饋作用為主要傳遞來源，而地緣政治危機可暫時改寫傳遞管道，未提供數值或統計區間。",
+        "【作者提出的限制】未能由公開摘要核實作者自述的限制。",
+        "【其他限制】共識機制分類只有能源效率的間接資訊，無法由此衡量每筆交易碳排、電力來源或漂綠。分類規則若忽略樣本期內的技術變動，跨幣別比較可能受影響。方向性外溢也可能反映共同市場衝擊。",
+        "【APA 7】Kazouz, H., & Yousfi, M. (2026). Asymmetric risk spillovers between green and conventional cryptocurrencies: Evidence from a quantile-on-quantile VAR with geopolitical and financial risks. Development and Sustainability in Economics and Finance, 9, Article 100110. https://doi.org/10.1016/j.dsef.2025.100110",
+        "【與美智研究的關聯】5/5。直接對照美智的 clean crypto／漂綠與分位連結議題。可借鏡雙分位下的淨外溢方向及金融壓力對照，並將技術分類與電耗代理併用。此研究評估風險傳遞，漂綠需要另行衡量。可並讀 https://doi.org/10.1109/IBI68858.2026.11604075 與 https://doi.org/10.1080/15567249.2026.2768962。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "研究不同共識機制的加密資產在極端市場下如何互傳風險，以及地緣政治事件與金融壓力是否伴隨傳遞重心或方向改變。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "研究區分 Proof of Stake 節能型與 Proof of Work 高能耗型資產，公開摘要點名 Bitcoin、Ethereum、Power Ledger，另納入地緣政治風險指數和金融壓力指數。各指數版本、完整幣別、報酬或波動代理定義未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2021 年 9 月至 2025 年 7 月的日資料，標的為加密市場及金融與地緣風險指標。各序列資料供應商、納入的國家或交易所、共同交易日清理方式及有效樣本量未報告。出版社列資料可應要求取得。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採用雙分位向量自迴歸描繪極端情境的風險連結，並追蹤傳遞方向隨時間變動。分位點、滯後階數、視窗及預測期設定未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要未報告替代分位、不同樣本期、替代分類、標準誤或其他穩健性檢驗。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "金融壓力期間加密資產的估計連結度接近完全，Bitcoin、Ethereum 為波動的重要來源，Power Ledger 在多頭狀態是重要的淨傳遞者。摘要指出回饋作用為主要傳遞來源，而地緣政治危機可暫時改寫傳遞管道，未提供數值或統計區間。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "未能由公開摘要核實作者自述的限制。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要與出版書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "共識機制分類只有能源效率的間接資訊，無法由此衡量每筆交易碳排、電力來源或漂綠。分類規則若忽略樣本期內的技術變動，跨幣別比較可能受影響。方向性外溢也可能反映共同市場衝擊。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。直接對照美智的 clean crypto／漂綠與分位連結議題。可借鏡雙分位下的淨外溢方向及金融壓力對照，並將技術分類與電耗代理併用。此研究評估風險傳遞，漂綠需要另行衡量。可並讀 https://doi.org/10.1109/IBI68858.2026.11604075 與 https://doi.org/10.1080/15567249.2026.2768962。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-26-supply-chain-bottlenecks-crypto-qqc",
+      "title": "Cryptocurrency price dynamics during supply chain disruptions: A quantile-on-quantile connectedness approach",
+      "search_date": "2026-12-26",
+      "authors": "Meriem Youssef；Salma Gallas；Christian Urom",
+      "year": "2026",
+      "journal": "Finance Research Letters, 93, Article 109600",
+      "doi": "https://doi.org/10.1016/j.frl.2026.109600",
+      "citations": "OpenAlex 5；Crossref 4（2026-12-26）",
+      "openalex_id": "W7128730773",
+      "openalex_url": "https://openalex.org/W7128730773",
+      "fulltext_url": "",
+      "reading_level": "摘要層級",
+      "abstract": "作者以雙分位連結分析全球及區域供應鏈瓶頸與三項加密資產的價格互動。連結在同尾與跨尾組合上升，尤其中國瓶頸指標和以太幣在同上尾的連結最強。瓶頸指標通常在尾部淨輸出，加密資產較常在中央分位組合淨輸出。",
+      "tags": [
+        "quantile-on-quantile connectedness",
+        "principal component analysis",
+        "dynamic connectedness"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "金融市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "supply-chain bottlenecks",
+        "Bitcoin",
+        "Ethereum",
+        "Cardano",
+        "China",
+        "US",
+        "euro area"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。使用 RePEc 公開摘要，並核對正式期刊卷次、Crossref 與 OpenAlex。Elsevier 入口回應 403，未取得可讀全文。",
+        "【研究問題與動機】檢驗全球及區域供應鏈瓶頸與加密資產價格的連結是否取決於兩端各自的分位，以及上尾、下尾與中央狀態的淨傳遞者是否相同。",
+        "【研究變數】以供應鏈瓶頸指標 SBI 衡量供應面擾動，全球 SBI 由主成分分析建構。區域 SBI 採中國、美國、歐元區，分別代理亞洲、美洲與歐洲。加密資產為 Bitcoin、Ethereum、Cardano，價格轉換方式未報告。",
+        "【資料／市場／樣本】2017-12-31 至 2025-09-30。涵蓋中國、美國、歐元區及全球加密資產。價格與瓶頸指標原始供應者、確切觀測頻率與有效樣本量未報告。",
+        "【模型與估計】採動態雙分位連結度，比較同尾、跨尾與中間分位配對，並以主成分分析建構全球瓶頸指標。分位數值、滾動視窗、落後階數、預測期與混頻處理未報告。",
+        "【穩健性檢驗】公開摘要未報告替代瓶頸指標、視窗敏感度、替代定價來源或顯著性檢驗。",
+        "【主要結果】同尾與跨尾的極端組合連結度較高，中國 SBI 與 Ethereum 在同上尾配對下連結最強。供應鏈瓶頸多在上尾及下尾組合淨輸出，加密資產在中央分位組合較常主導外溢。公開摘要未提供指數水準或區間。",
+        "【作者提出的限制】未能由公開摘要核實作者自述的限制。",
+        "【其他限制】區域以單一國家或貨幣區代理，無法直接外推至整個地區。瓶頸與幣價可能共同回應景氣或金融風險，淨外溢的分位差異支持預測連結解讀。",
+        "【APA 7】Youssef, M., Gallas, S., & Urom, C. (2026). Cryptocurrency price dynamics during supply chain disruptions: A quantile-on-quantile connectedness approach. Finance Research Letters, 93, Article 109600. https://doi.org/10.1016/j.frl.2026.109600",
+        "【與美智研究的關聯】4/5。可參考同尾與異尾配對，檢查美智的政策不確定性與綠色資產模型是否把不同狀態平均掉。此研究處理供應瓶頸與加密資產，未評估氣候風險或資產碳足跡。對照雙分位風險連結開發研究 https://doi.org/10.1016/j.frl.2023.104852。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗全球及區域供應鏈瓶頸與加密資產價格的連結是否取決於兩端各自的分位，以及上尾、下尾與中央狀態的淨傳遞者是否相同。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "以供應鏈瓶頸指標 SBI 衡量供應面擾動，全球 SBI 由主成分分析建構。區域 SBI 採中國、美國、歐元區，分別代理亞洲、美洲與歐洲。加密資產為 Bitcoin、Ethereum、Cardano，價格轉換方式未報告。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2017-12-31 至 2025-09-30。涵蓋中國、美國、歐元區及全球加密資產。價格與瓶頸指標原始供應者、確切觀測頻率與有效樣本量未報告。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採動態雙分位連結度，比較同尾、跨尾與中間分位配對，並以主成分分析建構全球瓶頸指標。分位數值、滾動視窗、落後階數、預測期與混頻處理未報告。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要未報告替代瓶頸指標、視窗敏感度、替代定價來源或顯著性檢驗。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "同尾與跨尾的極端組合連結度較高，中國 SBI 與 Ethereum 在同上尾配對下連結最強。供應鏈瓶頸多在上尾及下尾組合淨輸出，加密資產在中央分位組合較常主導外溢。公開摘要未提供指數水準或區間。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "未能由公開摘要核實作者自述的限制。",
+          "confidence": "mid",
+          "source": "RePEc 公開摘要與 Elsevier、Crossref 正式書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "區域以單一國家或貨幣區代理，無法直接外推至整個地區。瓶頸與幣價可能共同回應景氣或金融風險，淨外溢的分位差異支持預測連結解讀。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可參考同尾與異尾配對，檢查美智的政策不確定性與綠色資產模型是否把不同狀態平均掉。此研究處理供應瓶頸與加密資產，未評估氣候風險或資產碳足跡。對照雙分位風險連結開發研究 https://doi.org/10.1016/j.frl.2023.104852。",
+          "confidence": "mid",
+          "source": "依可取證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-25-crypto-electricity-energy-transition",
       "title": "Crypto Energy Consumption and energy-transition spillovers: A quantile frequency analysis",
