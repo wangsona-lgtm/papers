@@ -1,6 +1,6 @@
 {
-  "total": 377,
-  "updated": "2026-12-26 20:08:30",
+  "total": 384,
+  "updated": "2026-12-27 20:09:30",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,801 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-27-carbon-emissions-green-crypto",
+      "title": "Carbon emissions and green cryptocurrencies: Tail and frequency dependence in risk dynamics",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Lingbing Feng；Ruyi Rao",
+      "year": "2027",
+      "journal": "Global Finance Journal, 74, Article 101327",
+      "doi": "https://doi.org/10.1016/j.gfj.2026.101327",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7225713093",
+      "openalex_url": "https://openalex.org/W7225713093",
+      "fulltext_url": "",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S1044028326000955",
+      "reading_level": "摘要層級",
+      "abstract": "以 2021–2025 年 1,413 筆日資料，衡量國家碳排放變動與綠色加密資產報酬、已實現變異數在不同市場狀態與頻帶的連結。兩端極端狀態的連結較強，已實現變異數系統通常較報酬系統緊密。",
+      "tags": [
+        "QVAR",
+        "Baruník–Křehlík",
+        "時頻連結度",
+        "尾部風險"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "加密貨幣/數位金融"
+      ],
+      "keywords": [
+        "國家碳排放",
+        "綠色加密貨幣",
+        "已實現變異數"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。依 Elsevier 公開摘要及導言預覽整理。該文已列入 2027 年 3 月卷期；可公開存取的全文版本未找到。",
+        "【研究問題與動機】辨識國家排放變動與綠色加密資產的關聯是否隨報酬分布、投資期間與風險衡量方式改變。",
+        "【研究變數】環境端為國家碳排放成長率；市場端為綠色加密資產報酬及已實現變異數。導言指出排放涵蓋發電、工業、運輸、航空和住宅能源等實體活動。",
+        "【資料／市場／樣本】2021–2025 年，日頻，1,413 筆。加密資產市場與國家排放序列；具體國家、幣種清單、原始資料庫與市場交易日對齊規則未報告於已核驗內容。",
+        "【模型與估計】滾動視窗 QVAR 加上 Baruník–Křehlík 頻率分解。分別估計報酬與已實現變異數的風險連結；視窗長度、落後階、分位點格網與頻帶邊界未報告於已核驗內容。",
+        "【穩健性檢驗】以報酬及已實現變異數兩種結果比較衡量的異質性。其他替代視窗、資料處理或推論穩健性檢驗未報告於已核驗內容。",
+        "【主要結果】連結度隨時間改變，極端狀態明顯增強；已實現變異數的連結一般高於報酬。可核驗摘要未提供可引用的頻帶或各市場淨溢出數值。",
+        "【作者提出的限制】作者另有何種限制未報告於已核驗內容。",
+        "【其他限制】國家排放反映整體經濟的實體活動，無法單獨衡量各加密貨幣協議的碳足跡，或檢驗資產是否漂綠。連結度衡量模型內的關聯。",
+        "【APA 7】Feng, L., & Rao, R. (2027). Carbon emissions and green cryptocurrencies: Tail and frequency dependence in risk dynamics. Global Finance Journal, 74, Article 101327. https://doi.org/10.1016/j.gfj.2026.101327",
+        "【與美智研究的關聯】5/5。與美智的綠色加密資產與 QVAR／BK 主題重疊；可借鏡報酬與已實現變異數的平行設計。本文以實體排放替代碳價或 CPU，亦無漂綠辨識。可追蹤 Baruník 與 Křehlík（2018），https://doi.org/10.1093/jjfinec/nby001。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "辨識國家排放變動與綠色加密資產的關聯是否隨報酬分布、投資期間與風險衡量方式改變。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "環境端為國家碳排放成長率；市場端為綠色加密資產報酬及已實現變異數。導言指出排放涵蓋發電、工業、運輸、航空和住宅能源等實體活動。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2021–2025 年，日頻，1,413 筆。加密資產市場與國家排放序列；具體國家、幣種清單、原始資料庫與市場交易日對齊規則未報告於已核驗內容。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "滾動視窗 QVAR 加上 Baruník–Křehlík 頻率分解。分別估計報酬與已實現變異數的風險連結；視窗長度、落後階、分位點格網與頻帶邊界未報告於已核驗內容。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以報酬及已實現變異數兩種結果比較衡量的異質性。其他替代視窗、資料處理或推論穩健性檢驗未報告於已核驗內容。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "連結度隨時間改變，極端狀態明顯增強；已實現變異數的連結一般高於報酬。可核驗摘要未提供可引用的頻帶或各市場淨溢出數值。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者另有何種限制未報告於已核驗內容。",
+          "confidence": "mid",
+          "source": "Elsevier 出版商公開摘要與導言預覽",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "國家排放反映整體經濟的實體活動，無法單獨衡量各加密貨幣協議的碳足跡，或檢驗資產是否漂綠。連結度衡量模型內的關聯。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與美智的綠色加密資產與 QVAR／BK 主題重疊；可借鏡報酬與已實現變異數的平行設計。本文以實體排放替代碳價或 CPU，亦無漂綠辨識。可追蹤 Baruník 與 Křehlík（2018），https://doi.org/10.1093/jjfinec/nby001。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-gpr-us-sustainable-qqgc",
+      "title": "Geopolitical risk and sustainable investment returns in the USA: A quantile-on-quantile analysis",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Souria Hammache",
+      "year": "2026",
+      "journal": "International Journal of Business and Economic Studies, 8(3), 221–248",
+      "doi": "https://doi.org/10.54821/bes.1997546",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7254807842",
+      "openalex_url": "https://openalex.org/W7254807842",
+      "fulltext_url": "https://dergipark.org.tr/tr/download/article-file/6236436",
+      "source_url": "https://dergipark.org.tr/tr/download/article-file/6236436",
+      "reading_level": "全文精讀",
+      "abstract": "美國四類永續資產的線性相關接近零，但地緣政治風險指數水準對 ESG 債券及市政綠債的報酬兩尾有預測資訊；下尾係數為負，上尾為正。兩組股票的結果對落後階較敏感。",
+      "tags": [
+        "QQGC",
+        "分位數 Granger",
+        "QQC",
+        "尾部預測"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "潔淨能源",
+        "綠債/ESG",
+        "金融市場"
+      ],
+      "keywords": [
+        "地緣政治風險",
+        "美國市政綠債",
+        "ESG 債券",
+        "潔淨能源股票"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。核對 2026 年 12 月 26 日發布的正式 CC BY 4.0 全文與附錄。期刊網頁未列頁碼，頁次 221–248 依正式 PDF。",
+        "【研究問題與動機】比較地緣政治風險水準與美國永續股債的同期分位數依賴與領先預測資訊，檢視是否因事件類型及資產報酬分位而異。",
+        "【研究變數】GPR 為 Caldara–Iacoviello 新聞指數水準。資產是 Nasdaq Clean Edge Green Energy Index、S&P 500 ESG Scored & Screened、EAGG ETF 與 S&P U.S. Municipal Green Bond Index 的日對數報酬；市政綠債為總報酬口徑。",
+        "【資料／市場／樣本】美國上市永續資產，2019-01-09 至 2025-12-31，日頻，按共同交易日對齊後 1,704 筆。來源為 Caldara–Iacoviello、Nasdaq、S&P Global、iShares 及 Investing.com。",
+        "【模型與估計】用核加權 QQC 描述同期依賴。局部 QQGC 使用分位數自迴歸的落後資訊與置換比較，定位可能的狀態區間。全域分位數 Granger 用 Wald 檢定與 Benjamini–Hochberg 校正，基準落後階為 2。",
+        "【穩健性檢驗】比較 1、2、3 階落後值；EAGG 改用還原收盤價後兩尾結論相近，局部圖相關約 0.85。以事件分組重抽樣，局部檢定僅供探索。",
+        "【主要結果】全域檢定校正後，ESG 債券及市政綠債各有 14、16 個分位點達顯著，中位數均未達顯著。在 0.05／0.95 分位，ESG 債券的兩期 GPR 係數和為 −0.086／+0.039 個日報酬百分點，市政綠債為 −0.065／+0.061。兩類股票的結果對落後階不穩健。",
+        "【作者提出的限制】作者指出 GPR 水準的持續性可能扭曲檢定尺寸，局部秩置換破壞時間依賴，資產報酬口徑也有差異。結果仍需樣本外確認。",
+        "【其他限制】四個美國代理序列對應有限的市場範圍。全域檢定支持水準的預測關係；局部圖的分位區塊與避險效果需另外驗證。",
+        "【APA 7】Hammache, S. (2026). Geopolitical risk and sustainable investment returns in the USA: A quantile-on-quantile analysis. International Journal of Business and Economic Studies, 8(3), 221–248. https://doi.org/10.54821/bes.1997546",
+        "【與美智研究的關聯】5/5。與美智的綠色資產、QQGC 及尾部風險主題重疊。可借鏡局部地圖與全域校正檢定，以及區分高持續性指數水準及一次衝擊。本文沒有 BK 頻域分解。可追蹤 Troster（2018），https://doi.org/10.1080/07474938.2016.1172400。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "比較地緣政治風險水準與美國永續股債的同期分位數依賴與領先預測資訊，檢視是否因事件類型及資產報酬分位而異。",
+          "confidence": "mid",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "GPR 為 Caldara–Iacoviello 新聞指數水準。資產是 Nasdaq Clean Edge Green Energy Index、S&P 500 ESG Scored & Screened、EAGG ETF 與 S&P U.S. Municipal Green Bond Index 的日對數報酬；市政綠債為總報酬口徑。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "美國上市永續資產，2019-01-09 至 2025-12-31，日頻，按共同交易日對齊後 1,704 筆。來源為 Caldara–Iacoviello、Nasdaq、S&P Global、iShares 及 Investing.com。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "用核加權 QQC 描述同期依賴。局部 QQGC 使用分位數自迴歸的落後資訊與置換比較，定位可能的狀態區間。全域分位數 Granger 用 Wald 檢定與 Benjamini–Hochberg 校正，基準落後階為 2。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "比較 1、2、3 階落後值；EAGG 改用還原收盤價後兩尾結論相近，局部圖相關約 0.85。以事件分組重抽樣，局部檢定僅供探索。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "全域檢定校正後，ESG 債券及市政綠債各有 14、16 個分位點達顯著，中位數均未達顯著。在 0.05／0.95 分位，ESG 債券的兩期 GPR 係數和為 −0.086／+0.039 個日報酬百分點，市政綠債為 −0.065／+0.061。兩類股票的結果對落後階不穩健。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出 GPR 水準的持續性可能扭曲檢定尺寸，局部秩置換破壞時間依賴，資產報酬口徑也有差異。結果仍需樣本外確認。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 2–7 節、表 13 與附錄表 A1–A3",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "四個美國代理序列對應有限的市場範圍。全域檢定支持水準的預測關係；局部圖的分位區塊與避險效果需另外驗證。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與美智的綠色資產、QQGC 及尾部風險主題重疊。可借鏡局部地圖與全域校正檢定，以及區分高持續性指數水準及一次衝擊。本文沒有 BK 頻域分解。可追蹤 Troster（2018），https://doi.org/10.1080/07474938.2016.1172400。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-clean-power-ai-qqvar",
+      "title": "Synergistic Dynamics: The Interplay Between Clean Power, Artificial Intelligence, and Global Assets Across Economic Quantiles",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Seyi Saint Akadiri；Oktay Özkan",
+      "year": "2026",
+      "journal": "Politická ekonomie, advance online publication（預列 2027 年第 75 卷）",
+      "doi": "https://doi.org/10.18267/j.polek.1561",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7172487444",
+      "openalex_url": "https://openalex.org/W7172487444",
+      "fulltext_url": "https://polek.vse.cz/doi/10.18267/j.polek.1561.pdf",
+      "source_url": "https://polek.vse.cz/doi/10.18267/j.polek.1561.pdf",
+      "reading_level": "全文精讀",
+      "abstract": "以 11 種跨資產日序列比較清潔電力、AI 與全球金融資產的成對分位數連結。總連結度在中位組合約 63–65，在共同下尾與共同上尾均超過 95；股票與比特幣在部分上分位通常為淨傳出端。",
+      "tags": [
+        "QQ-VAR",
+        "GFEVD",
+        "滾動視窗",
+        "跨分位數連結度"
+      ],
+      "topics": [
+        "潔淨能源",
+        "AI/科技",
+        "綠債/ESG",
+        "金融市場"
+      ],
+      "keywords": [
+        "潔淨電力",
+        "人工智慧指數",
+        "比特幣",
+        "跨資產風險"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。讀的是出版商公開的接受稿，正式卷期預列 2027 年第 75 卷，期號及最終頁碼未報告。APA 採已核驗的 2026 年線上先行版本。",
+        "【研究問題與動機】檢視清潔電力與 AI 指數和全球資產的風險連結，在不同來源及接收分位配置中如何變動。",
+        "【研究變數】清潔電力與 AI 以 S&P Kensho Clean Power、Artificial Intelligence Enablers 指數代理；另含標普 500、原油、農產品、比特幣、REIT、ESG、綠債、伊斯蘭股票及黃金。",
+        "【資料／市場／樣本】2018-06-01 至 2024-10-18，日頻，11 條序列，皆由 S&P Global 系列取得；涵蓋美國股票及多種全球市場代理。最終共同樣本量未報告。",
+        "【模型與估計】依 Gabauer 與 Stenfors 的方式估計 QQ-VAR 與廣義預測誤差變異數分解。用 200 日滾動視窗，SIC 選一階，預測期為 20 步，比較同分位和跨分位的方向性結果。",
+        "【穩健性檢驗】以靜態與滾動估計、淨方向圖及成對分位設定交叉呈現。替代視窗或資料頻率的正式穩健性重估未報告。",
+        "【主要結果】共同中位的 TCI 約 63–65，共同 0.05 與共同 0.95 均超過 95。部分股票與比特幣在上分位常淨傳出，黃金與綠債在下分位多為淨接收。疫情、地緣緊張及緊縮期間出現階段性連結升高。",
+        "【作者提出的限制】作者指出結論可能對地區、清潔能源與 AI 代理指數、樣本長度、頻率及危機區間敏感。",
+        "【其他限制】正向或負向的淨方向受納入資產與分位組合影響。模型未單獨辨識 CPU、實體氣候風險或外生衝擊；接收地位不足以判斷避險表現。",
+        "【APA 7】Akadiri, S. S., & Özkan, O. (2026). Synergistic dynamics: The interplay between clean power, artificial intelligence, and global assets across economic quantiles. Politická ekonomie. Advance online publication. https://doi.org/10.18267/j.polek.1561",
+        "【與美智研究的關聯】4/5。可借鏡成對分位熱圖，以檢視同一氣候風險分位對清潔資產上下尾的不同連結。本文重點是跨資產 QQ-VAR，未做 BK 頻域分解。可追蹤 https://doi.org/10.1016/j.frl.2023.104852。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢視清潔電力與 AI 指數和全球資產的風險連結，在不同來源及接收分位配置中如何變動。",
+          "confidence": "mid",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "清潔電力與 AI 以 S&P Kensho Clean Power、Artificial Intelligence Enablers 指數代理；另含標普 500、原油、農產品、比特幣、REIT、ESG、綠債、伊斯蘭股票及黃金。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2018-06-01 至 2024-10-18，日頻，11 條序列，皆由 S&P Global 系列取得；涵蓋美國股票及多種全球市場代理。最終共同樣本量未報告。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "依 Gabauer 與 Stenfors 的方式估計 QQ-VAR 與廣義預測誤差變異數分解。用 200 日滾動視窗，SIC 選一階，預測期為 20 步，比較同分位和跨分位的方向性結果。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以靜態與滾動估計、淨方向圖及成對分位設定交叉呈現。替代視窗或資料頻率的正式穩健性重估未報告。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "共同中位的 TCI 約 63–65，共同 0.05 與共同 0.95 均超過 95。部分股票與比特幣在上分位常淨傳出，黃金與綠債在下分位多為淨接收。疫情、地緣緊張及緊縮期間出現階段性連結升高。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出結論可能對地區、清潔能源與 AI 代理指數、樣本長度、頻率及危機區間敏感。",
+          "confidence": "high",
+          "source": "Politická ekonomie 官方接受稿，第 3–5 節、表 1、圖 5 與註 4",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "正向或負向的淨方向受納入資產與分位組合影響。模型未單獨辨識 CPU、實體氣候風險或外生衝擊；接收地位不足以判斷避險表現。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鏡成對分位熱圖，以檢視同一氣候風險分位對清潔資產上下尾的不同連結。本文重點是跨資產 QQ-VAR，未做 BK 頻域分解。可追蹤 https://doi.org/10.1016/j.frl.2023.104852。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-china-gpr-qvar-early-warning",
+      "title": "Research on Risk Spillovers and Early Warning Between Geopolitical Risk and China’s Financial Markets: A Quantile Time-Frequency Connectedness and Machine Learning Approach",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Baoshuai Zhang；Jinwei Zhang；Jun Duan",
+      "year": "2026",
+      "journal": "International Journal of Financial Studies, 14(8), Article 195",
+      "doi": "https://doi.org/10.3390/ijfs14080195",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7170712001",
+      "openalex_url": "https://openalex.org/W7170712001",
+      "fulltext_url": "https://www.mdpi.com/2227-7072/14/8/195",
+      "source_url": "https://www.mdpi.com/2227-7072/14/8/195",
+      "reading_level": "全文精讀",
+      "abstract": "結合 QVAR 時頻網絡及樣本外預警，比較全球地緣政治風險和中國七個金融市場。中位總連結度為 13.72%，其中 12.89 個百分點來自 1–22 日頻帶。預警的重要訊號是既有連結度離高風險門檻多近。",
+      "tags": [
+        "QVAR",
+        "Baruník–Křehlík",
+        "GFEVD",
+        "樣本外預警",
+        "XGBoost"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "金融市場",
+        "原物料/商品"
+      ],
+      "keywords": [
+        "中國金融市場",
+        "地緣政治風險指數",
+        "預警",
+        "期限異質性"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。核對 MDPI 開放全文、連結度與模型比較表及附錄。",
+        "【研究問題與動機】量化全球地緣政治不確定性與中國多市場網絡的尾部、事件與頻帶異質性，並檢視連結度資訊能否用於高風險狀態預警。",
+        "【研究變數】使用全球 GPR 與滬深 300、中證全債、7 天同業拆借利率、美元兌人民幣中間價、南華商品指數、現貨金及申萬房地產指數的日對數變動。",
+        "【資料／市場／樣本】中國七個市場與全球 GPR，2013-01-04 至 2025-12-19，日頻，按共同交易日刪除缺值。來源包括 Caldara–Iacoviello、上交所、中證指數、人行、中國貨幣網、南華期貨、申萬及生意社；共同樣本量未報告。",
+        "【模型與估計】QVAR(1)，GFEVD 預測期 16 步，200 日動態窗，0.05／0.50／0.95 分位，BK 區分 1–22 與超過 22 交易日。較短事件窗改採 0.10／0.50／0.90。以歷史 252 日 TCI 設滾動門檻，2023–2025 樣本外測試。",
+        "【穩健性檢驗】比較落後階、滾動窗、80%／90% 門檻、簡單基準及門檻距離特徵消融；驗證資料限定在訓練及測試之前，並分別檢視 1、5、16 交易日前瞻。",
+        "【主要結果】中位 TCI 為 13.72%，短期 12.89、長期 0.83 個百分點；股票與房地產在中位多為淨傳出。90% 門檻下最優完整模型的 1、5、16 日 PR-AUC 為 0.966、0.914、0.856。門檻距離是主要預測特徵。",
+        "【作者提出的限制】作者列出全球 GPR 未分事件類型、樣本僅限中國市場、二元標籤及輸入特徵範圍有限，以及標籤與 TCI 共用訊號等限制。",
+        "【其他限制】高 PR-AUC 部分反映 TCI 的持續性及標籤建構。跨市場部署、校準穩定性與政策外推仍需獨立驗證。",
+        "【APA 7】Zhang, B., Zhang, J., & Duan, J. (2026). Research on risk spillovers and early warning between geopolitical risk and China’s financial markets: A quantile time-frequency connectedness and machine learning approach. International Journal of Financial Studies, 14(8), Article 195. https://doi.org/10.3390/ijfs14080195",
+        "【與美智研究的關聯】4/5。可借鏡 QVAR／BK 的事件窗分位調整及樣本外門檻、消融設計，作為 CPU 與綠色資產的監測延伸。本文用全球 GPR 與中國市場代理。可追蹤 BK https://doi.org/10.1093/jjfinec/nby001。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "量化全球地緣政治不確定性與中國多市場網絡的尾部、事件與頻帶異質性，並檢視連結度資訊能否用於高風險狀態預警。",
+          "confidence": "mid",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "使用全球 GPR 與滬深 300、中證全債、7 天同業拆借利率、美元兌人民幣中間價、南華商品指數、現貨金及申萬房地產指數的日對數變動。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國七個市場與全球 GPR，2013-01-04 至 2025-12-19，日頻，按共同交易日刪除缺值。來源包括 Caldara–Iacoviello、上交所、中證指數、人行、中國貨幣網、南華期貨、申萬及生意社；共同樣本量未報告。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "QVAR(1)，GFEVD 預測期 16 步，200 日動態窗，0.05／0.50／0.95 分位，BK 區分 1–22 與超過 22 交易日。較短事件窗改採 0.10／0.50／0.90。以歷史 252 日 TCI 設滾動門檻，2023–2025 樣本外測試。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "比較落後階、滾動窗、80%／90% 門檻、簡單基準及門檻距離特徵消融；驗證資料限定在訓練及測試之前，並分別檢視 1、5、16 交易日前瞻。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "中位 TCI 為 13.72%，短期 12.89、長期 0.83 個百分點；股票與房地產在中位多為淨傳出。90% 門檻下最優完整模型的 1、5、16 日 PR-AUC 為 0.966、0.914、0.856。門檻距離是主要預測特徵。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者列出全球 GPR 未分事件類型、樣本僅限中國市場、二元標籤及輸入特徵範圍有限，以及標籤與 TCI 共用訊號等限制。",
+          "confidence": "high",
+          "source": "MDPI 正式全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "高 PR-AUC 部分反映 TCI 的持續性及標籤建構。跨市場部署、校準穩定性與政策外推仍需獨立驗證。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鏡 QVAR／BK 的事件窗分位調整及樣本外門檻、消融設計，作為 CPU 與綠色資產的監測延伸。本文用全球 GPR 與中國市場代理。可追蹤 BK https://doi.org/10.1093/jjfinec/nby001。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-ai-tokens-education-qvar",
+      "title": "Quantile time–frequency connectedness between AI tokens and the education sector",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Erkan Ustaoğlu；Buse Ustaoğlu",
+      "year": "2026",
+      "journal": "International Journal of Management Economics and Business, 22(4), 1831–1855",
+      "doi": "https://doi.org/10.17130/ijmeb.1965413",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7254600879",
+      "openalex_url": "https://openalex.org/W7254600879",
+      "fulltext_url": "https://dergipark.org.tr/tr/download/article-file/6082933",
+      "source_url": "https://dergipark.org.tr/tr/download/article-file/6082933",
+      "reading_level": "全文精讀",
+      "abstract": "AI 代幣與教育股組成的網絡在上下尾較中位更緊密，跨部門連結仍偏弱。中位整體 TCI 為 44.42%，其中 40.46 個百分點來自短期。最小變異數配置的夏普比率在本文比較中最高。",
+      "tags": [
+        "QVAR",
+        "Baruník–Křehlík",
+        "時頻連結度",
+        "投資組合"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "AI/科技",
+        "金融市場"
+      ],
+      "keywords": [
+        "AI 代幣",
+        "教育股",
+        "短期溢出",
+        "投資組合最小連結度"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。核對正式 PDF，包含分位數結果、投資組合表及附錄的替代視窗結果。",
+        "【研究問題與動機】比較 AI 代幣和上市教育公司及教育股指的時頻連結，以及代幣配置對投資組合分散的影響。",
+        "【研究變數】取五檔教育股 EDU、PSO、TAL、BFAM、LOPE，兩檔標普中小型教育服務股指，以及 FET、AGIX、RENDER 三種 AI 代幣的日對數報酬。",
+        "【資料／市場／樣本】2020-06-12 至 2025-05-14，日頻，對齊有共同報價的日期。美國上市教育股及全球交易的代幣。教育價格來自 Google Finance，幣價來自 CoinMarketCap；樣本量未報告。",
+        "【模型與估計】QVAR 與 BK 頻率分解，用 100 日滾動窗、10 步預測期，比較 0.05、0.50、0.95 與 1–5 日短頻帶。比較全額無放空的最小變異數、最小相關、最小連結度投資組合。",
+        "【穩健性檢驗】用 200 日視窗與 15 步預測期重估連結度與投資組合，短期占優及主要配置排序大致一致。",
+        "【主要結果】中位 TCI 為 44.42%，短期 40.46、長期 3.96 個百分點。系統連結在兩尾上升，FET 兩尾均為淨傳出。最小變異數配置未納入代幣且夏普比率最高，另兩種配置有較高累積報酬和較高風險。",
+        "【作者提出的限制】作者指出樣本集中於特定資產與期間，依樣本期末市值挑選可能有存活及前視偏誤；上市代理無法代表整體教育活動。",
+        "【其他限制】代幣與美股的收盤仍差 3–4 小時。單日同步及期末市值選樣可能影響短頻帶與配置結論。",
+        "【APA 7】Ustaoğlu, E., & Ustaoğlu, B. (2026). Quantile time–frequency connectedness between AI tokens and the education sector. International Journal of Management Economics and Business, 22(4), 1831–1855. https://doi.org/10.17130/ijmeb.1965413",
+        "【與美智研究的關聯】4/5。可借鑑加密貨幣與產業資產的 QVAR／BK 比較，以及替代視窗、預測期和配置設計。研究對象是 AI 與教育資產，未建模氣候或能源風險。可追蹤 Ando 等人（2022），https://doi.org/10.1287/mnsc.2021.3984。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "比較 AI 代幣和上市教育公司及教育股指的時頻連結，以及代幣配置對投資組合分散的影響。",
+          "confidence": "mid",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "取五檔教育股 EDU、PSO、TAL、BFAM、LOPE，兩檔標普中小型教育服務股指，以及 FET、AGIX、RENDER 三種 AI 代幣的日對數報酬。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2020-06-12 至 2025-05-14，日頻，對齊有共同報價的日期。美國上市教育股及全球交易的代幣。教育價格來自 Google Finance，幣價來自 CoinMarketCap；樣本量未報告。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "QVAR 與 BK 頻率分解，用 100 日滾動窗、10 步預測期，比較 0.05、0.50、0.95 與 1–5 日短頻帶。比較全額無放空的最小變異數、最小相關、最小連結度投資組合。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "用 200 日視窗與 15 步預測期重估連結度與投資組合，短期占優及主要配置排序大致一致。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "中位 TCI 為 44.42%，短期 40.46、長期 3.96 個百分點。系統連結在兩尾上升，FET 兩尾均為淨傳出。最小變異數配置未納入代幣且夏普比率最高，另兩種配置有較高累積報酬和較高風險。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出樣本集中於特定資產與期間，依樣本期末市值挑選可能有存活及前視偏誤；上市代理無法代表整體教育活動。",
+          "confidence": "high",
+          "source": "DergiPark 正式全文，第 3–7 節、表 2 與附錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "代幣與美股的收盤仍差 3–4 小時。單日同步及期末市值選樣可能影響短頻帶與配置結論。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鑑加密貨幣與產業資產的 QVAR／BK 比較，以及替代視窗、預測期和配置設計。研究對象是 AI 與教育資產，未建模氣候或能源風險。可追蹤 Ando 等人（2022），https://doi.org/10.1287/mnsc.2021.3984。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-equity-style-quantile-frequency",
+      "title": "Quantile–frequency connectedness of equity style factors across developed and emerging markets",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Chuan Guo；Yiyun Feng",
+      "year": "2026",
+      "journal": "Investment Analysts Journal, advance online publication（線上版本 1–44 頁，卷期未定）",
+      "doi": "https://doi.org/10.1080/10293523.2026.2760133",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-27）",
+      "openalex_id": "W7251727160",
+      "openalex_url": "https://openalex.org/W7251727160",
+      "fulltext_url": "",
+      "source_url": "https://www.tandfonline.com/doi/full/10.1080/10293523.2026.2760133",
+      "reading_level": "摘要層級",
+      "abstract": "以六種股票風格因子、20 個成熟及新興市場估計分位數頻域連結。上下尾的連結明顯強於中位且近似對稱，主要集中在 1–5 日；成熟市場多為淨傳出、新興市場多為淨接收。",
+      "tags": [
+        "QVAR",
+        "分位數頻域連結度",
+        "尾部風險",
+        "風格因子"
+      ],
+      "topics": [
+        "金融市場",
+        "方法論",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "股票風格因子",
+        "成熟市場",
+        "新興市場",
+        "跨國分散"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。依正式出版商頁面、公開摘要及 Crossref／OpenAlex 元資料。正式卷期未定。",
+        "【研究問題與動機】評估單一風格因子在多國配置時的跨市場分散效果，並檢查尾部效應與持有期。",
+        "【研究變數】以股票風格因子報酬為基礎；對六種因子各自建立一個多國網絡。摘要未列各因子構成或國家名單。",
+        "【資料／市場／樣本】20 個成熟與新興市場。出版商公開頁面列有 JKP Factors 連結，但可核驗內容未說明完整資料來源、樣本期間、頻率、樣本量。",
+        "【模型與估計】用 QVAR 型分位數頻域連結度逐一估計因子。公開摘要提供 1–5 日短期結果；分位格點、落後階、頻帶其餘切點與視窗長度未報告。",
+        "【穩健性檢驗】摘要描述避開淨傳出市場的配置比較。估計穩健性、交易成本與驗證樣本細節未報告於已核驗內容。",
+        "【主要結果】兩端連結遠高於中位且大致對稱；六項因子的尾部連結以 1–5 日為主。因尾端接近飽和，因子差異主要出現在中位。偏離淨傳出市場的配置在本文比較中降低因子部位變異數。",
+        "【作者提出的限制】作者的限制段落未公開於已核驗內容。",
+        "【其他限制】投資組合結果與交易成本、再平衡及估計方式相關。可用資料範圍內無法評估實務可交易性，也沒有證據支持所有成熟與新興市場均屬同一角色。",
+        "【APA 7】Guo, C., & Feng, Y. (2026). Quantile–frequency connectedness of equity style factors across developed and emerging markets. Investment Analysts Journal. Advance online publication. https://doi.org/10.1080/10293523.2026.2760133",
+        "【與美智研究的關聯】4/5。可借鏡逐因子建網與檢查兩尾對稱性，作為氣候轉型風格或能源曝險分組的方法對照。本文以跨國股票風格為研究對象。可追蹤 https://doi.org/10.1287/mnsc.2021.3984。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "評估單一風格因子在多國配置時的跨市場分散效果，並檢查尾部效應與持有期。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "以股票風格因子報酬為基礎；對六種因子各自建立一個多國網絡。摘要未列各因子構成或國家名單。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "20 個成熟與新興市場。出版商公開頁面列有 JKP Factors 連結，但可核驗內容未說明完整資料來源、樣本期間、頻率、樣本量。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "用 QVAR 型分位數頻域連結度逐一估計因子。公開摘要提供 1–5 日短期結果；分位格點、落後階、頻帶其餘切點與視窗長度未報告。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要描述避開淨傳出市場的配置比較。估計穩健性、交易成本與驗證樣本細節未報告於已核驗內容。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "兩端連結遠高於中位且大致對稱；六項因子的尾部連結以 1–5 日為主。因尾端接近飽和，因子差異主要出現在中位。偏離淨傳出市場的配置在本文比較中降低因子部位變異數。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者的限制段落未公開於已核驗內容。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 出版商公開摘要及書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "投資組合結果與交易成本、再平衡及估計方式相關。可用資料範圍內無法評估實務可交易性，也沒有證據支持所有成熟與新興市場均屬同一角色。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鏡逐因子建網與檢查兩尾對稱性，作為氣候轉型風格或能源曝險分組的方法對照。本文以跨國股票風格為研究對象。可追蹤 https://doi.org/10.1287/mnsc.2021.3984。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-27-g7-yield-curve-qvar",
+      "title": "Market-specific connectedness behaviors across quantiles and frequencies connectedness patterns among G7 markets, commodities, bitcoin, and interest rate spread",
+      "search_date": "2026-12-27",
+      "upload_date": "2026-12-27",
+      "authors": "Olfa El Aoun",
+      "year": "2026",
+      "journal": "Digital Finance, 8(1), Article 11",
+      "doi": "https://doi.org/10.1007/s42521-025-00175-y",
+      "citations": "OpenAlex 1；Crossref 0（2026-12-27）",
+      "openalex_id": "W7123946236",
+      "openalex_url": "https://openalex.org/W7123946236",
+      "fulltext_url": "",
+      "source_url": "https://ideas.repec.org/a/spr/digfin/v8y2026i1d10.1007_s42521-025-00175-y.html",
+      "reading_level": "摘要層級",
+      "abstract": "G7 股市、商品、比特幣及美國期限利差的跨市場連結在危機上升，多數溢出集中於短期。美國 10 年減 3 個月期限利差通常為淨接收，按期限拆解則呈短期傳出、長期接收。",
+      "tags": [
+        "TVP-VAR",
+        "QVAR",
+        "時頻連結度",
+        "殖利率曲線"
+      ],
+      "topics": [
+        "宏觀總體",
+        "能源市場",
+        "金融市場",
+        "原物料/商品"
+      ],
+      "keywords": [
+        "10 年期與 3 個月期美債利差",
+        "G7 股市",
+        "比特幣",
+        "原油與天然氣",
+        "疫情與俄烏戰爭"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。依 RePEc 收錄的作者摘要與 Springer／Crossref 書目。第 8 卷第 1 期採文章編號 11，RePEc 另列全文長度 45 頁。",
+        "【研究問題與動機】衡量美國殖利率曲線斜率進入跨資產網絡後的方向性連結，以及疫情與俄烏戰爭期間的變化。",
+        "【研究變數】美債 10 年期減 3 個月期利差 T10Y3M、G7 股票指數、比特幣及黃金、油、小麥、天然氣四類商品。",
+        "【資料／市場／樣本】2016 年 1 月至 2025 年 9 月；美國利差、G7 股市及跨國商品與加密市場；日頻。各序列資料庫、變換細節與樣本量未報告於可核驗摘要。",
+        "【模型與估計】採 TVP-VAR、QVAR 與分位數時頻連結度，比較一般時段、新冠疫情及俄烏戰爭。落後階、視窗及頻帶門檻未報告於可核驗摘要。",
+        "【穩健性檢驗】摘要呈現多模型與兩個危機的比較。替代利差、分位點、樣本或頻帶門檻的正式檢驗未報告於可核驗摘要。",
+        "【主要結果】危機時 TCI 上升且短頻帶占優。G7 多數股指為淨傳出、日經除外；比特幣及商品多為淨接收。期限利差多為淨接收，但短頻帶傳出、長頻帶接收；天然氣由戰時淨接收轉為穩定時段淨傳出。",
+        "【作者提出的限制】可核驗的公開摘要未提供作者所述的研究限制。",
+        "【其他限制】期限利差同時反映政策預期、成長預期與期限溢酬，無法憑連結度辨識純貨幣政策衝擊或量化衰退預測力。",
+        "【APA 7】El Aoun, O. (2026). Market-specific connectedness behaviors across quantiles and frequencies connectedness patterns among G7 markets, commodities, bitcoin, and interest rate spread. Digital Finance, 8(1), Article 11. https://doi.org/10.1007/s42521-025-00175-y",
+        "【與美智研究的關聯】4/5。三種估計框架及利差短長頻帶角色的差異，可借鏡預先設置宏觀金融對照變數。本文的利率代理是期限利差，沒有直接納入 CPU 或綠色資產。可追蹤 https://doi.org/10.1016/j.econlet.2021.109891。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "衡量美國殖利率曲線斜率進入跨資產網絡後的方向性連結，以及疫情與俄烏戰爭期間的變化。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "美債 10 年期減 3 個月期利差 T10Y3M、G7 股票指數、比特幣及黃金、油、小麥、天然氣四類商品。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "2016 年 1 月至 2025 年 9 月；美國利差、G7 股市及跨國商品與加密市場；日頻。各序列資料庫、變換細節與樣本量未報告於可核驗摘要。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採 TVP-VAR、QVAR 與分位數時頻連結度，比較一般時段、新冠疫情及俄烏戰爭。落後階、視窗及頻帶門檻未報告於可核驗摘要。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要呈現多模型與兩個危機的比較。替代利差、分位點、樣本或頻帶門檻的正式檢驗未報告於可核驗摘要。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "危機時 TCI 上升且短頻帶占優。G7 多數股指為淨傳出、日經除外；比特幣及商品多為淨接收。期限利差多為淨接收，但短頻帶傳出、長頻帶接收；天然氣由戰時淨接收轉為穩定時段淨傳出。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "可核驗的公開摘要未提供作者所述的研究限制。",
+          "confidence": "mid",
+          "source": "Springer 書目及 RePEc 公開作者摘要",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "期限利差同時反映政策預期、成長預期與期限溢酬，無法憑連結度辨識純貨幣政策衝擊或量化衰退預測力。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。三種估計框架及利差短長頻帶角色的差異，可借鏡預先設置宏觀金融對照變數。本文的利率代理是期限利差，沒有直接納入 CPU 或綠色資產。可追蹤 https://doi.org/10.1016/j.econlet.2021.109891。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-26-china-green-bonds-epu-gpr-lng",
       "title": "Economic Policy Uncertainty, Geopolitical Dynamics, Energy Prices and Green Bond Returns",
