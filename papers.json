@@ -1,6 +1,6 @@
 {
-  "total": 384,
-  "updated": "2026-12-27 20:09:30",
+  "total": 390,
+  "updated": "2026-12-30 22:40:06",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,692 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-30-chai-cpu-bk",
+      "title": "Risk Spillovers Within China's Carbon-Energy-Green Finance System: The Heterogeneous Impacts of Investor Attention and Climate Policy Uncertainty",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Shanglei Chai；Dengna Zuo；Hang Wu；Wenjun Chu；Qiang Ji",
+      "year": "2027",
+      "journal": "Energy, 370, Article 143522",
+      "doi": "https://doi.org/10.1016/j.energy.2026.143522",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-30）",
+      "openalex_id": "W7252573320",
+      "openalex_url": "https://openalex.org/W7252573320",
+      "fulltext_url": "",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0360544226036315",
+      "reading_level": "摘要層級",
+      "abstract": "中國碳市場、能源與綠色金融市場的風險連結集中在短期，且隨時間與事件而變。較高的投資人注意力與較低的整體連結相伴。氣候政策不確定性在短期為淨接收者，在中長期為幅度較小的淨傳出者。地緣政治事件視窗中的連結強度各異。",
+      "tags": [
+        "TVP-VAR",
+        "Diebold–Yilmaz",
+        "BK 頻域分解",
+        "多變量分位數迴歸"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "綠債/ESG",
+        "碳市場/碳交易",
+        "能源市場"
+      ],
+      "keywords": [
+        "氣候政策不確定性",
+        "投資人注意力",
+        "湖北碳配額",
+        "跨市場溢出"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。已閱讀出版社摘要、導論與公開章節節錄。未找到合法可讀全文。採出版社已分配的 2027 年 1 月卷期。",
+        "【研究問題與動機】區分中國碳、能源與綠色金融網路中的兩類資訊：投資人注意力如何與整體連結相伴，氣候政策不確定性在不同頻帶承接或傳出多少風險。",
+        "【研究變數】投資人注意力由百度搜尋綜合指數代理。氣候政策不確定性（CPU）納入網路作為資訊節點。湖北碳排放配額價格代理試點碳市場，另納入中國能源及綠色金融指標。各序列完整定義未報告於公開材料。",
+        "【資料／市場／樣本】中國市場。投資人注意力取自百度搜尋，碳價採湖北排放配額。樣本期間、頻率、樣本量及其餘序列供應商未報告於可讀材料。",
+        "【模型與估計】以 TVP-VAR 結合 Diebold–Yilmaz 時域與 Baruník–Křehlík 頻域連結性，公開節錄列示一階落後、50 步預測期及兩個 0.99 折扣因子。多變量分位數迴歸用於注意力與連結性的條件關聯。",
+        "【穩健性檢驗】作者比較地緣政治事件視窗，並提及補充材料中的先驗與穩定性診斷。替代樣本、頻帶切點、分位點及完整診斷結果未報告於可讀材料。",
+        "【主要結果】短期溢出主導全系統，極端事件附近變動明顯。注意力較高時整體連結通常較低。CPU 於短期淨接收，中期和長期小幅淨傳出。各事件視窗的連結變化不同，公開摘要未列效果量。",
+        "【作者提出的限制】作者自陳限制未報告於可讀材料。研究將注意力描述為與連結性相關，仍需全文判斷其中的量測與識別限制。",
+        "【其他限制】湖北試點配額具有地方交易制度與流動性特徵。百度搜尋量也可能同時反映市場波動的反應，連結性與注意力的關聯難以分離反向關係。",
+        "【APA 7】Chai, S., Zuo, D., Wu, H., Chu, W., & Ji, Q. (2027). Risk spillovers within China’s carbon-energy-green finance system: The heterogeneous impacts of investor attention and climate policy uncertainty. Energy, 370, Article 143522. https://doi.org/10.1016/j.energy.2026.143522",
+        "【與美智研究的關聯】5/5。與美智的 CPU、能源金融與 BK 時頻設計高度重疊。可對照把 CPU 置入網路時是否呈現短接收、中長傳出的方向翻轉。本文的分位數迴歸用於注意力與連結的關係，與 QVAR 各分位網路屬不同估計對象。對讀研究：https://doi.org/10.1007/s11135-026-02668-3。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "區分中國碳、能源與綠色金融網路中的兩類資訊：投資人注意力如何與整體連結相伴，氣候政策不確定性在不同頻帶承接或傳出多少風險。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "投資人注意力由百度搜尋綜合指數代理。氣候政策不確定性（CPU）納入網路作為資訊節點。湖北碳排放配額價格代理試點碳市場，另納入中國能源及綠色金融指標。各序列完整定義未報告於公開材料。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國市場。投資人注意力取自百度搜尋，碳價採湖北排放配額。樣本期間、頻率、樣本量及其餘序列供應商未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以 TVP-VAR 結合 Diebold–Yilmaz 時域與 Baruník–Křehlík 頻域連結性，公開節錄列示一階落後、50 步預測期及兩個 0.99 折扣因子。多變量分位數迴歸用於注意力與連結性的條件關聯。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "作者比較地緣政治事件視窗，並提及補充材料中的先驗與穩定性診斷。替代樣本、頻帶切點、分位點及完整診斷結果未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "短期溢出主導全系統，極端事件附近變動明顯。注意力較高時整體連結通常較低。CPU 於短期淨接收，中期和長期小幅淨傳出。各事件視窗的連結變化不同，公開摘要未列效果量。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者自陳限制未報告於可讀材料。研究將注意力描述為與連結性相關，仍需全文判斷其中的量測與識別限制。",
+          "confidence": "mid",
+          "source": "Energy 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "湖北試點配額具有地方交易制度與流動性特徵。百度搜尋量也可能同時反映市場波動的反應，連結性與注意力的關聯難以分離反向關係。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與美智的 CPU、能源金融與 BK 時頻設計高度重疊。可對照把 CPU 置入網路時是否呈現短接收、中長傳出的方向翻轉。本文的分位數迴歸用於注意力與連結的關係，與 QVAR 各分位網路屬不同估計對象。對讀研究：https://doi.org/10.1007/s11135-026-02668-3。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-30-brik-green-crypto",
+      "title": "Time-varying connectedness between green and conventional cryptocurrencies: A TVP-VAR analysis",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Hatem Brik；Mohamed Ali Rakrouki",
+      "year": "2027",
+      "journal": "The North American Journal of Economics and Finance, 88, Article 102776",
+      "doi": "https://doi.org/10.1016/j.najef.2026.102776",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-30）",
+      "openalex_id": "W7252846757",
+      "openalex_url": "https://openalex.org/W7252846757",
+      "fulltext_url": "",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S1062940826001981",
+      "reading_level": "摘要層級",
+      "abstract": "13 種加密貨幣的日報酬網路平均總連結性為 84.33%，高 VIX 日為 87.45%。綠色標籤組整體淨傳出略為負，條件區間含零，在以太坊合併後的子樣本轉正。綠色代幣各自的方向角色不同，分類方式與時間相依性處理會影響組間結果。",
+      "tags": [
+        "TVP-VAR",
+        "GFEVD",
+        "分組方向性連結",
+        "VIX 壓力分組"
+      ],
+      "topics": [
+        "加密貨幣/數位金融",
+        "金融市場",
+        "綠債/ESG"
+      ],
+      "keywords": [
+        "綠色標籤",
+        "共識機制",
+        "以太坊合併",
+        "代幣風險傳導"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。依出版社公開摘要、導論和可讀章節節錄。未找到合法可讀全文。引用採出版社已分配的 2027 年 1 月卷期。",
+        "【研究問題與動機】檢驗綠色標籤是否對應可辨識的市場風險傳出角色，以及這一角色是否會隨外部市場壓力、代幣的共識機制及以太坊合併而變。",
+        "【研究變數】以 13 種代幣的美元參考價建構日報酬。將原始綠色／傳統標籤與依日期重分類的工作量證明（PoW）／非 PoW 互相比較。以可取得的前一筆 VIX 收盤值衡量外部壓力。",
+        "【資料／市場／樣本】全球加密貨幣，採 Coin Metrics Community API 的 PriceUSD。2020-01-01 至 2023-09-27，每種代幣 1,366 筆同步日報酬。2019 年報酬只用於初始化。",
+        "【模型與估計】折扣因子 TVP-VAR 與列正規化 GFEVD，使用同一矩陣計算系統、分組和個別代幣連結。組間連結亦依有序的來源與接收代幣配對數正規化。",
+        "【穩健性檢驗】比較外部 VIX 壓力狀態、分年度、合併後子樣本、依時間切換的共識分類及區塊長度。較長的相依區塊擴大綠色標籤組對傳統組的壓力差異區間。完整估計設定未報告於可讀材料。",
+        "【主要結果】整體平均 TCI 為 84.33%，高 VIX 與其餘交易日分別為 87.45% 和 83.83%。ETH 平均為主要淨傳出者，BNB 與 Theta 平均淨接收。綠色標籤組全期淨部位小幅為負且條件區間含零，合併後轉正。主要連結來自同期創新項共變異。",
+        "【作者提出的限制】公開摘要界定為選定代幣樣本的簡約式依賴，日資料無法辨識日內傳染，金融連結亦無法辨識環境因果或衡量實際耗能。",
+        "【其他限制】13 種代幣的選樣與截至 2023 年的樣本限制外推。高 VIX 是外部壓力代理，對交易日與全年無休的代幣定價時點有依賴。合併後的淨部位轉正也可能反映同時期其他市場變動。",
+        "【APA 7】Brik, H., & Rakrouki, M. A. (2027). Time-varying connectedness between green and conventional cryptocurrencies: A TVP-VAR analysis. The North American Journal of Economics and Finance, 88, Article 102776. https://doi.org/10.1016/j.najef.2026.102776",
+        "【與美智研究的關聯】4/5。與綠色加密貨幣及漂綠研究重疊。可借鏡按日期重編 ETH 共識與按配對數正規化方向性連結。本文估計 TVP-VAR 報酬網路，延伸至漂綠仍需另建耗能或碳足跡的驗證標準。對讀量化分位研究：https://doi.org/10.1016/j.dsef.2025.100110。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗綠色標籤是否對應可辨識的市場風險傳出角色，以及這一角色是否會隨外部市場壓力、代幣的共識機制及以太坊合併而變。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "以 13 種代幣的美元參考價建構日報酬。將原始綠色／傳統標籤與依日期重分類的工作量證明（PoW）／非 PoW 互相比較。以可取得的前一筆 VIX 收盤值衡量外部壓力。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "全球加密貨幣，採 Coin Metrics Community API 的 PriceUSD。2020-01-01 至 2023-09-27，每種代幣 1,366 筆同步日報酬。2019 年報酬只用於初始化。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "折扣因子 TVP-VAR 與列正規化 GFEVD，使用同一矩陣計算系統、分組和個別代幣連結。組間連結亦依有序的來源與接收代幣配對數正規化。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "比較外部 VIX 壓力狀態、分年度、合併後子樣本、依時間切換的共識分類及區塊長度。較長的相依區塊擴大綠色標籤組對傳統組的壓力差異區間。完整估計設定未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "整體平均 TCI 為 84.33%，高 VIX 與其餘交易日分別為 87.45% 和 83.83%。ETH 平均為主要淨傳出者，BNB 與 Theta 平均淨接收。綠色標籤組全期淨部位小幅為負且條件區間含零，合併後轉正。主要連結來自同期創新項共變異。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "公開摘要界定為選定代幣樣本的簡約式依賴，日資料無法辨識日內傳染，金融連結亦無法辨識環境因果或衡量實際耗能。",
+          "confidence": "mid",
+          "source": "The North American Journal of Economics and Finance 出版社摘要及公開章節節錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "13 種代幣的選樣與截至 2023 年的樣本限制外推。高 VIX 是外部壓力代理，對交易日與全年無休的代幣定價時點有依賴。合併後的淨部位轉正也可能反映同時期其他市場變動。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與綠色加密貨幣及漂綠研究重疊。可借鏡按日期重編 ETH 共識與按配對數正規化方向性連結。本文估計 TVP-VAR 報酬網路，延伸至漂綠仍需另建耗能或碳足跡的驗證標準。對讀量化分位研究：https://doi.org/10.1016/j.dsef.2025.100110。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-30-niu-metal-qqte",
+      "title": "State-Dependent Information Transmission Between London and Shanghai Metal Futures: A Quantile Transfer Entropy Analysis",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Hongli Niu",
+      "year": "2026",
+      "journal": "Entropy, 28(12), Article 1400",
+      "doi": "https://doi.org/10.3390/e28121400",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-30）",
+      "openalex_id": "W7252538215",
+      "openalex_url": "https://openalex.org/W7252538215",
+      "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13903323/",
+      "source_url": "https://www.mdpi.com/1099-4300/28/12/1400",
+      "reading_level": "全文精讀",
+      "abstract": "倫敦對上海的金屬期貨預測資訊多集中於同尾，銅的整體方向差最大。四金屬共八組同尾方向差在 20 與 40 日區塊及 Holm 校正後仍顯著。跨尾的上海回饋對區塊長度敏感，而按照市場收盤順序重新對齊後，上海對倫敦的整體傳遞亦轉為顯著。",
+      "tags": [
+        "符號移轉熵",
+        "分位數移轉熵",
+        "QQTE",
+        "移動區塊自助法",
+        "分位數 Granger 檢驗"
+      ],
+      "topics": [
+        "方法論",
+        "原物料/商品",
+        "金融市場"
+      ],
+      "keywords": [
+        "金屬期貨",
+        "倫敦金屬交易所",
+        "上海期貨交易所",
+        "交易時段對齊",
+        "同尾傳遞"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。以 PMC 公開的正式版核讀估計設計、資料、結果、穩健性檢驗及作者限制。出版社以 CC BY 4.0 發行。",
+        "【研究問題與動機】檢驗倫敦與上海的金屬期貨資訊領先是否集中在特定來源分位或收發聯合分位，並區別同尾傳遞和跨尾回饋的統計支持。",
+        "【研究變數】倫敦金交所（LME）採銅、鋁、鋅、鎳三個月期貨收盤價，上海期交所（SHFE）採同金屬主力連續合約收盤價，轉為對數報酬後按十分位離散化。基準按交易日對齊。",
+        "【資料／市場／樣本】Wind 資料庫，英國與中國兩家交易所，2015-04-01 至 2026-06-30。剔除任一市場休市日後有 2,661 個共同交易日，各序列有 2,660 筆日報酬。週頻敏感度檢驗採 574 筆週報酬。",
+        "【模型與估計】使用單期嵌入及十個狀態，把符號移轉熵分解為來源分位及收發聯合分位的機率加權貢獻。基準由 500 次隨機置換校正偏誤。動態 QQTE 採 500 個共同交易日視窗、20 日移步和 200 次循環位移。",
+        "【穩健性檢驗】以 999 次成對移動區塊自助法檢驗 16 組方向差，區塊取 20/40 日並作 Holm 校正。比較分位數 Granger、循環位移、750 日窗、五分位、交易時序對齊及週頻資料。",
+        "【主要結果】同日基準下，倫敦對上海的有效符號移轉熵為銅 0.2488、鋁 0.1109、鋅 0.2177、鎳 0.2058，皆在 1% 水準顯著。兩種區塊長度下八組同尾方向差均顯著，40 日區塊下各組跨尾差均未通過 Holm 校正。按收盤事件對齊時，上海對倫敦四種金屬的整體移轉熵亦顯著。",
+        "【作者提出的限制】每日收盤有時段重疊及非同步問題，夜盤缺少獨立觀測。按收盤事件對齊會產生雙向不同的預測間距。移轉熵衡量條件預測資訊，因果與價格發現需其他設計驗證。",
+        "【其他限制】部分跨尾格僅有 2–14 筆聯合觀測，滾動視窗重疊且個別標記未檢驗兩方向差。雙邊模型可能受共同全球消息影響，也無法直接分離同金屬的第三市場傳遞。",
+        "【APA 7】Niu, H. (2026). State-dependent information transmission between London and Shanghai metal futures: A quantile transfer entropy analysis. Entropy, 28(12), Article 1400. https://doi.org/10.3390/e28121400",
+        "【與美智研究的關聯】4/5。可把 QQTE 的同尾與跨尾分解用來交叉核對氣候－能源 jQFEVD 或 QQGC 的方向結果，並借鏡以區塊自助法檢驗方向差及控制多重比較。本文採雙變量金屬期貨，沒有估計氣候因子或 BK 頻帶。其參考文獻含 Yao 等：https://doi.org/10.1016/j.irfa.2025.104175。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗倫敦與上海的金屬期貨資訊領先是否集中在特定來源分位或收發聯合分位，並區別同尾傳遞和跨尾回饋的統計支持。",
+          "confidence": "mid",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "倫敦金交所（LME）採銅、鋁、鋅、鎳三個月期貨收盤價，上海期交所（SHFE）採同金屬主力連續合約收盤價，轉為對數報酬後按十分位離散化。基準按交易日對齊。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "Wind 資料庫，英國與中國兩家交易所，2015-04-01 至 2026-06-30。剔除任一市場休市日後有 2,661 個共同交易日，各序列有 2,660 筆日報酬。週頻敏感度檢驗採 574 筆週報酬。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "使用單期嵌入及十個狀態，把符號移轉熵分解為來源分位及收發聯合分位的機率加權貢獻。基準由 500 次隨機置換校正偏誤。動態 QQTE 採 500 個共同交易日視窗、20 日移步和 200 次循環位移。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以 999 次成對移動區塊自助法檢驗 16 組方向差，區塊取 20/40 日並作 Holm 校正。比較分位數 Granger、循環位移、750 日窗、五分位、交易時序對齊及週頻資料。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "同日基準下，倫敦對上海的有效符號移轉熵為銅 0.2488、鋁 0.1109、鋅 0.2177、鎳 0.2058，皆在 1% 水準顯著。兩種區塊長度下八組同尾方向差均顯著，40 日區塊下各組跨尾差均未通過 Holm 校正。按收盤事件對齊時，上海對倫敦四種金屬的整體移轉熵亦顯著。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "每日收盤有時段重疊及非同步問題，夜盤缺少獨立觀測。按收盤事件對齊會產生雙向不同的預測間距。移轉熵衡量條件預測資訊，因果與價格發現需其他設計驗證。",
+          "confidence": "high",
+          "source": "Entropy 正式全文第 2–5 節及表 3",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "部分跨尾格僅有 2–14 筆聯合觀測，滾動視窗重疊且個別標記未檢驗兩方向差。雙邊模型可能受共同全球消息影響，也無法直接分離同金屬的第三市場傳遞。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可把 QQTE 的同尾與跨尾分解用來交叉核對氣候－能源 jQFEVD 或 QQGC 的方向結果，並借鏡以區塊自助法檢驗方向差及控制多重比較。本文採雙變量金屬期貨，沒有估計氣候因子或 BK 頻帶。其參考文獻含 Yao 等：https://doi.org/10.1016/j.irfa.2025.104175。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-30-chen-carbon-shipping",
+      "title": "Does climate policy uncertainty drive the extreme spillovers of carbon-energy-shipping markets?",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Yanhui Chen；Ailing Feng；Jackson Jinhong Mi",
+      "year": "2024",
+      "journal": "Journal of Environmental Management, 366, Article 121737",
+      "doi": "https://doi.org/10.1016/j.jenvman.2024.121737",
+      "citations": "OpenAlex 37；Crossref 33（2026-12-30）",
+      "openalex_id": "W4400542309",
+      "openalex_url": "https://openalex.org/W4400542309",
+      "fulltext_url": "",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/38986384/",
+      "reading_level": "摘要層級",
+      "abstract": "分位數連結性顯示碳、能源和航運市場在極端狀態下連結顯著升高。巴黎協定生效後，碳與能源／航運的資訊相依提高。摘要指出碳與航運間有直接連結，亦有經由原油的間接路徑。CPU 與極端連結的關聯在協定生效後減弱。",
+      "tags": [
+        "分位數連結性",
+        "尾部風險",
+        "跨市場溢出"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "能源市場",
+        "原物料/商品"
+      ],
+      "keywords": [
+        "氣候政策不確定性",
+        "歐盟配額期貨",
+        "原油",
+        "航運",
+        "巴黎協定"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核讀出版社及 PubMed 公開摘要，另核對出版社的碳價資料節錄。此篇為站內缺少的 2024 年基礎對照文獻。未找到合法可讀全文。",
+        "【研究問題與動機】研究關心歐盟碳交易制度下，碳、能源與航運市場的極端風險如何互相傳遞，及氣候政策不確定性如何隨制度階段改變其關聯。",
+        "【研究變數】歐盟排放配額期貨價格為碳市場代理，原油市場為摘要識別出的間接傳遞節點。其餘能源品項、航運指標及 CPU 的操作定義未報告於可讀材料。",
+        "【資料／市場／樣本】碳價市場為歐盟 ETS，研究包含能源與航運市場。完整市場涵蓋、供應商、樣本期間、頻率與樣本量未報告於可讀材料。",
+        "【模型與估計】以分位數連結性衡量碳、能源與航運資訊溢出與極端時變關聯。公開摘要未列完整模型式、落後階數、分位點與政策關聯的估計細節。",
+        "【穩健性檢驗】可從公開摘要確認作者比較巴黎協定生效前後。其他替代指標、樣本或正式穩健性規格未報告於可讀材料。",
+        "【主要結果】極端市場狀態下整體連結明顯上升。巴黎協定生效後，碳市場與能源／航運的資訊連結增加，同時 CPU 與極端連結的關係減弱。網路標示碳與航運的直接路徑及經由原油的間接路徑，完整效果量未報告。",
+        "【作者提出的限制】作者自陳限制未報告於可讀材料。公開摘要不足以核對政策日期、估計區間和間接路徑的正式檢驗。",
+        "【其他限制】事件前後的相依變動可能也反映能源供給、景氣、運力等共同因素。原油所處的間接網路位置只能用於描述估計的預測聯繫。",
+        "【APA 7】Chen, Y., Feng, A., & Mi, J. J. (2024). Does climate policy uncertainty drive the extreme spillovers of carbon-energy-shipping markets?. Journal of Environmental Management, 366, Article 121737. https://doi.org/10.1016/j.jenvman.2024.121737",
+        "【與美智研究的關聯】5/5。直接對應 CPU、碳尾部風險與航運，可對照巴黎協定前後及原油間接路徑。美智的 BK 分解可進一步檢驗碳、原油與航運連結在各頻帶是否相同。對讀近期航運研究：https://doi.org/10.1016/j.retrec.2026.101827。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "研究關心歐盟碳交易制度下，碳、能源與航運市場的極端風險如何互相傳遞，及氣候政策不確定性如何隨制度階段改變其關聯。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "歐盟排放配額期貨價格為碳市場代理，原油市場為摘要識別出的間接傳遞節點。其餘能源品項、航運指標及 CPU 的操作定義未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "碳價市場為歐盟 ETS，研究包含能源與航運市場。完整市場涵蓋、供應商、樣本期間、頻率與樣本量未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以分位數連結性衡量碳、能源與航運資訊溢出與極端時變關聯。公開摘要未列完整模型式、落後階數、分位點與政策關聯的估計細節。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "可從公開摘要確認作者比較巴黎協定生效前後。其他替代指標、樣本或正式穩健性規格未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "極端市場狀態下整體連結明顯上升。巴黎協定生效後，碳市場與能源／航運的資訊連結增加，同時 CPU 與極端連結的關係減弱。網路標示碳與航運的直接路徑及經由原油的間接路徑，完整效果量未報告。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者自陳限制未報告於可讀材料。公開摘要不足以核對政策日期、估計區間和間接路徑的正式檢驗。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、資料節錄及 PubMed 書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "事件前後的相依變動可能也反映能源供給、景氣、運力等共同因素。原油所處的間接網路位置只能用於描述估計的預測聯繫。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。直接對應 CPU、碳尾部風險與航運，可對照巴黎協定前後及原油間接路徑。美智的 BK 分解可進一步檢驗碳、原油與航運連結在各頻帶是否相同。對讀近期航運研究：https://doi.org/10.1016/j.retrec.2026.101827。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-30-yao-cpu-qqte",
+      "title": "Heterogeneous information transmission between climate policy uncertainty and Chinese new energy markets: A quantile-on-quantile transfer entropy method",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Yinhong Yao；Zhuoqi Feng；Xueyong Liu",
+      "year": "2025",
+      "journal": "International Review of Financial Analysis, 103, Article 104175",
+      "doi": "https://doi.org/10.1016/j.irfa.2025.104175",
+      "citations": "OpenAlex 24；Crossref 20（2026-12-30）",
+      "openalex_id": "W4409189728",
+      "openalex_url": "https://openalex.org/W4409189728",
+      "fulltext_url": "",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S1057521925002625",
+      "reading_level": "摘要層級",
+      "abstract": "中國氣候政策不確定性與新能源股價指數存在雙向且隨狀態及時間變化的資訊傳遞，CPU 對新能源市場的方向整體較強。CPU 處於極端負變動時，通向風能及太陽能的資訊傳遞尤強。傳統能源對照在極端狀態的雙向傳遞也較強。",
+      "tags": [
+        "QQTE",
+        "符號移轉熵",
+        "BDS 檢驗",
+        "滾動視窗"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "能源市場",
+        "方法論"
+      ],
+      "keywords": [
+        "氣候政策不確定性",
+        "風電",
+        "太陽能",
+        "水力發電",
+        "非線性資訊傳遞"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核讀出版社公開摘要、導論和方法節錄，並對照 RePEc。此篇為站內缺少的 2025 年方法對照文獻，未找到合法可讀全文。",
+        "【研究問題與動機】比較中國氣候政策不確定性與新能源市場在來源、接收分位不同時的雙向非線性依賴，檢驗常態與尾部的方向是否一致。",
+        "【研究變數】中國 CPU 採 Ma 等人（2023）提出的新聞型指數。新能源股票指數包含風電、太陽能、水力發電。公開資料節錄另列煤炭、石油石化與有色金屬作比較。",
+        "【資料／市場／樣本】中國市場，2005-01-04 至 2023-12-29 的日資料。CPU 源自 Ma 等人（2023）。股票指數供應商和代碼、缺值處理與最終樣本量未報告於可讀材料。",
+        "【模型與估計】先以 BDS 檢驗診斷非線性，再用分位對分位移轉熵（QQTE）衡量兩方向的聯合狀態依賴，用滾動視窗檢查其變化。公開摘要未列完整離散化、落後或視窗參數。",
+        "【穩健性檢驗】用符號移轉熵（STE）比較整體方向，並以傳統能源相關指數檢視異同。完整置信區間、檢定調整與替代規格表未報告於可讀材料。",
+        "【主要結果】兩方向皆存在依賴，CPU 傳向新能源較強。CPU 極端負變動時，風電、太陽能方向較明顯。滾動傳遞隨政策會議、金融震盪等事件變化。傳統能源在極端狀態也顯示較強雙向傳遞。",
+        "【作者提出的限制】作者自陳限制未報告於可讀材料。摘要與節錄未說明極端聯合分位格的觀測量或多重檢定處理。",
+        "【其他限制】Ma 等人（2023）初始公開版只到 2022 年 12 月，本研究摘要列至 2023 年 12 月。樣本用到的 2023 年更新版本與取得方式仍待全文核對。單一市場配對的資訊流可能受共同因素影響。",
+        "【APA 7】Yao, Y., Feng, Z., & Liu, X. (2025). Heterogeneous information transmission between climate policy uncertainty and Chinese new energy markets: A quantile-on-quantile transfer entropy method. International Review of Financial Analysis, 103, Article 104175. https://doi.org/10.1016/j.irfa.2025.104175",
+        "【與美智研究的關聯】5/5。與 CPU 及潔淨能源尾部傳遞直接重疊。可用 QQTE 交叉驗證風、光、水三市場哪些收發分位相互連動，再與 TVP-VAR-SV／BK／QVAR 的頻帶與多變量結論比對。指數來源：https://doi.org/10.1038/s41597-023-02817-5。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "比較中國氣候政策不確定性與新能源市場在來源、接收分位不同時的雙向非線性依賴，檢驗常態與尾部的方向是否一致。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "中國 CPU 採 Ma 等人（2023）提出的新聞型指數。新能源股票指數包含風電、太陽能、水力發電。公開資料節錄另列煤炭、石油石化與有色金屬作比較。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國市場，2005-01-04 至 2023-12-29 的日資料。CPU 源自 Ma 等人（2023）。股票指數供應商和代碼、缺值處理與最終樣本量未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "先以 BDS 檢驗診斷非線性，再用分位對分位移轉熵（QQTE）衡量兩方向的聯合狀態依賴，用滾動視窗檢查其變化。公開摘要未列完整離散化、落後或視窗參數。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "用符號移轉熵（STE）比較整體方向，並以傳統能源相關指數檢視異同。完整置信區間、檢定調整與替代規格表未報告於可讀材料。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "兩方向皆存在依賴，CPU 傳向新能源較強。CPU 極端負變動時，風電、太陽能方向較明顯。滾動傳遞隨政策會議、金融震盪等事件變化。傳統能源在極端狀態也顯示較強雙向傳遞。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者自陳限制未報告於可讀材料。摘要與節錄未說明極端聯合分位格的觀測量或多重檢定處理。",
+          "confidence": "mid",
+          "source": "出版社公開摘要、導論與章節節錄，另核 RePEc",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "Ma 等人（2023）初始公開版只到 2022 年 12 月，本研究摘要列至 2023 年 12 月。樣本用到的 2023 年更新版本與取得方式仍待全文核對。單一市場配對的資訊流可能受共同因素影響。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與 CPU 及潔淨能源尾部傳遞直接重疊。可用 QQTE 交叉驗證風、光、水三市場哪些收發分位相互連動，再與 TVP-VAR-SV／BK／QVAR 的頻帶與多變量結論比對。指數來源：https://doi.org/10.1038/s41597-023-02817-5。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-30-cui-climate-joint",
+      "title": "Examining perceived spillovers among climate risk, fossil fuel, renewable energy, and carbon markets: A higher-order moment and quantile analysis",
+      "search_date": "2026-12-30",
+      "upload_date": "2026-12-30",
+      "authors": "Jinxin Cui；Aktham Maghyereh",
+      "year": "2025",
+      "journal": "Journal of Commodity Markets, 38, Article 100470",
+      "doi": "https://doi.org/10.1016/j.jcomm.2025.100470",
+      "citations": "OpenAlex 38；Crossref 23（2026-12-30）",
+      "openalex_id": "W4408184709",
+      "openalex_url": "https://openalex.org/W4408184709",
+      "fulltext_url": "",
+      "source_url": "https://ideas.repec.org/a/eee/jocoma/v38y2025ics2405851325000145.html",
+      "reading_level": "摘要層級",
+      "abstract": "實體與轉型氣候風險感知指標在第 5 和第 95 分位為淨溢出來源，常態下轉為淨接收。尾部總溢出高於中位，尤以上尾明顯。偏態與峰度的尾部分位連結在重大事件附近比中位數連結更易波動。",
+      "tags": [
+        "QVAR",
+        "延伸聯合連結性",
+        "高階動差",
+        "尾部溢出"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "能源市場",
+        "潔淨能源",
+        "碳市場/碳交易"
+      ],
+      "keywords": [
+        "實體氣候風險",
+        "轉型風險",
+        "偏態",
+        "峰度",
+        "碳市場"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。依出版摘要、RePEc 及作者機構書目交叉核對。此篇補足站內較早的高階動差 QVAR 文獻缺口，未找到合法可讀全文。",
+        "【研究問題與動機】將實體風險感知和轉型風險感知拆分，檢驗兩者在化石能源、再生能源與碳市場高階動差網路的方向角色會否隨分位狀態翻轉。",
+        "【研究變數】使用實體氣候風險感知指標（CPRI）、轉型氣候風險感知指標（CTRI）及能源與碳市場的事後動差量測。公開材料列有偏態與峰度，也提及油、煤、天然氣及多類再生能源。",
+        "【資料／市場／樣本】研究涵蓋碳、化石能源及再生能源市場。國家範圍、完整標的、供應商、樣本期間、頻率與樣本量未報告於可讀摘要。",
+        "【模型與估計】整合事後動差量測與 QVAR 的延伸聯合連結性，比較不同動差與條件分位。公開摘要未列動差估計視窗、落後期及預測步數。",
+        "【穩健性檢驗】摘要報告跨動差與分位比較，並對照重大疫情、地緣政治與氣候事件。未報告替代視窗、替代指標或模型敏感度的檢驗結果。",
+        "【主要結果】總溢出於兩尾較高，尤其第 95 分位。CPRI／CTRI 於 0.05 和 0.95 為淨傳出者，常態分位轉為淨接收。偏態、峰度的尾部總連結較中位數易波動，對疫情、戰事及氣候事件有變化。",
+        "【作者提出的限制】作者自陳限制未報告於可讀材料。公開摘要不足以核對高階動差生成、定義與尾部分位估計精度。",
+        "【其他限制】高階樣本動差常受少數觀測影響。事件附近的連結變化還可能同時反映其他市場衝擊，對照事件時間本身無法分辨來源。",
+        "【APA 7】Cui, J., & Maghyereh, A. (2025). Examining perceived spillovers among climate risk, fossil fuel, renewable energy, and carbon markets: A higher-order moment and quantile analysis. Journal of Commodity Markets, 38, Article 100470. https://doi.org/10.1016/j.jcomm.2025.100470",
+        "【與美智研究的關聯】5/5。可對照以實體和轉型風險分開估計時，綠色資產的淨傳出角色是否仍在尾部翻轉。本文使用高階動差和延伸聯合連結性，美智關注的綜合氣候指數及 BK 頻帶需另建。對讀 FRL：https://doi.org/10.1016/j.frl.2026.110372。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "將實體風險感知和轉型風險感知拆分，檢驗兩者在化石能源、再生能源與碳市場高階動差網路的方向角色會否隨分位狀態翻轉。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "使用實體氣候風險感知指標（CPRI）、轉型氣候風險感知指標（CTRI）及能源與碳市場的事後動差量測。公開材料列有偏態與峰度，也提及油、煤、天然氣及多類再生能源。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "研究涵蓋碳、化石能源及再生能源市場。國家範圍、完整標的、供應商、樣本期間、頻率與樣本量未報告於可讀摘要。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "整合事後動差量測與 QVAR 的延伸聯合連結性，比較不同動差與條件分位。公開摘要未列動差估計視窗、落後期及預測步數。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要報告跨動差與分位比較，並對照重大疫情、地緣政治與氣候事件。未報告替代視窗、替代指標或模型敏感度的檢驗結果。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "總溢出於兩尾較高，尤其第 95 分位。CPRI／CTRI 於 0.05 和 0.95 為淨傳出者，常態分位轉為淨接收。偏態、峰度的尾部總連結較中位數易波動，對疫情、戰事及氣候事件有變化。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者自陳限制未報告於可讀材料。公開摘要不足以核對高階動差生成、定義與尾部分位估計精度。",
+          "confidence": "mid",
+          "source": "Journal of Commodity Markets 摘要、RePEc 及作者機構書目",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "高階樣本動差常受少數觀測影響。事件附近的連結變化還可能同時反映其他市場衝擊，對照事件時間本身無法分辨來源。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。可對照以實體和轉型風險分開估計時，綠色資產的淨傳出角色是否仍在尾部翻轉。本文使用高階動差和延伸聯合連結性，美智關注的綜合氣候指數及 BK 頻帶需另建。對讀 FRL：https://doi.org/10.1016/j.frl.2026.110372。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-27-carbon-emissions-green-crypto",
       "title": "Carbon emissions and green cryptocurrencies: Tail and frequency dependence in risk dynamics",
