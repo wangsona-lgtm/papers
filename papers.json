@@ -1,6 +1,6 @@
 {
-  "total": 390,
-  "updated": "2026-12-30 22:40:06",
+  "total": 395,
+  "updated": "2026-12-31 20:04:52",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,569 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2026-12-31-alharbey-bensalha-cpu-renewable",
+      "title": "Does climate policy uncertainty predict renewable energy stocks? A quantile-based (a)symmetric causality analysis",
+      "search_date": "2026-12-31",
+      "upload_date": "2026-12-31",
+      "authors": "Mohammed Alharbey；Ousama Ben-Salha",
+      "year": "2024",
+      "journal": "Energy Strategy Reviews, 54, Article 101465",
+      "doi": "https://doi.org/10.1016/j.esr.2024.101465",
+      "citations": "OpenAlex 52；Crossref 44（2026-12-31）",
+      "openalex_id": "W4400035513",
+      "openalex_url": "https://openalex.org/W4400035513",
+      "fulltext_url": "https://www.researchgate.net/publication/381850658_Does_climate_policy_uncertainty_predict_renewable_energy_stocks_A_quantile-based_asymmetric_causality_analysis",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S2211467X2400172X",
+      "reading_level": "全文精讀",
+      "abstract": "研究以 142 筆月資料比較美國氣候政策不確定性對五類再生能源股票的分位數預測。預測表現隨產業及市場狀態改變。把 CPU 依漲跌拆分後，CPU 下行成分較常提供報酬預測資訊，CPU 上行成分較常提供波動預測資訊。",
+      "tags": [
+        "分位數 Granger 預測",
+        "非參數檢定",
+        "非對稱 CPU"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "潔淨能源",
+        "金融市場"
+      ],
+      "keywords": [
+        "氣候政策不確定性",
+        "再生能源股",
+        "條件分位數",
+        "報酬及波動"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。Elsevier 正式版採 CC BY-NC-ND 4.0，使用 ResearchGate 公開的同版全文核對資料、估計、結果與限制。",
+        "【研究問題與動機】檢驗將再生能源股視為單一市場會否掩蓋產業差異，以及 CPU 上升與下降的預測資訊是否不同。",
+        "【研究變數】Gavriilidis 的美國新聞型 CPU 指數與 NASDAQ OMX Green Economy 燃料電池、風力、太陽能、開發商／營運商及地熱產業指數。報酬為百分比對數差，另檢驗波動序列。",
+        "【資料／市場／樣本】價格源自 Quandl，CPU 為美國主要報紙文本指標。2010 年 11 月至 2022 年 8 月，共 142 筆月觀察。",
+        "【模型與估計】以非參數分位數 Granger 檢定測試預測關係。非對稱規格依本月 CPU 較前月上升或下降，用指示函數將 CPU 水準拆成兩個成分。",
+        "【穩健性檢驗】以參數式分位數 Granger 檢定重估，核心非對稱結果仍成立，並另以分位數單根檢定檢查序列。",
+        "【主要結果】整體 CPU 在極端報酬及高波動狀態的預測較弱。下行成分在正常或偏空狀態提供多個產業的報酬預測資訊。開發商／營運商是上尾仍有預測資訊的例外。上行成分對波動的預測較常顯著。",
+        "【作者提出的限制】作者指出樣本限於美國與五個再生能源產業，外推至他國須審慎。建議擴展跨國樣本，並嘗試其他分析方法。",
+        "【其他限制】142 筆月資料對極端分位數的有效資訊有限。逐產業檢定回答條件預測問題，無法直接衡量多市場的淨方向溢出。",
+        "【APA 7】Alharbey, M., & Ben-Salha, O. (2024). Does climate policy uncertainty predict renewable energy stocks? A quantile-based (a)symmetric causality analysis. Energy Strategy Reviews, 54, Article 101465. https://doi.org/10.1016/j.esr.2024.101465",
+        "【與美智研究的關聯】5/5。可為美國 CPU 與綠色資產 QVAR 設定提供非對稱方向檢驗，並用五個產業對照統一綠能指數。本文沒有估計 BK 頻帶或隨機波動。可與中國 CPU 的跨分位移轉熵研究對讀，https://doi.org/10.1016/j.irfa.2025.104175。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗將再生能源股視為單一市場會否掩蓋產業差異，以及 CPU 上升與下降的預測資訊是否不同。",
+          "confidence": "mid",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "Gavriilidis 的美國新聞型 CPU 指數與 NASDAQ OMX Green Economy 燃料電池、風力、太陽能、開發商／營運商及地熱產業指數。報酬為百分比對數差，另檢驗波動序列。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "價格源自 Quandl，CPU 為美國主要報紙文本指標。2010 年 11 月至 2022 年 8 月，共 142 筆月觀察。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以非參數分位數 Granger 檢定測試預測關係。非對稱規格依本月 CPU 較前月上升或下降，用指示函數將 CPU 水準拆成兩個成分。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以參數式分位數 Granger 檢定重估，核心非對稱結果仍成立，並另以分位數單根檢定檢查序列。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "整體 CPU 在極端報酬及高波動狀態的預測較弱。下行成分在正常或偏空狀態提供多個產業的報酬預測資訊。開發商／營運商是上尾仍有預測資訊的例外。上行成分對波動的預測較常顯著。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者指出樣本限於美國與五個再生能源產業，外推至他國須審慎。建議擴展跨國樣本，並嘗試其他分析方法。",
+          "confidence": "high",
+          "source": "開放授權正式版全文，第 3–5 節及圖 4–9",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "142 筆月資料對極端分位數的有效資訊有限。逐產業檢定回答條件預測問題，無法直接衡量多市場的淨方向溢出。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。可為美國 CPU 與綠色資產 QVAR 設定提供非對稱方向檢驗，並用五個產業對照統一綠能指數。本文沒有估計 BK 頻帶或隨機波動。可與中國 CPU 的跨分位移轉熵研究對讀，https://doi.org/10.1016/j.irfa.2025.104175。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-31-naifar-biodiversity-tokenized-carbon",
+      "title": "Biodiversity finance, green bonds, and tokenized carbon: a Quantile-on-Quantile connectedness analysis",
+      "search_date": "2026-12-31",
+      "upload_date": "2026-12-31",
+      "authors": "Nader Naifar",
+      "year": "2025",
+      "journal": "Finance Research Letters, 85(Part B), Article 108009",
+      "doi": "https://doi.org/10.1016/j.frl.2025.108009",
+      "citations": "OpenAlex 30；Crossref 26（2026-12-31）",
+      "openalex_id": "W4412602774",
+      "openalex_url": "https://openalex.org/W4412602774",
+      "fulltext_url": "",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S154461232501267X",
+      "reading_level": "摘要層級",
+      "abstract": "將生物多樣性股票指數、綠債指數與碳抵換代幣放入分位對分位連結性分析。公開摘要顯示兩側尾部相對中位狀態的溢出更強，且資產間的傳遞方向隨狀態與時間改變。",
+      "tags": [
+        "QQC",
+        "尾部連結性",
+        "直接／反向 TCI"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "碳市場/碳交易",
+        "加密貨幣/數位金融"
+      ],
+      "keywords": [
+        "生物多樣性金融",
+        "綠債",
+        "代幣化碳抵換",
+        "跨分位數"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。使用出版社公開摘要、研究重點及正文節錄。未取得合法可讀全文。",
+        "【研究問題與動機】檢驗生物多樣性股權、綠債與代幣化碳抵換在不同市場狀態下是否呈現不同的風險連結。",
+        "【研究變數】S&P 500 Biodiversity Index 衡量與生物多樣性相關的股權曝險，S&P Green Bond Index 代表綠債，Moss Carbon Credit Token（MCO2）代表代幣化碳抵換。",
+        "【資料／市場／樣本】市場為美股相關生物多樣性指數、綠債與數位碳資產。資料供應商、樣本起訖、頻率及樣本量在可讀摘要未報告。",
+        "【模型與估計】採 Gabauer 與 Stenfors 的分位對分位連結性。公開節錄另列同向 TCI、反向 TCI 與兩者差值，可比較同尾與異尾的連結。",
+        "【穩健性檢驗】穩健性檢驗、分位網格、估計窗口與預測期在可讀摘要未報告。",
+        "【主要結果】生物多樣性指數與綠債、碳代幣的連結在兩側尾部較強，呈 U 形。淨傳出／接收角色會隨時間及資產配對改變，摘要未報告確切百分比。",
+        "【作者提出的限制】可得摘要未報告作者列出的限制，未取得正文以核對。",
+        "【其他限制】單一抵換代幣無法代表各類綠色加密資產。比較代幣與債券時應考慮流動性、休市日與標的制度差異。",
+        "【APA 7】Naifar, N. (2025). Biodiversity finance, green bonds, and tokenized carbon: A quantile-on-quantile connectedness analysis. Finance Research Letters, 85(Part B), Article 108009. https://doi.org/10.1016/j.frl.2025.108009",
+        "【與美智研究的關聯】4/5。可借用同尾與異尾比較來測試綠色加密資產的避險表現。MCO2 衡量代幣化抵換，與研究中按共識機制區分的綠色加密貨幣不同。可與綠色資產時頻 QVAR 對讀，https://doi.org/10.1016/j.frl.2026.110372。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗生物多樣性股權、綠債與代幣化碳抵換在不同市場狀態下是否呈現不同的風險連結。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "S&P 500 Biodiversity Index 衡量與生物多樣性相關的股權曝險，S&P Green Bond Index 代表綠債，Moss Carbon Credit Token（MCO2）代表代幣化碳抵換。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "市場為美股相關生物多樣性指數、綠債與數位碳資產。資料供應商、樣本起訖、頻率及樣本量在可讀摘要未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採 Gabauer 與 Stenfors 的分位對分位連結性。公開節錄另列同向 TCI、反向 TCI 與兩者差值，可比較同尾與異尾的連結。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "穩健性檢驗、分位網格、估計窗口與預測期在可讀摘要未報告。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "生物多樣性指數與綠債、碳代幣的連結在兩側尾部較強，呈 U 形。淨傳出／接收角色會隨時間及資產配對改變，摘要未報告確切百分比。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "可得摘要未報告作者列出的限制，未取得正文以核對。",
+          "confidence": "mid",
+          "source": "Elsevier 公開摘要、重點與節錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "單一抵換代幣無法代表各類綠色加密資產。比較代幣與債券時應考慮流動性、休市日與標的制度差異。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借用同尾與異尾比較來測試綠色加密資產的避險表現。MCO2 衡量代幣化抵換，與研究中按共識機制區分的綠色加密貨幣不同。可與綠色資產時頻 QVAR 對讀，https://doi.org/10.1016/j.frl.2026.110372。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-31-sak-gpr-stress-gauges",
+      "title": "Geopolitical Risk and Market-Based Stress Gauges: Evidence from Local Projections and Rolling Quantile VAR Connectedness",
+      "search_date": "2026-12-31",
+      "upload_date": "2026-12-31",
+      "authors": "Ahmet Furkan Sak",
+      "year": "2026",
+      "journal": "EKOIST Journal of Econometrics and Statistics, (45), 126–150",
+      "doi": "https://doi.org/10.26650/ekoist.2026.45.1896811",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-31）",
+      "openalex_id": "W7254832758",
+      "openalex_url": "https://openalex.org/W7254832758",
+      "fulltext_url": "https://iupress.istanbul.edu.tr/journal/ekoist/article/geopolitical-risk-and-market-based-stress-gauges-evidence-from-local-projections-and-rolling-quantile-var-connectedness.pdf",
+      "source_url": "https://iupress.istanbul.edu.tr/en/journal/ekoist/article/geopolitical-risk-and-market-based-stress-gauges-evidence-from-local-projections-and-rolling-quantile-var-connectedness",
+      "reading_level": "全文精讀",
+      "abstract": "以局部投影和滾動 QVAR 比較一般地緣政治消息與極端事件。極端事件後，油價隱含波動率至第 12 週仍為顯著正向。風險指標網絡在上尾連結較高，但極端事件當週及後續的估計未顯示上尾總連結額外增加。",
+      "tags": [
+        "Rolling QVAR",
+        "局部投影",
+        "GFEVD",
+        "HAC"
+      ],
+      "topics": [
+        "地緣政治/國防",
+        "能源市場",
+        "金融市場"
+      ],
+      "keywords": [
+        "地緣政治風險",
+        "市場壓力",
+        "隱含波動率",
+        "高收益債利差"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。使用 Istanbul University Press 的正式開放 PDF，核對資料表、方法、圖 2、表 6 的估計結果及附錄規格。",
+        "【研究問題與動機】分辨地緣政治風險的常態變動與極端事件如何預測不同壓力指標，以及兩種事件是否改變網絡總連結與淨方向。",
+        "【研究變數】GPR 為 Caldara–Iacoviello 新聞指數。VIX、OVX、GVZ 分別衡量股市、原油和黃金隱含波動，HY 為高收益債選擇權調整利差。S&P 500 週對數報酬作控制。",
+        "【資料／市場／樣本】美國市場指標由 FRED 提供，S&P 500 取自 Yahoo Finance。2008-06-13 至 2025-12-26，以週五對齊，表 1 各序列 916 筆。網絡事件迴歸 n=657。",
+        "【模型與估計】局部投影分別使用標準化 GPR 週對數變動與全樣本第 90 百分位門檻。滾動 QVAR 取 0.10／0.50／0.90、260 週窗、1 階與 10 期 GFEVD。",
+        "【穩健性檢驗】比較標準差單位脈衝反應、事件起始指標與 2／6 個衝擊落後期。採 HAC 誤差，並以 12 週移動區塊自助法比較極端與一般週。",
+        "【主要結果】極端事件後 OVX 在第 8–11 週高約 3.5–4.0 點，第 12 週仍顯著。上尾 TCI 較高，但極端事件對其估計增量不顯著。上尾與中位 TCI 差距累積減少 0.39 個百分點（p=0.035），VIX 上尾淨傳出增加 1.66 個百分點（p=0.044）。",
+        "【作者提出的限制】將月 GPR 前填至週頻使變動集中於月交界。作者建議改用更高頻 GPR、檢驗其他滾動設定，並納入融資流動性與公債波動。",
+        "【其他限制】以全樣本分位數定義的事件門檻用於事後評估，若移作即時預警需使用當時可得資訊重新校準。",
+        "【APA 7】Sak, A. F. (2026). Geopolitical Risk and Market-Based Stress Gauges: Evidence from Local Projections and Rolling Quantile VAR Connectedness. EKOIST Journal of Econometrics and Statistics, (45), 126–150. https://doi.org/10.26650/ekoist.2026.45.1896811",
+        "【與美智研究的關聯】4/5。可借鑑分開檢驗市場已處於高尾部連結，以及外部衝擊使連結進一步上升。本文採金融壓力指標和時域 QVAR，可與碳－能源－航運尾部網絡比較，https://doi.org/10.1016/j.jenvman.2024.121737。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "分辨地緣政治風險的常態變動與極端事件如何預測不同壓力指標，以及兩種事件是否改變網絡總連結與淨方向。",
+          "confidence": "mid",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "GPR 為 Caldara–Iacoviello 新聞指數。VIX、OVX、GVZ 分別衡量股市、原油和黃金隱含波動，HY 為高收益債選擇權調整利差。S&P 500 週對數報酬作控制。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "美國市場指標由 FRED 提供，S&P 500 取自 Yahoo Finance。2008-06-13 至 2025-12-26，以週五對齊，表 1 各序列 916 筆。網絡事件迴歸 n=657。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "局部投影分別使用標準化 GPR 週對數變動與全樣本第 90 百分位門檻。滾動 QVAR 取 0.10／0.50／0.90、260 週窗、1 階與 10 期 GFEVD。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "比較標準差單位脈衝反應、事件起始指標與 2／6 個衝擊落後期。採 HAC 誤差，並以 12 週移動區塊自助法比較極端與一般週。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "極端事件後 OVX 在第 8–11 週高約 3.5–4.0 點，第 12 週仍顯著。上尾 TCI 較高，但極端事件對其估計增量不顯著。上尾與中位 TCI 差距累積減少 0.39 個百分點（p=0.035），VIX 上尾淨傳出增加 1.66 個百分點（p=0.044）。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "將月 GPR 前填至週頻使變動集中於月交界。作者建議改用更高頻 GPR、檢驗其他滾動設定，並納入融資流動性與公債波動。",
+          "confidence": "high",
+          "source": "Istanbul University Press 正式 PDF，頁 133–146 及附錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "以全樣本分位數定義的事件門檻用於事後評估，若移作即時預警需使用當時可得資訊重新校準。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鑑分開檢驗市場已處於高尾部連結，以及外部衝擊使連結進一步上升。本文採金融壓力指標和時域 QVAR，可與碳－能源－航運尾部網絡比較，https://doi.org/10.1016/j.jenvman.2024.121737。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-31-yeboah-g7-sovereign-cds",
+      "title": "When does global uncertainty become sovereign risk? Evidence from state-dependent and horizon-specific transmission in G7 economies",
+      "search_date": "2026-12-31",
+      "upload_date": "2026-12-31",
+      "authors": "Samuel Duku Yeboah；Bright Akwasi Gyamfi；Yvonne Lee；Abdulateif A. Almulhim",
+      "year": "2026",
+      "journal": "Cogent Economics & Finance, 14(1), Article 2779927",
+      "doi": "https://doi.org/10.1080/23322039.2026.2779927",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-31）",
+      "openalex_id": "W7254841850",
+      "openalex_url": "https://openalex.org/W7254841850",
+      "fulltext_url": "https://www.tandfonline.com/doi/full/10.1080/23322039.2026.2779927",
+      "source_url": "https://www.tandfonline.com/doi/abs/10.1080/23322039.2026.2779927",
+      "reading_level": "摘要層級",
+      "abstract": "研究以多尺度分解、移轉熵與頻域 QVAR 比較全球不確定性向 G7 主權 CDS 的傳遞。油價不確定性是主要淨傳出者。短期地緣政治風險對德國有預測資訊，氣候轉型風險對美國及英國有預測資訊。義大利在壓力狀態吸收最多溢出。",
+      "tags": [
+        "頻域 QVAR",
+        "Rényi 移轉熵",
+        "CEEMDAN"
+      ],
+      "topics": [
+        "宏觀總體",
+        "氣候風險/政策",
+        "地緣政治/國防",
+        "金融市場"
+      ],
+      "keywords": [
+        "主權 CDS",
+        "能源價格不確定性",
+        "氣候轉型風險",
+        "G7"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對出版社公開摘要及可讀節錄，開放全文頁與 PDF 在本次直接取用時回傳 403。",
+        "【研究問題與動機】比較地緣政治、油價、氣候轉型與永續不確定性是否在不同期限與市場狀態進入 G7 主權信用風險定價。",
+        "【研究變數】七國五年期主權 CDS 利差與四項新聞或文本風險代理，包括地緣政治風險、油價不確定性、氣候轉型風險與 ESG 不確定性。",
+        "【資料／市場／樣本】Bloomberg 五年期 CDS 與 policyuncertainty.com 指數。2018 年 8 月至 2026 年 1 月，公開方法節錄報告轉換後每條序列 89 筆月資料。",
+        "【模型與估計】採 CEEMDAN 多尺度分解、Rényi 移轉熵與頻域 QVAR。公開節錄列出 0.05／0.50／0.95 分位數，利差擴大屬上尾壓力。",
+        "【穩健性檢驗】可讀節錄另列 40 個月滾動窗與 20 期預測的時域 QVAR，用以比較頻域主規格與不同分位數設定。完整表格未核對。",
+        "【主要結果】油價不確定性為主要淨傳出者，對法國及日本 CDS 提供預測資訊。義大利在中期及上尾壓力較突出，上尾總連結較強。日本和法國為淨傳出者。",
+        "【作者提出的限制】可讀限制節錄指出樣本限於 G7，全球不確定性代理有選擇性，移轉熵方向不等於因果。",
+        "【其他限制】月頻資料與多變數尾部估計可能限制精確度。主權 CDS 利差也可能反映市場流動性，與綠色資產報酬的尾部語義不同。",
+        "【APA 7】Yeboah, S. D., Gyamfi, B. A., Lee, Y., & Almulhim, A. A. (2026). When does global uncertainty become sovereign risk? Evidence from state-dependent and horizon-specific transmission in G7 economies. Cogent Economics & Finance, 14(1), Article 2779927. https://doi.org/10.1080/23322039.2026.2779927",
+        "【與美智研究的關聯】4/5。可作氣候風險頻域 QVAR 的宏觀金融對照，尤其可借鑑依變數明確定義上尾壓力。本文使用轉型風險而非 CPU，且研究主權 CDS。綠色資產比較文獻見 https://doi.org/10.1016/j.frl.2026.110372。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "比較地緣政治、油價、氣候轉型與永續不確定性是否在不同期限與市場狀態進入 G7 主權信用風險定價。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "七國五年期主權 CDS 利差與四項新聞或文本風險代理，包括地緣政治風險、油價不確定性、氣候轉型風險與 ESG 不確定性。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "Bloomberg 五年期 CDS 與 policyuncertainty.com 指數。2018 年 8 月至 2026 年 1 月，公開方法節錄報告轉換後每條序列 89 筆月資料。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "採 CEEMDAN 多尺度分解、Rényi 移轉熵與頻域 QVAR。公開節錄列出 0.05／0.50／0.95 分位數，利差擴大屬上尾壓力。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "可讀節錄另列 40 個月滾動窗與 20 期預測的時域 QVAR，用以比較頻域主規格與不同分位數設定。完整表格未核對。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "油價不確定性為主要淨傳出者，對法國及日本 CDS 提供預測資訊。義大利在中期及上尾壓力較突出，上尾總連結較強。日本和法國為淨傳出者。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "可讀限制節錄指出樣本限於 G7，全球不確定性代理有選擇性，移轉熵方向不等於因果。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要與可讀節錄",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "月頻資料與多變數尾部估計可能限制精確度。主權 CDS 利差也可能反映市場流動性，與綠色資產報酬的尾部語義不同。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可作氣候風險頻域 QVAR 的宏觀金融對照，尤其可借鑑依變數明確定義上尾壓力。本文使用轉型風險而非 CPU，且研究主權 CDS。綠色資產比較文獻見 https://doi.org/10.1016/j.frl.2026.110372。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2026-12-31-chimedzi-takawira-brics-inference",
+      "title": "Who Leads Systemic Risk? Statistical Inference on Sectoral Connectedness in BRICS Equity Markets",
+      "search_date": "2026-12-31",
+      "upload_date": "2026-12-31",
+      "authors": "Timothy Chimedzi；Oliver Takawira",
+      "year": "2026",
+      "journal": "Preprints.org，版本 1（未經同儕審查）",
+      "doi": "https://doi.org/10.20944/preprints202612.3178.v1",
+      "citations": "OpenAlex 0；Crossref 0（2026-12-31）",
+      "openalex_id": "W7255234601",
+      "openalex_url": "https://openalex.org/W7255234601",
+      "fulltext_url": "https://www.preprints.org/manuscript/202612.3178",
+      "source_url": "https://www.preprints.org/manuscript/202612.3178",
+      "reading_level": "摘要層級",
+      "abstract": "預印本用 QVAR、BK 頻域分解及同步檢定比較金磚五國產業淨傳出的排序。60 種國家、分位與頻帶設定中，僅南非金融業在下尾全頻譜符合唯一領先判準。跨頻相對淨傳出的差異較常獲得統計支持。",
+      "tags": [
+        "QVAR",
+        "Baruník–Křehlík",
+        "移動區塊自助法",
+        "多重檢定"
+      ],
+      "topics": [
+        "方法論",
+        "金融市場",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "BRICS",
+        "產業連結性",
+        "系統性風險",
+        "max-t 檢定"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。取得公開摘要，平台的全文下載頁本次未傳回 PDF。此為 2026-12-29 第 1 版預印本，尚未經同儕審查。",
+        "【研究問題與動機】評估 QVAR 網絡點估計排名第一的產業，是否顯著領先其他產業，以及淨傳出優勢是否隨頻帶改變。",
+        "【研究變數】使用股票產業序列經 AR–APARCH 濾波所得的標準化創新，及後續 QVAR／BK 產生的總連結與相對淨傳出量。",
+        "【資料／市場／樣本】涵蓋巴西、俄羅斯、印度、中國及南非股票產業。公開摘要未報告資料供應商、樣本期間、頻率與樣本量。",
+        "【模型與估計】估計 0.05／0.50／0.95 的 QVAR 並用 Baruník–Křehlík 分頻。各國採 999 次聯合循環移動區塊重抽樣。",
+        "【穩健性檢驗】以 Benjamini–Yekutieli 校正多重檢定，並採各國內全配對同時 max-t 比較。摘要未報告其他敏感度規格。",
+        "【主要結果】60 種設定中僅南非金融業在下尾全頻譜達唯一領先。跨頻相對 NET 的 918 項比較有 222 項經校正後成立。下尾 TCI 點估計在五國均最高，校正後的分位數差異主要見於俄羅斯及印度下尾對中位。",
+        "【作者提出的限制】作者限定推論取決於單變數濾波、頻帶分割及重抽設計，摘要亦未主張識別因果外溢或投資組合表現。",
+        "【其他限制】公開摘要無法核對區塊長度、有限樣本檢定能力與產業缺值處理。唯一領先的結論宜連同多重檢定範圍解讀。",
+        "【APA 7】Chimedzi, T., & Takawira, O. (2026). Who leads systemic risk? Statistical inference on sectoral connectedness in BRICS equity markets [Preprint]. Preprints.org. https://doi.org/10.20944/preprints202612.3178.v1",
+        "【與美智研究的關聯】5/5。可借鏡用聯合區塊重抽樣及同步推論檢查 CPU 或綠色資產的淨傳出排序。本文資料為股票產業。BK 原方法 DOI 可追蹤 https://doi.org/10.1093/jjfinec/nby001。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "評估 QVAR 網絡點估計排名第一的產業，是否顯著領先其他產業，以及淨傳出優勢是否隨頻帶改變。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "使用股票產業序列經 AR–APARCH 濾波所得的標準化創新，及後續 QVAR／BK 產生的總連結與相對淨傳出量。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "涵蓋巴西、俄羅斯、印度、中國及南非股票產業。公開摘要未報告資料供應商、樣本期間、頻率與樣本量。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "估計 0.05／0.50／0.95 的 QVAR 並用 Baruník–Křehlík 分頻。各國採 999 次聯合循環移動區塊重抽樣。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以 Benjamini–Yekutieli 校正多重檢定，並採各國內全配對同時 max-t 比較。摘要未報告其他敏感度規格。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "60 種設定中僅南非金融業在下尾全頻譜達唯一領先。跨頻相對 NET 的 918 項比較有 222 項經校正後成立。下尾 TCI 點估計在五國均最高，校正後的分位數差異主要見於俄羅斯及印度下尾對中位。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者限定推論取決於單變數濾波、頻帶分割及重抽設計，摘要亦未主張識別因果外溢或投資組合表現。",
+          "confidence": "mid",
+          "source": "Preprints.org 2026-12-29 公開第 1 版摘要",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "公開摘要無法核對區塊長度、有限樣本檢定能力與產業缺值處理。唯一領先的結論宜連同多重檢定範圍解讀。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。可借鏡用聯合區塊重抽樣及同步推論檢查 CPU 或綠色資產的淨傳出排序。本文資料為股票產業。BK 原方法 DOI 可追蹤 https://doi.org/10.1093/jjfinec/nby001。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-30-chai-cpu-bk",
       "title": "Risk Spillovers Within China's Carbon-Energy-Green Finance System: The Heterogeneous Impacts of Investor Attention and Climate Policy Uncertainty",
