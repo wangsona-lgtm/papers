@@ -1,6 +1,6 @@
 {
-  "total": 395,
-  "updated": "2026-12-31 20:04:52",
+  "total": 399,
+  "updated": "2027-01-01 20:43:19",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,465 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2027-01-01-green-assets-qvar-bk-benchmark",
+      "title": "Quantile time–frequency price connectedness between green bond, green equity, sustainable investments and clean energy markets",
+      "search_date": "2027-01-01",
+      "upload_date": "2027-01-01",
+      "authors": "Ioannis Chatziantoniou；Emmanuel Joel Aikins Abakah；David Gabauer；Aviral Kumar Tiwari",
+      "year": "2022",
+      "journal": "Journal of Cleaner Production, 361, Article 132088",
+      "doi": "https://doi.org/10.1016/j.jclepro.2022.132088",
+      "citations": "OpenAlex 597；Crossref 520（2027-01-01）",
+      "openalex_id": "W4280639332",
+      "openalex_url": "https://openalex.org/W4280639332",
+      "fulltext_url": "https://ugspace.ug.edu.gh/server/api/core/bitstreams/038206e6-ce28-486f-b7f8-fce7717712bd/content",
+      "source_url": "https://doi.org/10.1016/j.jclepro.2022.132088",
+      "reading_level": "全文精讀",
+      "abstract": "以四種全球綠色資產指數的日報酬建立分位數頻域連結性。兩端市場狀態的總連結較高，平均中位數連結主要集中於短期。綠債與潔淨能源在中位數的短期及長期皆為淨接收者，永續股票指數主導短期淨傳出，環境股票指數主導長期淨傳出。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "BK 頻率分解",
+        "滾動視窗",
+        "分位數頻域連結性"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "潔淨能源",
+        "方法論"
+      ],
+      "keywords": [
+        "綠色債券",
+        "綠色股票",
+        "永續投資",
+        "潔淨能源",
+        "下尾連結"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。迦納大學機構典藏提供 14 頁正式期刊版，已核對第 3–6 節、表 2、圖 2 與附錄 A。此為站內缺少的經典方法文獻，原刊於 2022 年。",
+        "【研究問題與動機】同一組綠色金融資產在低報酬、中位及高報酬狀態的連結強度與傳遞方向是否一致？研究進一步判斷總連結上升主要源自短期或長期成分。",
+        "【研究變數】全球綠債用 S&P Green Bond Index，環境股用 MSCI Global Environment，永續股用 Dow Jones Sustainability Index World，潔淨能源股用 S&P Global Clean Energy。模型使用其價格指數轉換後的報酬。",
+        "【資料／市場／樣本】Datastream 全球市場指數，2008-11-28 至 2022-01-12，日頻。精確合併樣本量未報告。",
+        "【模型與估計】以 200 個交易日滾動視窗估計 QVAR，BIC 選一階，計算 100 期廣義預測誤差變異分解。搭配 Baruník–Křehlík 頻域方法分解短、長期，再比較 TCI、淨連結與雙邊方向性。",
+        "【穩健性檢驗】以 Wilder Hill Clean Energy Index 和 iShares Global Clean Energy Index 各自替換 MSCI Global Environment，重估的中位數動態 TCI 走勢相近。以傳統 VAR 及 BK 方法對照中位數，並分列疫情前與疫情期的平均網絡。",
+        "【主要結果】表 2 中位數平均 TCI 為 50.35%，短期 38.72、長期 11.63 個百分點。綠債淨連結為 −8.92，潔淨能源為 −4.43 個百分點。兩尾總連結較強，短期成分在下尾較高，長期成分在上尾較高。疫情初期的連結上升以短期為主。",
+        "【作者提出的限制】作者把循環性與波動持續性留給分數整合及轉換狀態 copula 等後續研究，並指出平均連結的整體走勢會掩蓋短期與長期背離。",
+        "【其他限制】四項全球指數可能共用部分成分股，資產組合與指數定義會影響網絡結果。文中替換指數的檢查聚焦中位數 TCI，兩尾方向仍可進一步檢驗。此一設定提供預測變異貢獻，未識別外生氣候政策衝擊。",
+        "【APA 7】Chatziantoniou, I., Abakah, E. J. A., Gabauer, D., & Tiwari, A. K. (2022). Quantile time–frequency price connectedness between green bond, green equity, sustainable investments and clean energy markets. Journal of Cleaner Production, 361, Article 132088. https://doi.org/10.1016/j.jclepro.2022.132088",
+        "【與美智研究的關聯】5/5。可作為美智研究綠債、綠股及潔淨能源的 QVAR／BK 基準，先比對總 TCI 是否等於頻帶加總，再加入氣候風險或 CPU 指標比較。本文僅含四個報酬節點，與納入氣候風險指標或使用 TVP-VAR-SV 的設計有別。可追蹤 Baruník 與 Křehlík（2018），https://doi.org/10.1093/jjfinec/nby001。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "同一組綠色金融資產在低報酬、中位及高報酬狀態的連結強度與傳遞方向是否一致？研究進一步判斷總連結上升主要源自短期或長期成分。",
+          "confidence": "mid",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "全球綠債用 S&P Green Bond Index，環境股用 MSCI Global Environment，永續股用 Dow Jones Sustainability Index World，潔淨能源股用 S&P Global Clean Energy。模型使用其價格指數轉換後的報酬。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "Datastream 全球市場指數，2008-11-28 至 2022-01-12，日頻。精確合併樣本量未報告。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "以 200 個交易日滾動視窗估計 QVAR，BIC 選一階，計算 100 期廣義預測誤差變異分解。搭配 Baruník–Křehlík 頻域方法分解短、長期，再比較 TCI、淨連結與雙邊方向性。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "以 Wilder Hill Clean Energy Index 和 iShares Global Clean Energy Index 各自替換 MSCI Global Environment，重估的中位數動態 TCI 走勢相近。以傳統 VAR 及 BK 方法對照中位數，並分列疫情前與疫情期的平均網絡。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "表 2 中位數平均 TCI 為 50.35%，短期 38.72、長期 11.63 個百分點。綠債淨連結為 −8.92，潔淨能源為 −4.43 個百分點。兩尾總連結較強，短期成分在下尾較高，長期成分在上尾較高。疫情初期的連結上升以短期為主。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者把循環性與波動持續性留給分數整合及轉換狀態 copula 等後續研究，並指出平均連結的整體走勢會掩蓋短期與長期背離。",
+          "confidence": "high",
+          "source": "迦納大學機構典藏正式版全文，第 3–6 節、表 2 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "四項全球指數可能共用部分成分股，資產組合與指數定義會影響網絡結果。文中替換指數的檢查聚焦中位數 TCI，兩尾方向仍可進一步檢驗。此一設定提供預測變異貢獻，未識別外生氣候政策衝擊。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。可作為美智研究綠債、綠股及潔淨能源的 QVAR／BK 基準，先比對總 TCI 是否等於頻帶加總，再加入氣候風險或 CPU 指標比較。本文僅含四個報酬節點，與納入氣候風險指標或使用 TVP-VAR-SV 的設計有別。可追蹤 Baruník 與 Křehlík（2018），https://doi.org/10.1093/jjfinec/nby001。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-01-green-bonds-bitcoin-tail-bootstrap",
+      "title": "Tail connectedness among green bonds, Bitcoin, market uncertainty, and geopolitical risk",
+      "search_date": "2027-01-01",
+      "upload_date": "2027-01-01",
+      "authors": "Ulaş Ünlü；Anar Shahverdiyev",
+      "year": "2026",
+      "journal": "Applied Economics Letters，線上先行，1–7（暫編頁）",
+      "doi": "https://doi.org/10.1080/13504851.2026.2713680",
+      "citations": "OpenAlex 1；Crossref 1（2027-01-01）",
+      "openalex_id": "W7172109219",
+      "openalex_url": "https://openalex.org/W7172109219",
+      "fulltext_url": "",
+      "source_url": "https://avesis.akdeniz.edu.tr/yayin/a18558d0-80c9-4c90-a9c5-5dbd0757ac44/tail-connectedness-among-green-bonds-bitcoin-market-uncertainty-and-geopolitical-risk",
+      "reading_level": "摘要層級",
+      "abstract": "QVAR 顯示綠債、比特幣、市場不確定性及地緣政治風險的系統連結在兩尾均比中位數高，自助法差異檢定支持此結果。綠債與比特幣的連結在下尾比常態強，兩者的淨傳遞方向仍不穩定。",
+      "tags": [
+        "QVAR",
+        "尾部連結性",
+        "自助法差異檢定",
+        "VAR 基準"
+      ],
+      "topics": [
+        "綠債/ESG",
+        "加密貨幣/數位金融",
+        "地緣政治/國防"
+      ],
+      "keywords": [
+        "綠債",
+        "比特幣",
+        "市場不確定性",
+        "地緣政治風險"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。核對出版社公開摘要與 Akdeniz University 機構摘要，全文無可用公開連結。Crossref 暫列 1–7 頁，出版社仍列線上先行。",
+        "【研究問題與動機】檢驗綠債與比特幣在極端市場的直接連結是否加強，及市場不確定性、地緣政治風險在不同市場狀態的相對傳遞角色。",
+        "【研究變數】四個節點是綠債報酬、比特幣報酬、市場不確定性與地緣政治風險。摘要未報告綠債指標、價格來源或兩個風險代理變數的確切名稱。",
+        "【資料／市場／樣本】市場範圍包括綠債與比特幣。資料庫、涵蓋國家、樣本起訖、觀察頻率與樣本量均未報告於公開摘要。",
+        "【模型與估計】估計下尾、中位與上尾的 QVAR 連結性，以傳統均數 VAR 作基準。摘要未報告分位數切點、落後階、窗長或預測期。",
+        "【穩健性檢驗】摘要記載以自助法信賴區間與分位數差異檢定檢驗估計穩定性，並與均數 VAR 比較。自助法重複次數、區塊長度與其他規格未報告。",
+        "【主要結果】兩尾整體連結顯著高於中位數，均數 VAR 接近中位數。綠債與比特幣下尾連結較強，但淨方向未能穩健確立；市場不確定性在中位數、地緣政治風險在上尾的傳出角色較突出，摘要要求審慎解讀。",
+        "【作者提出的限制】作者在公開摘要提醒傳遞方向的差異須謹慎解讀，綠債對比特幣的淨方向亦欠穩健。其餘限制未報告於摘要。",
+        "【其他限制】單一比特幣節點無法比較不同共識機制的加密資產。摘要亦未交代頻段拆解，因此可核實的結果限於整體分位數對照。",
+        "【APA 7】Ünlü, U., & Shahverdiyev, A. (2026). Tail connectedness among green bonds, Bitcoin, market uncertainty, and geopolitical risk. Applied Economics Letters. Advance online publication. https://doi.org/10.1080/13504851.2026.2713680",
+        "【與美智研究的關聯】4/5。涵蓋綠債與加密資產，可借鏡上下尾與中位數之間的自助法差異檢定，以及區分強度上升與傳遞方向確立。本文以比特幣與 GPR 為重點，研究綠色代幣時需另加能源或碳強度指標。可搭配 Feng 與 Rao（2027），https://doi.org/10.1016/j.gfj.2026.101327。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗綠債與比特幣在極端市場的直接連結是否加強，及市場不確定性、地緣政治風險在不同市場狀態的相對傳遞角色。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "四個節點是綠債報酬、比特幣報酬、市場不確定性與地緣政治風險。摘要未報告綠債指標、價格來源或兩個風險代理變數的確切名稱。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "市場範圍包括綠債與比特幣。資料庫、涵蓋國家、樣本起訖、觀察頻率與樣本量均未報告於公開摘要。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "估計下尾、中位與上尾的 QVAR 連結性，以傳統均數 VAR 作基準。摘要未報告分位數切點、落後階、窗長或預測期。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要記載以自助法信賴區間與分位數差異檢定檢驗估計穩定性，並與均數 VAR 比較。自助法重複次數、區塊長度與其他規格未報告。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "兩尾整體連結顯著高於中位數，均數 VAR 接近中位數。綠債與比特幣下尾連結較強，但淨方向未能穩健確立；市場不確定性在中位數、地緣政治風險在上尾的傳出角色較突出，摘要要求審慎解讀。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者在公開摘要提醒傳遞方向的差異須謹慎解讀，綠債對比特幣的淨方向亦欠穩健。其餘限制未報告於摘要。",
+          "confidence": "mid",
+          "source": "Taylor & Francis 公開摘要及 Akdeniz University 作者機構同 DOI 摘要",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "單一比特幣節點無法比較不同共識機制的加密資產。摘要亦未交代頻段拆解，因此可核實的結果限於整體分位數對照。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。涵蓋綠債與加密資產，可借鏡上下尾與中位數之間的自助法差異檢定，以及區分強度上升與傳遞方向確立。本文以比特幣與 GPR 為重點，研究綠色代幣時需另加能源或碳強度指標。可搭配 Feng 與 Rao（2027），https://doi.org/10.1016/j.gfj.2026.101327。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-01-china-fintech-sustainability-factor-purged",
+      "title": "Tail Risk Spillovers Between FinTech and Sustainability Sectors: Evidence from China Using Factor-Purged Quantile Connectedness",
+      "search_date": "2027-01-01",
+      "upload_date": "2027-01-01",
+      "authors": "Ke Peng；Muhammad Munir；Jifan Ren；Mariem Mejri",
+      "year": "2025",
+      "journal": "International Journal of Financial Studies, 13(4), Article 218",
+      "doi": "https://doi.org/10.3390/ijfs13040218",
+      "citations": "OpenAlex 5；Crossref 5（2027-01-01）",
+      "openalex_id": "W4416337124",
+      "openalex_url": "https://openalex.org/W4416337124",
+      "fulltext_url": "https://www.mdpi.com/2227-7072/13/4/218",
+      "source_url": "https://www.mdpi.com/2227-7072/13/4/218",
+      "reading_level": "全文精讀",
+      "abstract": "檢查剔除共同因子後，中國 FinTech 與永續類部門的尾部連結。下尾的總連結高於中位及上尾，FinTech 在下尾是主要淨傳出者，潔淨能源與綠色創新多為接收者。以中國新能源指數取代全球潔淨能源代理後，核心定性結果仍成立。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "滾動 PCA",
+        "因子剔除",
+        "尾部連結性"
+      ],
+      "topics": [
+        "潔淨能源",
+        "綠債/ESG",
+        "加密貨幣/數位金融",
+        "金融市場"
+      ],
+      "keywords": [
+        "金融科技",
+        "永續部門",
+        "共同市場因子",
+        "中國綠債",
+        "下尾溢出"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。使用出版社開放取用 HTML 與 PDF，核對資料、估計、圖形與附錄的替代指標檢查。原刊於 2025 年，補足站內 FinTech 主題文獻。",
+        "【研究問題與動機】探討剔除共同市場變動後，FinTech 是否仍與綠色及環境相關部門在不利市場狀態下呈現較強的方向性連結，並比較政策相關節點是否隨分位數換位。",
+        "【研究變數】十個指數涵蓋 FinTech、固廢、大氣治理、環境治理、水及水處理、綠色創新、潔淨能源、數位醫療、智慧交通與中國綠債。用收盤價對數差分，全球潔淨能源用 S&P 指數，其餘以中國市場代理為主。",
+        "【資料／市場／樣本】Wind 資料庫，2015 年 1 月至 2024 年 7 月，日頻，精確樣本量未報告。對齊交易日，若個別市場休市而其他指數交易，以前收盤價補值，對應零報酬。",
+        "【模型與估計】先以標準化日報酬做滾動 PCA 並剔除第一主成分，其平均解釋約 45% 的十序列變異。以 0.10、0.50、0.90 的 QVAR 與廣義變異分解計算 TCI、傳出、接收及淨連結。方法節列典型設定為一階、10 期預測、約 250 日視窗。",
+        "【穩健性檢驗】論文報告對落後階、預測期與分位數選擇做敏感度檢查。附錄 A 改用中國 Wind New Energy Index 取代 S&P Global Clean Energy，主要定性網絡結果相近。",
+        "【主要結果】0.10 分位的動態 TCI 高於中位與 0.90 分位。下尾中 FinTech 是淨傳出者，潔淨能源、綠色創新多接收，環境及大氣治理多傳出。治理類節點在中位及較佳狀態轉為接收或中性。",
+        "【作者提出的限制】作者把方向性連結定位為預測變異的貢獻。作者明示採描述性推論，並提出未來可做跨國比較、政策事件研究或分位數 SVAR 識別。",
+        "【其他限制】剔除第一主成分可能一併移除氣候政策或流動性對所有指數的共同反應。休市零報酬與全球指數收盤時點也可能影響方向，資金管道屬結果的經濟詮釋。",
+        "【APA 7】Peng, K., Munir, M., Ren, J., & Mejri, M. (2025). Tail risk spillovers between FinTech and sustainability sectors: Evidence from China using factor-purged quantile connectedness. International Journal of Financial Studies, 13(4), Article 218. https://doi.org/10.3390/ijfs13040218",
+        "【與美智研究的關聯】4/5。可用原始與去共同因子兩組網絡作敏感度對照，檢驗綠色資產傳遞排序是否由市場共同波動帶動。本文以中國 FinTech 及永續部門為主，與明確納入 CPU 並做 BK 頻域分解的設計有別。參見 Ando 等人（2022），https://doi.org/10.1287/mnsc.2021.3984。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "探討剔除共同市場變動後，FinTech 是否仍與綠色及環境相關部門在不利市場狀態下呈現較強的方向性連結，並比較政策相關節點是否隨分位數換位。",
+          "confidence": "mid",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "十個指數涵蓋 FinTech、固廢、大氣治理、環境治理、水及水處理、綠色創新、潔淨能源、數位醫療、智慧交通與中國綠債。用收盤價對數差分，全球潔淨能源用 S&P 指數，其餘以中國市場代理為主。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "Wind 資料庫，2015 年 1 月至 2024 年 7 月，日頻，精確樣本量未報告。對齊交易日，若個別市場休市而其他指數交易，以前收盤價補值，對應零報酬。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "先以標準化日報酬做滾動 PCA 並剔除第一主成分，其平均解釋約 45% 的十序列變異。以 0.10、0.50、0.90 的 QVAR 與廣義變異分解計算 TCI、傳出、接收及淨連結。方法節列典型設定為一階、10 期預測、約 250 日視窗。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "論文報告對落後階、預測期與分位數選擇做敏感度檢查。附錄 A 改用中國 Wind New Energy Index 取代 S&P Global Clean Energy，主要定性網絡結果相近。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "0.10 分位的動態 TCI 高於中位與 0.90 分位。下尾中 FinTech 是淨傳出者，潔淨能源、綠色創新多接收，環境及大氣治理多傳出。治理類節點在中位及較佳狀態轉為接收或中性。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者把方向性連結定位為預測變異的貢獻。作者明示採描述性推論，並提出未來可做跨國比較、政策事件研究或分位數 SVAR 識別。",
+          "confidence": "high",
+          "source": "MDPI 正式公開全文，第 3–6 節、圖 2–5 與附錄 A",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "剔除第一主成分可能一併移除氣候政策或流動性對所有指數的共同反應。休市零報酬與全球指數收盤時點也可能影響方向，資金管道屬結果的經濟詮釋。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可用原始與去共同因子兩組網絡作敏感度對照，檢驗綠色資產傳遞排序是否由市場共同波動帶動。本文以中國 FinTech 及永續部門為主，與明確納入 CPU 並做 BK 頻域分解的設計有別。參見 Ando 等人（2022），https://doi.org/10.1287/mnsc.2021.3984。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-01-china-tail-network-monetary-policy",
+      "title": "Beyond aggregate connectedness: Macro-financial shocks and the structural reorganization of cross-market tail spillover networks in China",
+      "search_date": "2027-01-01",
+      "upload_date": "2027-01-01",
+      "authors": "Jinyu Li",
+      "year": "2027",
+      "journal": "International Review of Financial Analysis, 121, Article 105544",
+      "doi": "https://doi.org/10.1016/j.irfa.2026.105544",
+      "citations": "OpenAlex 0；Crossref 0（2027-01-01）",
+      "openalex_id": "W7242596041",
+      "openalex_url": "https://openalex.org/W7242596041",
+      "fulltext_url": "",
+      "source_url": "https://eurekamag.com/research/113/485/113485135.php",
+      "reading_level": "摘要層級",
+      "abstract": "以分位數 VAR、頻域分解及局部投影研究中國七類資產。兩尾平均連結為 71%–74%，短期約占尾部總連結的 77%。美國有效聯邦基金利率變動與下尾網絡結構的關聯最廣，中國銀行間流動性變化在上尾與網絡重排相伴，該變數的基準總連結反應未達逐點顯著。",
+      "tags": [
+        "QVAR",
+        "頻率分解",
+        "局部投影",
+        "尾部網絡",
+        "貨幣政策"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "方法論"
+      ],
+      "keywords": [
+        "美國有效聯邦基金利率",
+        "中國 DR007",
+        "VIX",
+        "網絡密度與集中度",
+        "尾部溢出"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。使用公開索引的完整摘要，書目及 DOI 由 Crossref 和 OpenAlex 交叉確認。OpenAlex 以 2026 年先行紀錄索引，引用採 Crossref 所列 2027 年正式卷期。",
+        "【研究問題與動機】總連結可以量化市場間平均溢出強度，但相同的總量可能對應不同的傳遞邊權重與中樞。研究比較三項宏觀金融指標變動與各分位、頻帶網絡結構的關聯。",
+        "【研究變數】使用七類中國資產，並考察美國有效聯邦基金利率 EFFR、全球市場不確定性代理 VIX、以及中國存款類機構七天質押式回購利率 DR007。網絡指標涵蓋集中度、核心與邊陲、互惠性和系統重要性離散程度。",
+        "【資料／市場／樣本】中國跨市場資產資料，2015–2025 年。七類資產的確切指數、資料供應商、資料頻率、起訖日及樣本量未報告於摘要。",
+        "【模型與估計】估計帶頻域分解的 QVAR 連結性，用局部投影估計宏觀金融指標變動與網絡度量的關聯。摘要未交代頻段界線、落後階、QVAR 估計窗長或局部投影的控制組合。",
+        "【穩健性檢驗】摘要報告補充投影期選擇診斷仍支持部分 EFFR 結果，VIX 的基準總連結與 DR007 結構反應對模型規格敏感。未報告其他檢查參數。",
+        "【主要結果】0.10 與 0.90 分位的 TCI 平均約 71%–74%，約為中位的兩倍，其中短頻帶約占尾部 TCI 的 77%。EFFR 變動與下尾短頻邊權重較分散、較低頻的接收溢出較集中相伴。VIX 對應基準下尾短頻 TCI 下降，DR007 對應上尾結構重排，但其基準尾部 TCI 無逐點顯著反應。",
+        "【作者提出的限制】摘要明示 VIX 總連結與 DR007 結構結果對規格選擇敏感，EFFR 跨投影期證據僅部分保持。其他作者限制未報告。",
+        "【其他限制】逐點顯著性不足以確認在多個頻帶、分位與投影期下共同成立。摘要未交代 EFFR 等變數是否使用外生識別，因此以關聯描述。",
+        "【APA 7】Li, J. (2027). Beyond aggregate connectedness: Macro-financial shocks and the structural reorganization of cross-market tail spillover networks in China. International Review of Financial Analysis, 121, Article 105544. https://doi.org/10.1016/j.irfa.2026.105544",
+        "【與美智研究的關聯】4/5。可借鏡同時報告 TCI、邊權重集中度與網絡重排，判斷 CPU 或氣候風險是否主要改變傳遞對象。本文主題是中國市場及美元利率、流動性與 VIX，沒有綠色資產網絡。可追蹤 Chatziantoniou 等人（2021），https://doi.org/10.1016/j.econlet.2021.109891。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "總連結可以量化市場間平均溢出強度，但相同的總量可能對應不同的傳遞邊權重與中樞。研究比較三項宏觀金融指標變動與各分位、頻帶網絡結構的關聯。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "使用七類中國資產，並考察美國有效聯邦基金利率 EFFR、全球市場不確定性代理 VIX、以及中國存款類機構七天質押式回購利率 DR007。網絡指標涵蓋集中度、核心與邊陲、互惠性和系統重要性離散程度。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "中國跨市場資產資料，2015–2025 年。七類資產的確切指數、資料供應商、資料頻率、起訖日及樣本量未報告於摘要。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "估計帶頻域分解的 QVAR 連結性，用局部投影估計宏觀金融指標變動與網絡度量的關聯。摘要未交代頻段界線、落後階、QVAR 估計窗長或局部投影的控制組合。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "摘要報告補充投影期選擇診斷仍支持部分 EFFR 結果，VIX 的基準總連結與 DR007 結構反應對模型規格敏感。未報告其他檢查參數。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "0.10 與 0.90 分位的 TCI 平均約 71%–74%，約為中位的兩倍，其中短頻帶約占尾部 TCI 的 77%。EFFR 變動與下尾短頻邊權重較分散、較低頻的接收溢出較集中相伴。VIX 對應基準下尾短頻 TCI 下降，DR007 對應上尾結構重排，但其基準尾部 TCI 無逐點顯著反應。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "摘要明示 VIX 總連結與 DR007 結構結果對規格選擇敏感，EFFR 跨投影期證據僅部分保持。其他作者限制未報告。",
+          "confidence": "mid",
+          "source": "Eurekamag 公開索引摘要，書目以 Crossref 與 OpenAlex 核對",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "逐點顯著性不足以確認在多個頻帶、分位與投影期下共同成立。摘要未交代 EFFR 等變數是否使用外生識別，因此以關聯描述。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鏡同時報告 TCI、邊權重集中度與網絡重排，判斷 CPU 或氣候風險是否主要改變傳遞對象。本文主題是中國市場及美元利率、流動性與 VIX，沒有綠色資產網絡。可追蹤 Chatziantoniou 等人（2021），https://doi.org/10.1016/j.econlet.2021.109891。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2026-12-31-alharbey-bensalha-cpu-renewable",
       "title": "Does climate policy uncertainty predict renewable energy stocks? A quantile-based (a)symmetric causality analysis",
