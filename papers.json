@@ -1,6 +1,6 @@
 {
-  "total": 399,
-  "updated": "2027-01-01 20:43:19",
+  "total": 403,
+  "updated": "2027-01-02 20:14:17",
   "topics": [
     "AI/科技",
     "其他",
@@ -18,6 +18,459 @@
     "金融市場"
   ],
   "papers": [
+    {
+      "id": "qvar-2027-01-02-supply-chain-jqirf",
+      "title": "How Do Uncertainties Reshape Supply Chain Efficiency? In an Era of Turbulence",
+      "search_date": "2027-01-02",
+      "upload_date": "2027-01-02",
+      "authors": "Kai‐Hua Wang；Chang‐Lu Wang；Xiao‐Qing Wang；Muhammad Umar",
+      "year": "2026",
+      "journal": "Business Strategy and the Environment，線上先行，1–22",
+      "doi": "https://doi.org/10.1002/bse.71139",
+      "citations": "OpenAlex 3；Crossref 3（2027-01-02）",
+      "openalex_id": "W7166097359",
+      "openalex_url": "https://openalex.org/W7166097359",
+      "fulltext_url": "",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/bse.71139",
+      "reading_level": "摘要層級",
+      "abstract": "文章以聯合衝擊反應和聯合分位數變異分解衡量四類不確定性與供應鏈效率的動態關係。作者在摘要報告，個別與聯合反應均為負，高效率條件分位的負向反應更強。不確定性的解釋力呈 U 型，且聯合效果低於個別效果簡單加總。",
+      "tags": [
+        "jIRF",
+        "jQIRF",
+        "jQFEVD",
+        "聯合衝擊"
+      ],
+      "topics": [
+        "方法論",
+        "宏觀總體"
+      ],
+      "keywords": [
+        "供應鏈效率",
+        "多重不確定性",
+        "分位數非對稱",
+        "資訊重疊"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。採 Wiley 正式摘要與線上先行書目。出版頁列暫編 1–22 頁，卷期未報告。公開全文端點回應 403。",
+        "【研究問題與動機】評估供應鏈效率對多種不確定性共同出現時的反應，並比較各衝擊分開估計與同時估計的差異。動機是各不確定性指標可能共享資訊。",
+        "【研究變數】結果變數為供應鏈效率（SCE）。解釋端為四類不確定性。公開摘要未報告四類指標名稱、建構或尺度，SCE 的操作化亦未報告。",
+        "【資料／市場／樣本】資料來源、地理範圍、樣本期間、頻率及樣本量均未在公開摘要報告。作者資料聲明表示可向作者索取資料。",
+        "【模型與估計】摘要列出聯合衝擊反應（jIRF）、聯合分位數衝擊反應（jQIRF）及聯合分位數預測誤差變異分解（jQFEVD），用於比較單項與聯合衝擊並考慮資訊重疊。落後階數、分位數網格和識別細節未報告。",
+        "【穩健性檢驗】公開摘要未報告穩健性檢驗、信賴區間計算或替代估計設計。",
+        "【主要結果】作者報告四類不確定性各自及聯合估計的反應均顯著為負，高 SCE 條件分位的負向反應更強，分位數解釋力呈 U 型。摘要並稱聯合效果低於簡單加總，未提供量值與符號計算口徑。",
+        "【作者提出的限制】作者提出的研究限制在公開摘要未報告。資料需向作者索取是出版社公開的資料聲明。",
+        "【其他限制】「協同抑制」與「低於簡單加總」須回到正文核對負向反應的符號與尺度。摘要也不足以評估衝擊識別與因果解釋。",
+        "【APA 7】Wang, K.-H., Wang, C.-L., Wang, X.-Q., & Umar, M. (2026). How do uncertainties reshape supply chain efficiency? In an era of turbulence. Business Strategy and the Environment. Advance online publication. https://doi.org/10.1002/bse.71139",
+        "【與美智研究的關聯】5/5。與 jQIRF／jQFEVD 直接重疊，可借鏡在同一分位數下並列 CPU 單獨衝擊與 CPU、能源價格聯合衝擊，檢查重疊資訊。應用對象是供應鏈效率，與美智的綠色資產網絡不同。對讀 https://doi.org/10.1007/s11135-026-02668-3。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "評估供應鏈效率對多種不確定性共同出現時的反應，並比較各衝擊分開估計與同時估計的差異。動機是各不確定性指標可能共享資訊。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "結果變數為供應鏈效率（SCE）。解釋端為四類不確定性。公開摘要未報告四類指標名稱、建構或尺度，SCE 的操作化亦未報告。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "資料來源、地理範圍、樣本期間、頻率及樣本量均未在公開摘要報告。作者資料聲明表示可向作者索取資料。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "摘要列出聯合衝擊反應（jIRF）、聯合分位數衝擊反應（jQIRF）及聯合分位數預測誤差變異分解（jQFEVD），用於比較單項與聯合衝擊並考慮資訊重疊。落後階數、分位數網格和識別細節未報告。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要未報告穩健性檢驗、信賴區間計算或替代估計設計。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "作者報告四類不確定性各自及聯合估計的反應均顯著為負，高 SCE 條件分位的負向反應更強，分位數解釋力呈 U 型。摘要並稱聯合效果低於簡單加總，未提供量值與符號計算口徑。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "作者提出的研究限制在公開摘要未報告。資料需向作者索取是出版社公開的資料聲明。",
+          "confidence": "mid",
+          "source": "Wiley 公開摘要、線上書目及作者的資料可取得聲明",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "「協同抑制」與「低於簡單加總」須回到正文核對負向反應的符號與尺度。摘要也不足以評估衝擊識別與因果解釋。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。與 jQIRF／jQFEVD 直接重疊，可借鏡在同一分位數下並列 CPU 單獨衝擊與 CPU、能源價格聯合衝擊，檢查重疊資訊。應用對象是供應鏈效率，與美智的綠色資產網絡不同。對讀 https://doi.org/10.1007/s11135-026-02668-3。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-02-cpu-carbon-qqr",
+      "title": "Climate Policy Uncertainty and Carbon Price: Evidence from Frequency and Quantile Perspective",
+      "search_date": "2027-01-02",
+      "upload_date": "2027-01-02",
+      "authors": "Kai-Hua Wang；Cui-Ping Wen；Ran Tao；Jianzeng Li；Xiaotian Dong",
+      "year": "2025",
+      "journal": "Climate Change Economics, 16(4), Article 2440009",
+      "doi": "https://doi.org/10.1142/s2010007824400098",
+      "citations": "OpenAlex 1；Crossref 1（2027-01-02）",
+      "openalex_id": "W4396811693",
+      "openalex_url": "https://openalex.org/W4396811693",
+      "fulltext_url": "",
+      "source_url": "https://ideas.repec.org/a/wsi/ccexxx/v16y2025i04ns2010007824400098.html",
+      "reading_level": "摘要層級",
+      "abstract": "以中國為案例，作者結合小波分解與分位數對分位數迴歸，構成九組時間尺度配對。氣候政策不確定性與碳排放價格的係數會隨分位數及尺度在正向、負向或缺乏明顯關聯之間切換。",
+      "tags": [
+        "QQR",
+        "小波分解",
+        "分位數",
+        "時頻分析"
+      ],
+      "topics": [
+        "氣候風險/政策",
+        "碳市場/碳交易",
+        "綠債/ESG"
+      ],
+      "keywords": [
+        "氣候政策不確定性",
+        "碳排放價格",
+        "中國碳市場",
+        "跨頻帶關係"
+      ],
+      "notes": [
+        "【閱讀層級】摘要層級。採 RePEc 公開期刊摘要。依 Crossref 紙本卷期採 2025 年，2024 年為線上先行年份。出版社全文存取未獲確認。",
+        "【研究問題與動機】檢驗氣候政策不確定性與中國碳排放價格的關係，重點是各變數分位狀態與時間尺度配對如何改變係數方向。",
+        "【研究變數】主要變數為氣候政策不確定性（CPU）與碳排放價格（CEP）。摘要未報告 CPU 指數版本、配額市場、報價單位或資料轉換。",
+        "【資料／市場／樣本】研究案例為中國。資料來源、樣本起訖、資料頻率與總筆數未在公開摘要報告。摘要中的時間尺度指模型的頻率成分。",
+        "【模型與估計】用小波分解與分位數對分位數迴歸（QQR）建立九組尺度配對，例如短期 CPU 對長期 CEP。小波基底、頻帶切點與迴歸帶寬未報告。",
+        "【穩健性檢驗】公開摘要未報告替代指標、尺度設定敏感度、帶寬檢驗或推論程序。",
+        "【主要結果】不同尺度與分位數配對下，CPU 與 CEP 迴歸係數呈正向、負向或關聯不明顯。公開摘要未列出各分位數、頻帶對應與係數數值。",
+        "【作者提出的限制】公開摘要未報告作者提出的研究限制。",
+        "【其他限制】摘要可支持跨尺度關聯具有異質性。由於未見樣本、估計表與識別資訊，無法確定哪些格點有統計支持或解讀政策因果效果。",
+        "【APA 7】Wang, K.-H., Wen, C.-P., Tao, R., Li, J., & Dong, X. (2025). Climate policy uncertainty and carbon price: Evidence from frequency and quantile perspective. Climate Change Economics, 16(4), Article 2440009. https://doi.org/10.1142/s2010007824400098",
+        "【與美智研究的關聯】5/5。直接對應 CPU 與碳市場的尾部和時頻設計。可借鏡對齊短期 CPU 與長期碳價的跨尺度配對，並與 BK 的同一頻帶連結量比較。本文採雙變量 QQR。對讀 https://doi.org/10.1016/j.iref.2025.104428。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "檢驗氣候政策不確定性與中國碳排放價格的關係，重點是各變數分位狀態與時間尺度配對如何改變係數方向。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "主要變數為氣候政策不確定性（CPU）與碳排放價格（CEP）。摘要未報告 CPU 指數版本、配額市場、報價單位或資料轉換。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "研究案例為中國。資料來源、樣本起訖、資料頻率與總筆數未在公開摘要報告。摘要中的時間尺度指模型的頻率成分。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "用小波分解與分位數對分位數迴歸（QQR）建立九組尺度配對，例如短期 CPU 對長期 CEP。小波基底、頻帶切點與迴歸帶寬未報告。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開摘要未報告替代指標、尺度設定敏感度、帶寬檢驗或推論程序。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "不同尺度與分位數配對下，CPU 與 CEP 迴歸係數呈正向、負向或關聯不明顯。公開摘要未列出各分位數、頻帶對應與係數數值。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "公開摘要未報告作者提出的研究限制。",
+          "confidence": "mid",
+          "source": "RePEc 期刊書目公開摘要；Crossref 紙本卷期與文章編號",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "摘要可支持跨尺度關聯具有異質性。由於未見樣本、估計表與識別資訊，無法確定哪些格點有統計支持或解讀政策因果效果。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "5/5。直接對應 CPU 與碳市場的尾部和時頻設計。可借鏡對齊短期 CPU 與長期碳價的跨尺度配對，並與 BK 的同一頻帶連結量比較。本文採雙變量 QQR。對讀 https://doi.org/10.1016/j.iref.2025.104428。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-02-structural-qvar-stress",
+      "title": "Forecasting and stress testing with quantile vector autoregression",
+      "search_date": "2027-01-02",
+      "upload_date": "2027-01-02",
+      "authors": "Sulkhan Chavleishvili；Simone Manganelli",
+      "year": "2024",
+      "journal": "Journal of Applied Econometrics, 39(1), 66–85",
+      "doi": "https://doi.org/10.1002/jae.3009",
+      "citations": "OpenAlex 96；Crossref 71（2027-01-02）",
+      "openalex_id": "W3121628109",
+      "openalex_url": "https://openalex.org/W3121628109",
+      "fulltext_url": "https://www.simonemanganelli.org/Simone/Research_files/JAE2024.pdf",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/jae.3009",
+      "reading_level": "全文精讀",
+      "abstract": "提出用結構式 QVAR 估計預測分布及分位數衝擊反應，以歐元區工業生產與金融壓力為例。金融壓力上升對工業生產成長的第 10 百分位反應大於中位數；當實體與金融不利分位連續同時實現，模型得到更低的壓力情境預測。",
+      "tags": [
+        "結構式 QVAR",
+        "分位數衝擊反應",
+        "壓力測試",
+        "Cholesky"
+      ],
+      "topics": [
+        "宏觀總體",
+        "方法論",
+        "金融市場"
+      ],
+      "keywords": [
+        "歐元區",
+        "系統性壓力",
+        "工業生產",
+        "成長風險"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。作者網站提供正式期刊 PDF。書目採 2024 年第 39 卷第 1 期，2023 年為線上先行年份。",
+        "【研究問題與動機】建立分位數預測與結構衝擊反應，在金融條件惡化下估計實體經濟下行風險，並以雷曼事件前資料評估先前能辨識的脆弱性。",
+        "【研究變數】內生變數為歐元區工業生產成長率與 Hollo 等人提出的金融體系系統性壓力綜合指標（CISS）。短期成長風險定義為工業生產成長條件分布第 10 百分位。",
+        "【資料／市場／樣本】歐元區 1999 年 1 月至 2018 年 7 月，共 235 筆月觀察。雷曼事件情境使用截至 2008 年 8 月的資料重估。研究資料 https://doi.org/10.15456/jae.2023248.1351910843。",
+        "【模型與估計】第 2–5 節以結構式 QVAR(1) 估計條件分位。遞迴識別將工業生產排在 CISS 前，允許實體衝擊當期反映至金融指標，金融衝擊影響實體生產須經落後期。用不同分位實現的路徑產生情境預測。",
+        "【穩健性檢驗】第 5 節與 OLS VAR 及多變量 GARCH 比較，並以長期限制重算衝擊反應。模擬所得最大特徵值 0.93。長期限制產生作者認為難以解釋的正向當期實體反應。",
+        "【主要結果】圖 2–3 顯示，危機期 QVAR 的左尾預測較 OLS VAR 更低。對 CISS 施加一個標準差的結構衝擊，第 10 百分位工業生產反應大於中位數。圖 8 的六期實體下尾與金融上尾聯合情境使成長風險明顯惡化。",
+        "【作者提出的限制】第 4–5 節指出多變量分位區域會受變數排序影響，極端分位推論也受有限樣本影響。長期限制的即期反應在本案例缺乏可信的經濟解釋。",
+        "【其他限制】雙變量歐元區月資料的結論依賴模型、識別與情境路徑。向外推廣至碳市場或能源資產時，需重新檢查衝擊的當期時序。",
+        "【APA 7】Chavleishvili, S., & Manganelli, S. (2024). Forecasting and stress testing with quantile vector autoregression. Journal of Applied Econometrics, 39(1), 66–85. https://doi.org/10.1002/jae.3009",
+        "【與美智研究的關聯】4/5。與 QVAR 和分位數衝擊反應高度相關。可借鏡設計連續 CPU 上尾及綠色資產報酬下尾的聯合情境，並對照中位數路徑。本文重點為結構衝擊及條件預測，與 BK 頻帶方差分解的估計對象有別。對讀 https://doi.org/10.1007/s11135-026-02668-3。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "建立分位數預測與結構衝擊反應，在金融條件惡化下估計實體經濟下行風險，並以雷曼事件前資料評估先前能辨識的脆弱性。",
+          "confidence": "mid",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "內生變數為歐元區工業生產成長率與 Hollo 等人提出的金融體系系統性壓力綜合指標（CISS）。短期成長風險定義為工業生產成長條件分布第 10 百分位。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "歐元區 1999 年 1 月至 2018 年 7 月，共 235 筆月觀察。雷曼事件情境使用截至 2008 年 8 月的資料重估。研究資料 https://doi.org/10.15456/jae.2023248.1351910843。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "第 2–5 節以結構式 QVAR(1) 估計條件分位。遞迴識別將工業生產排在 CISS 前，允許實體衝擊當期反映至金融指標，金融衝擊影響實體生產須經落後期。用不同分位實現的路徑產生情境預測。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "第 5 節與 OLS VAR 及多變量 GARCH 比較，並以長期限制重算衝擊反應。模擬所得最大特徵值 0.93。長期限制產生作者認為難以解釋的正向當期實體反應。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "圖 2–3 顯示，危機期 QVAR 的左尾預測較 OLS VAR 更低。對 CISS 施加一個標準差的結構衝擊，第 10 百分位工業生產反應大於中位數。圖 8 的六期實體下尾與金融上尾聯合情境使成長風險明顯惡化。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "第 4–5 節指出多變量分位區域會受變數排序影響，極端分位推論也受有限樣本影響。長期限制的即期反應在本案例缺乏可信的經濟解釋。",
+          "confidence": "high",
+          "source": "作者公開之期刊定稿，第 2–5 節、圖 1–8、資料聲明",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "雙變量歐元區月資料的結論依賴模型、識別與情境路徑。向外推廣至碳市場或能源資產時，需重新檢查衝擊的當期時序。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。與 QVAR 和分位數衝擊反應高度相關。可借鏡設計連續 CPU 上尾及綠色資產報酬下尾的聯合情境，並對照中位數路徑。本文重點為結構衝擊及條件預測，與 BK 頻帶方差分解的估計對象有別。對讀 https://doi.org/10.1007/s11135-026-02668-3。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
+    {
+      "id": "qvar-2027-01-02-irs-quantile-transmission",
+      "title": "Interest rate swaps and the transmission mechanism of monetary policy: A quantile connectedness approach",
+      "search_date": "2027-01-02",
+      "upload_date": "2027-01-02",
+      "authors": "Ioannis Chatziantoniou；David Gabauer；Alexis Stenfors",
+      "year": "2021",
+      "journal": "Economics Letters, 204, Article 109891",
+      "doi": "https://doi.org/10.1016/j.econlet.2021.109891",
+      "citations": "OpenAlex 656；Crossref 589（2027-01-02）",
+      "openalex_id": "W3153035093",
+      "openalex_url": "https://openalex.org/W3153035093",
+      "fulltext_url": "https://repec.port.ac.uk/EconFinance/PBSEconFin_2021_03.pdf",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0165176521001683",
+      "reading_level": "全文精讀",
+      "abstract": "研究用 QVAR 衡量四大幣別一年期利率交換的連結。利率變動兩端的總連結較高；美元多為淨傳出，日圓持續淨接收，歐元和英鎊的方向隨分位及事件切換。",
+      "tags": [
+        "QVAR",
+        "GFEVD",
+        "分位數連結",
+        "滾動視窗"
+      ],
+      "topics": [
+        "宏觀總體",
+        "金融市場",
+        "方法論"
+      ],
+      "keywords": [
+        "利率交換",
+        "貨幣政策傳遞",
+        "美元",
+        "歐元",
+        "日圓",
+        "英鎊"
+      ],
+      "notes": [
+        "【閱讀層級】全文精讀。方法與圖表據 Portsmouth 學校庫核對的公開工作論文 2021-03，期刊 DOI 與書目已另行核實。正式版可核對摘要。",
+        "【研究問題與動機】評估主要幣別一年期利率交換的跨市場連結，辨別大幅升降與各幣別淨傳遞角色如何變動，以補充國際貨幣政策傳遞分析。",
+        "【研究變數】四項內生市場序列為美元、歐元、日圓及英鎊的一年期利率交換及其利率變動。交換利率反映現行政策率、未來調整預期和部分信用及流動性狀況。",
+        "【資料／市場／樣本】Bloomberg 日收盤資料，2005–2020 年，四個幣別市場。公開工作論文未報告清理後的精確起訖日及有效樣本量。",
+        "【模型與估計】第 3 節與圖 2–6 採 200 日滾動 QVAR，BIC 選一階，20 步預測期，使用列正規化 GFEVD 建立總連結與淨方向指標。",
+        "【穩健性檢驗】公開工作論文未報告替代窗長、預測期敏感度或自助法檢定。圖 2–6 提供跨分位與跨事件比較。",
+        "【主要結果】圖 2 顯示低於 0.20、高於 0.80 的利率變動分位總連結較強。圖 3–6 顯示美元長期淨傳出，樣本末期角色主要由偏低或負向變動帶動。日圓持續淨接收，英鎊在 2016 年脫歐公投後轉為淨傳出。",
+        "【作者提出的限制】工作論文未列專門限制。資料節明示交換利率同時包含市場信用與流動性條件。",
+        "【其他限制】利率交換指標包含多種成分，網絡方向依 GFEVD、選取市場與組成而定。四個幣別與一年期合約的結果不足以回答其他合約期限或政策公告的即期傳遞。",
+        "【APA 7】Chatziantoniou, I., Gabauer, D., & Stenfors, A. (2021). Interest rate swaps and the transmission mechanism of monetary policy: A quantile connectedness approach. Economics Letters, 204, Article 109891. https://doi.org/10.1016/j.econlet.2021.109891",
+        "【與美智研究的關聯】4/5。可借鏡將美元政策預期加入 CPU 與綠色資產網路作為對照，並檢查政策利率代理是否在兩尾改變淨方向。本文無碳或綠色資產，採時間域 QVAR。方法對讀 https://doi.org/10.1287/mnsc.2021.3984。"
+      ],
+      "type": "search",
+      "viewpoints": [
+        {
+          "claim": "研究問題與動機",
+          "evidence": "評估主要幣別一年期利率交換的跨市場連結，辨別大幅升降與各幣別淨傳遞角色如何變動，以補充國際貨幣政策傳遞分析。",
+          "confidence": "mid",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "研究變數",
+          "evidence": "四項內生市場序列為美元、歐元、日圓及英鎊的一年期利率交換及其利率變動。交換利率反映現行政策率、未來調整預期和部分信用及流動性狀況。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "資料／市場／樣本",
+          "evidence": "Bloomberg 日收盤資料，2005–2020 年，四個幣別市場。公開工作論文未報告清理後的精確起訖日及有效樣本量。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "模型與估計",
+          "evidence": "第 3 節與圖 2–6 採 200 日滾動 QVAR，BIC 選一階，20 步預測期，使用列正規化 GFEVD 建立總連結與淨方向指標。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "穩健性檢驗",
+          "evidence": "公開工作論文未報告替代窗長、預測期敏感度或自助法檢定。圖 2–6 提供跨分位與跨事件比較。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "主要結果",
+          "evidence": "圖 2 顯示低於 0.20、高於 0.80 的利率變動分位總連結較強。圖 3–6 顯示美元長期淨傳出，樣本末期角色主要由偏低或負向變動帶動。日圓持續淨接收，英鎊在 2016 年脫歐公投後轉為淨傳出。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "作者提出的限制",
+          "evidence": "工作論文未列專門限制。資料節明示交換利率同時包含市場信用與流動性條件。",
+          "confidence": "high",
+          "source": "University of Portsmouth 工作論文 2021-03，第 2–5 節、圖 2–6；期刊正式摘要",
+          "connections": []
+        },
+        {
+          "claim": "其他限制",
+          "evidence": "利率交換指標包含多種成分，網絡方向依 GFEVD、選取市場與組成而定。四個幣別與一年期合約的結果不足以回答其他合約期限或政策公告的即期傳遞。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        },
+        {
+          "claim": "與美智研究的關聯",
+          "evidence": "4/5。可借鏡將美元政策預期加入 CPU 與綠色資產網路作為對照，並檢查政策利率代理是否在兩尾改變淨方向。本文無碳或綠色資產，採時間域 QVAR。方法對讀 https://doi.org/10.1287/mnsc.2021.3984。",
+          "confidence": "mid",
+          "source": "依可取得證據判讀",
+          "connections": []
+        }
+      ]
+    },
     {
       "id": "qvar-2027-01-01-green-assets-qvar-bk-benchmark",
       "title": "Quantile time–frequency price connectedness between green bond, green equity, sustainable investments and clean energy markets",
